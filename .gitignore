@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+hf_cache/
+main_pdf/
+*.bak
+*.out
