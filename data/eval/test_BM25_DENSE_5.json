@@ -1,0 +1,415 @@
+{
+  "metadata": {
+    "base_dir": "/eos/home-r/rjiang/RAG_muon_collider",
+    "query_file": "data/eval/queries_eval_qa40_publishable.json",
+    "output": "data/eval/test_BM25_DENSE_5.json",
+    "n_chunks": 5813,
+    "faiss_vectors": 5813,
+    "faiss_dimension": 384,
+    "embed_model_build": "sentence-transformers/all-MiniLM-L6-v2",
+    "embed_model_eval": "sentence-transformers/all-MiniLM-L6-v2",
+    "hybrid_dense_weight": 0.9,
+    "hybrid_bm25_weight": 0.1,
+    "agentic_v3_policy": "Hybrid top-k protected; Agentic subqueries are expansion candidates; optional reranking.",
+    "protect_k": 5,
+    "use_cross_encoder": false
+  },
+  "benchmark_validation": {
+    "sets": {
+      "set_qa40_publishable": {
+        "n_queries": 40,
+        "n_answerable": 35,
+        "n_unanswerable": 5,
+        "n_invalid_gold": 0,
+        "n_missing_truth": 0,
+        "invalid_examples": [],
+        "missing_truth_examples": []
+      }
+    },
+    "warnings": []
+  },
+  "leakage_diagnostics": {
+    "set_qa40_publishable": {
+      "mean_max_query_token_overlap": 0.5462041180108408,
+      "median_max_query_token_overlap": 0.5555555555555556,
+      "high_overlap_examples": [
+        {
+          "query": "Why is a muon collider attractive for future collider physics?",
+          "overlap": 1.0
+        },
+        {
+          "query": "What is said about the muon collider as an efficient machine in terms of power per luminosity?",
+          "overlap": 0.8235294117647058
+        }
+      ]
+    }
+  },
+  "retrieval": {},
+  "qa_evaluation": {
+    "BM25": {
+      "scalar_metrics": {
+        "Good_rate": 0.6,
+        "Satisfactory_or_Good_rate": 0.6,
+        "Mean_grade_score": 0.6666666666666667,
+        "Mean_answer_token_F1": 0.25841749375680345,
+        "Mean_key_point_coverage": 0.73,
+        "Hallucination_rate": 0.0,
+        "Correct_abstention_rate": null,
+        "ParseError_rate": 0.0,
+        "n": 5
+      },
+      "examples": [
+        {
+          "query": "What are the main motivations for building a muon collider?",
+          "set": "set_qa40_publishable",
+          "query_type": "broad_synthesis",
+          "difficulty": "medium",
+          "system": "BM25",
+          "is_unanswerable": false,
+          "retrieved_chunk_ids": [
+            30,
+            631,
+            4459,
+            444,
+            2567,
+            4684,
+            2949,
+            469,
+            2315,
+            1609
+          ],
+          "generated_answer": "The muon‑collider concept is attractive for several, well‑documented reasons that appear repeatedly in the literature:\n\n* **Precision‑physics capability** – Because a muon is ≈200 times heavier than an electron, initial‑state radiation is much smaller and the beam‑energy spread can be made very narrow.  This makes it possible to scan production thresholds with high accuracy and to determine fundamental parameters such as the W‑boson mass, the top‑quark mass and width, and the Higgs‑boson mass and width far more precisely than at an electron‑positron machine [30].\n\n* **Access to very high centre‑of‑mass energies in a circular machine** – The suppression of synchrotron radiation for muons allows a circular collider to be built at multi‑TeV, even 10 TeV‑scale, energies.  Such energies are difficult to reach with e⁺e⁻ circular colliders and may exceed what is achievable with linear e⁺e⁻ machines in the near term [631].\n\n* **Broad BSM discovery potential** – The combination of high energy and clean lepton‑lepton initial state gives sensitivity to many extensions of the Standard Model:  \n  – New gauge bosons such as bileptons, which would show up in distinctive backward‑scattering signatures [444];  \n  – Supersymmetric particles, WIMPs, leptoquarks, heavy neutrinos, and other exotic states [2567, 4684];  \n  – Axion‑like particles probed via vector‑boson‑fusion or light‑by‑light scattering [2567];  \n  – Extra‑dimensional gravitons (RS‑like or ADD models) and other high‑scale phenomena [4684].\n\n* **Unique experimental opportunities** – A muon collider can serve simultaneously as a Higgs factory, a neutrino source, and a high‑energy frontier machine, providing complementary measurements that test the internal consistency of the Standard Model and search for new physics [30, 2567].\n\nIn short, the main motivations are (i) superior precision because of reduced beam radiation, (ii) the ability to reach multi‑TeV energies in a circular ring, and (iii) a rich program of beyond‑Standard‑Model searches that exploit the clean lepton‑lepton environment at those energies.",
+          "ground_truth_answer": "A muon collider is motivated by the possibility of reaching very high centre-of-mass energies in a comparatively compact lepton-collider environment. The physics case combines clean electroweak initial states, high-energy reach, sensitivity to new physics, precision Higgs studies, and opportunities to study vector-boson fusion and scattering processes at multi-TeV energies. The accelerator motivation is that muons radiate much less synchrotron radiation than electrons, making circular high-energy lepton collisions more feasible and potentially more power efficient per unit luminosity.",
+          "answer_f1": 0.21999999999999997,
+          "judge": {
+            "grade": "Good",
+            "key_point_coverage": 1.0,
+            "hallucination": false,
+            "unsupported_claims": [],
+            "missing_key_points": [],
+            "abstained_correctly": false,
+            "justification": "The answer addresses all required motivations: high‑energy reach via circular multi‑TeV operation, clean lepton‑collider environment, strong new‑physics sensitivity, precision Higgs studies, and the reduced synchrotron radiation that enables a more compact and power‑efficient machine. No unsupported facts or hallucinations are present."
+          }
+        },
+        {
+          "query": "Why is a muon collider attractive for future collider physics?",
+          "set": "set_qa40_publishable",
+          "query_type": "paraphrase",
+          "difficulty": "medium",
+          "system": "BM25",
+          "is_unanswerable": false,
+          "retrieved_chunk_ids": [
+            3194,
+            2679,
+            648,
+            4241,
+            3190,
+            101,
+            2689,
+            4279,
+            246,
+            3200
+          ],
+          "generated_answer": "A muon collider is attractive because it combines the key advantages of both lepton‑ and hadron‑colliders while avoiding many of their drawbacks:\n\n* **Lepton‑type collisions with full beam energy** – Muons are elementary particles, so essentially all of the beam energy is available for the hard interaction, unlike proton‑proton collisions where only a fraction of the proton momentum participates.\n\n* **Very little synchrotron radiation** – Because the muon mass is ≈200 × that of the electron, synchrotron‑radiation losses are ∼10 × smaller at the same energy. This makes it possible to reach multi‑TeV centre‑of‑mass energies in a compact circular ring rather than a very long linear accelerator.\n\n* **High energy‑luminosity efficiency** – The reduced radiative losses and the ability to store many bunches in a ring give a high luminosity per unit of wall‑plug power, making the machine one of the most power‑efficient options for the energy frontier.\n\n* **Direct and precision physics in one machine** – The high centre‑of‑mass energy (10 TeV or more) allows direct production of very heavy new states, while the clean lepton environment and the possibility of an extremely small beam‑energy spread (R ≈ 0.04–0.08 %, potentially 0.01 % with extra cooling) enable precision measurements and indirect sensitivity to even heavier physics.\n\n* **Enhanced s‑channel Higgs (and other scalar) production** – The muon‑Higgs Yukawa coupling is larger by a factor (mµ/me)² ≃ 4 × 10⁴, giving a huge increase in s‑channel Higgs production rates compared with an electron collider.\n\n* **Compact footprint and sustainability** – The reduced synchrotron radiation and efficient power use give a relatively small physical size and a favorable power‑per‑luminosity figure, which is attractive from a cost and environmental‑impact standpoint.\n\nTogether, these features make a high‑energy muon collider a uniquely powerful and efficient tool for exploring both precision electroweak physics and the direct discovery of new phenomena at the energy frontier.",
+          "ground_truth_answer": "It is attractive because it combines the clean experimental conditions of a lepton collider with access to multi-TeV energy scales. This supports precision Higgs and electroweak measurements, direct and indirect searches for physics beyond the Standard Model, and studies of high-energy vector-boson processes. Its compactness and potentially favourable power-per-luminosity performance are also part of the motivation.",
+          "answer_f1": 0.1847826086956522,
+          "judge": {
+            "grade": "Good",
+            "key_point_coverage": 1.0,
+            "hallucination": false,
+            "unsupported_claims": [],
+            "missing_key_points": [],
+            "abstained_correctly": false,
+            "justification": "The answer includes all required key points—clean lepton collisions, multi‑TeV reach, precision Higgs/electroweak measurements, BSM search potential, and compact/power‑efficient design—without introducing unsupported facts."
+          }
+        },
+        {
+          "query": "How are physics goals and machine-design motivations connected in the muon collider case?",
+          "set": "set_qa40_publishable",
+          "query_type": "reasoning",
+          "difficulty": "hard",
+          "system": "BM25",
+          "is_unanswerable": false,
+          "retrieved_chunk_ids": [
+            2168,
+            3202,
+            4291,
+            4282,
+            2679,
+            4950,
+            4313,
+            1535,
+            225,
+            4279
+          ],
+          "generated_answer": "The muon‑collider programme is built around a single idea: **the physics questions dictate the machine parameters, and those parameters in turn shape the R&D agenda**.  \n\n* **Physics goals** – reach the energy frontier (direct production of multi‑TeV states, heavy Higgses, WIMPs, natural‑SUSY partners, etc.) **and** the precision frontier (sub‑percent Higgs couplings, electroweak observables, muon‑g‑2, lepton‑flavour‑violation).  To probe these targets one needs  \n  * centre‑of‑mass energy ≳ 10 TeV (so that the cross sections for heavy new particles and for the high‑energy tails of SM processes grow with energy) – the “energy‑frontier” part of the case;  \n  * integrated luminosity of order 10‑30 ab⁻¹ (to obtain the statistical power required for percent‑level Higgs and electroweak measurements and to collect enough rare‑process events).  \n\n* **Machine‑design motivations** – the accelerator concept is chosen to deliver exactly those capabilities:  \n  * **Muon beams** give point‑like lepton collisions like an e⁺e⁻ machine but with a ≈200‑times larger mass, suppressing synchrotron‑radiation and allowing a circular collider that can reach multi‑TeV energies in a compact footprint.  \n  * **High‑energy, high‑luminosity optics** (strong focusing, rapid muon cooling, fast acceleration) are pursued because the physics case demands both large √s and large event samples.  \n  * **Sustainability constraints** (power consumption, cost, carbon footprint) are fed back into the design choices (e.g. staged approach: a 3 TeV step toward the 10 TeV goal) so that the machine remains feasible while still meeting the physics reach.  \n\nThus, the **physics agenda (Higgs precision, dark‑matter searches, naturalness, g‑2, LFV, etc.) directly sets the required energy, luminosity and beam quality**, and those requirements drive the **technical R&D program (muon cooling, rapid acceleration, collider ring design, cost/energy optimisation)**. The two are inseparable: every design decision is justified by a specific physics target, and every physics target is evaluated against what the machine can realistically deliver.",
+          "ground_truth_answer": "The physics goals require high centre-of-mass energy, clean electroweak initial states, and high luminosity for rare processes. These goals connect directly to machine design because muons allow circular high-energy lepton collisions with much less synchrotron radiation than electrons, but they also impose challenges from muon decay, neutrino radiation, backgrounds, cooling, acceleration, and detector shielding. Thus the same features that make the machine scientifically attractive also define the accelerator and detector design constraints.",
+          "answer_f1": 0.1958762886597938,
+          "judge": {
+            "grade": "Good",
+            "key_point_coverage": 1.0,
+            "hallucination": false,
+            "unsupported_claims": [],
+            "missing_key_points": [],
+            "abstained_correctly": false,
+            "justification": "The answer addresses all required key points: need for high energy and luminosity, clean lepton initial state, low synchrotron radiation motivating muons, challenges from muon decay, and the coupling of machine and detector design. No unsupported numerical claims are made."
+          }
+        },
+        {
+          "query": "What is meant by energy-frontier physics in the muon collider programme?",
+          "set": "set_qa40_publishable",
+          "query_type": "precise_fact",
+          "difficulty": "medium",
+          "system": "BM25",
+          "is_unanswerable": false,
+          "retrieved_chunk_ids": [
+            3210,
+            4294,
+            4277,
+            2745,
+            4282,
+            2900,
+            1420,
+            4283,
+            905,
+            2773
+          ],
+          "generated_answer": "In the muon‑collider programme “energy‑frontier physics” refers to the part of the scientific programme that exploits the very high centre‑of‑mass energy of a multi‑TeV muon collider (e.g. a 10 TeV machine) to **directly search for and study new heavy particles and phenomena that are beyond the reach of existing or lower‑energy facilities**. At such energies the collider can produce massive states (including weakly interacting massive‑particle dark‑matter candidates, heavy resonances, multi‑Higgs final states, etc.) and can probe the Standard Model at unprecedented momentum transfers, thereby acting as a discovery machine rather than only a precision‑measurement instrument. This high‑energy capability is what is meant by the energy‑frontier aspect of the muon‑collider physics program.",
+          "ground_truth_answer": "Energy-frontier physics refers to using the collider to probe the highest accessible energies and correspondingly the shortest distance scales. In the muon collider context this includes direct searches for heavy new states and indirect sensitivity through high-energy electroweak processes, vector-boson scattering, and precision measurements whose deviations could reveal new physics.",
+          "answer_f1": 0.26285714285714284,
+          "judge": {
+            "grade": "Below Average",
+            "key_point_coverage": 0.4,
+            "hallucination": false,
+            "unsupported_claims": [],
+            "missing_key_points": [
+              "shortest distance scales",
+              "indirect sensitivity through deviations",
+              "high-energy electroweak processes"
+            ],
+            "abstained_correctly": false,
+            "justification": "The answer mentions high energies and direct searches but omits several required key points such as probing shortest distance scales, indirect sensitivity via deviations, and high‑energy electroweak processes. No hallucinated facts are present, but coverage of the required concepts is incomplete."
+          }
+        },
+        {
+          "query": "What is said about the muon collider as an efficient machine in terms of power per luminosity?",
+          "set": "set_qa40_publishable",
+          "query_type": "precise_fact",
+          "difficulty": "easy",
+          "system": "BM25",
+          "is_unanswerable": false,
+          "retrieved_chunk_ids": [
+            3195,
+            3194,
+            2499,
+            5664,
+            631,
+            4290,
+            1377,
+            4648,
+            1157,
+            1918
+          ],
+          "generated_answer": "The reports state that a high‑energy muon collider would be **the most efficient machine when judged by the amount of power required per unit of luminosity** – i.e. it delivers the greatest luminosity for a given power consumption. This efficiency is highlighted as a key advantage in the context of a global push toward more energy‑efficient and sustainable scientific facilities.",
+          "ground_truth_answer": "The muon collider is described as potentially efficient in power per luminosity because it can reach high lepton-collider energies in a compact circular machine. The reduced synchrotron radiation of muons compared with electrons is central to this argument, and the power efficiency is part of the sustainability motivation for the programme.",
+          "answer_f1": 0.42857142857142855,
+          "judge": {
+            "grade": "Poor",
+            "key_point_coverage": 0.25,
+            "hallucination": false,
+            "unsupported_claims": [],
+            "missing_key_points": [
+              "reduced synchrotron radiation",
+              "compact circular machine",
+              "sustainability motivation"
+            ],
+            "abstained_correctly": false,
+            "justification": "The answer only mentions power per luminosity and calls the muon collider efficient, but it omits the crucial points about reduced synchrotron radiation, the compact circular design, and the sustainability motivation, resulting in low coverage of the required key points."
+          }
+        }
+      ]
+    },
+    "Dense": {
+      "scalar_metrics": {
+        "Good_rate": 0.6,
+        "Satisfactory_or_Good_rate": 0.6,
+        "Mean_grade_score": 0.7333333333333334,
+        "Mean_answer_token_F1": 0.24694594872019043,
+        "Mean_key_point_coverage": 0.73,
+        "Hallucination_rate": 0.0,
+        "Correct_abstention_rate": null,
+        "ParseError_rate": 0.0,
+        "n": 5
+      },
+      "examples": [
+        {
+          "query": "What are the main motivations for building a muon collider?",
+          "set": "set_qa40_publishable",
+          "query_type": "broad_synthesis",
+          "difficulty": "medium",
+          "system": "Dense",
+          "is_unanswerable": false,
+          "retrieved_chunk_ids": [
+            3198,
+            3195,
+            2298,
+            101,
+            4910,
+            2499,
+            5598,
+            5597,
+            2590,
+            135
+          ],
+          "generated_answer": "The main motivations for building a muon collider are:\n\n* **Access to the highest centre‑of‑mass energies in a compact machine** – Because muons are ∼200 times heavier than electrons they radiate far less synchrotron radiation, so they can be accelerated in a circular ring to multi‑TeV (10–100 TeV) energies while keeping the accelerator size modest (tens‑to‑hundreds of kilometres). This makes a muon collider the most “energy‑efficient’’ way to reach the energy frontier.\n\n* **Fundamental‑particle collisions with a clean, non‑QCD environment** – Unlike proton‑proton colliders, muon‑muon collisions involve point‑like particles, so the full beam energy is available for producing new states and the backgrounds are far smaller. This combines the discovery reach of hadron machines with the precision of lepton machines.\n\n* **Very high luminosity in a multi‑pass ring** – Storing many bunches and allowing many turns gives large integrated luminosities, which together with the clean final state enables precise measurements (e.g. s‑channel Higgs production, narrow‑width scans) and sensitive searches for heavy resonances (Z′, W′, heavy Higgses, etc.).\n\n* **Power‑ and cost‑efficiency** – For a given luminosity a muon collider requires less wall‑plug power than a comparable electron linear collider or a very large hadron collider, addressing the growing demand for sustainable, energy‑efficient facilities.\n\n* **Unique physics capabilities** – The heavy muon mass enhances couplings to the Higgs (allowing direct s‑channel Higgs studies) and permits very fine beam‑energy resolution (ΔE/E ≲ 10⁻³), which is crucial for threshold scans and precision measurements. The collider can also operate in µ⁺µ⁺ and µ⁻µ⁻ modes, providing additional experimental opportunities.\n\nTogether, these points make a muon collider an attractive option for both **discovery** (probing multi‑TeV scales, heavy new particles) and **precision** (high‑resolution studies of the Higgs sector and electroweak interactions) while offering a relatively compact and energy‑efficient facility.",
+          "ground_truth_answer": "A muon collider is motivated by the possibility of reaching very high centre-of-mass energies in a comparatively compact lepton-collider environment. The physics case combines clean electroweak initial states, high-energy reach, sensitivity to new physics, precision Higgs studies, and opportunities to study vector-boson fusion and scattering processes at multi-TeV energies. The accelerator motivation is that muons radiate much less synchrotron radiation than electrons, making circular high-energy lepton collisions more feasible and potentially more power efficient per unit luminosity.",
+          "answer_f1": 0.225130890052356,
+          "judge": {
+            "grade": "Good",
+            "key_point_coverage": 1.0,
+            "hallucination": false,
+            "unsupported_claims": [],
+            "missing_key_points": [],
+            "abstained_correctly": false,
+            "justification": "The answer mentions high energy reach, clean lepton environment, new physics sensitivity, precision Higgs studies, compactness/power efficiency, and reduced synchrotron radiation, matching all required key points without unsupported claims."
+          }
+        },
+        {
+          "query": "Why is a muon collider attractive for future collider physics?",
+          "set": "set_qa40_publishable",
+          "query_type": "paraphrase",
+          "difficulty": "medium",
+          "system": "Dense",
+          "is_unanswerable": false,
+          "retrieved_chunk_ids": [
+            3198,
+            101,
+            4910,
+            2499,
+            5596,
+            3195,
+            2590,
+            4864,
+            135,
+            2298
+          ],
+          "generated_answer": "A muon collider is attractive because it combines the advantages of both lepton‑ and hadron‑colliders while avoiding many of their limitations:\n\n* **Fundamental‑particle collisions** – Muons are elementary, so the collisions are clean (no parton‑distribution uncertainties) like an e⁺e⁻ machine, but they are not limited by the severe synchrotron‑radiation losses that make circular electron colliders impractical at multi‑TeV energies【1†L1-L5】.\n\n* **High centre‑of‑mass energy in a compact ring** – The muon mass (≈207 × mₑ) suppresses synchrotron radiation, allowing circular accelerators to reach tens of TeV (even > 100 TeV) in a relatively modest footprint (∼100 km)【6†L1-L5】【4†L4-L9】.\n\n* **Large luminosity and many turns** – Because muons can be stored for many revolutions, a muon collider can achieve high luminosity with moderate beam sizes, unlike linear e⁺e⁻ colliders that need a single pass【4†L4-L9】.\n\n* **Excellent energy resolution** – The beam energy spread can be as low as 0.01–0.08 % (rms), enabling precise s‑channel studies (e.g., direct Higgs production) that are difficult at other machines【2†L7-L13】.\n\n* **Power‑efficiency** – For a given luminosity the muon collider requires less electrical power than comparable proton or electron machines, an important consideration for sustainable future facilities【6†L1-L3】.\n\n* **Broad physics reach** – The clean environment and high energy give direct access to heavy resonances (Z′, W′, heavy Higgses, etc.) up to masses ≃ √s, and even beyond via associated production, providing both discovery potential and precision measurements【1†L9-L15】【4†L1-L3】.\n\nThese features make a muon collider a uniquely compelling option for exploring the energy frontier, offering both discovery reach and precision capability in a relatively compact, efficient machine.",
+          "ground_truth_answer": "It is attractive because it combines the clean experimental conditions of a lepton collider with access to multi-TeV energy scales. This supports precision Higgs and electroweak measurements, direct and indirect searches for physics beyond the Standard Model, and studies of high-energy vector-boson processes. Its compactness and potentially favourable power-per-luminosity performance are also part of the motivation.",
+          "answer_f1": 0.19335347432024172,
+          "judge": {
+            "grade": "Good",
+            "key_point_coverage": 1.0,
+            "hallucination": false,
+            "unsupported_claims": [],
+            "missing_key_points": [],
+            "abstained_correctly": false,
+            "justification": "The answer addresses all required key points: clean lepton collisions, multi‑TeV energy reach, precision Higgs/electroweak studies, BSM search potential, and compact/power‑efficient design. No unsupported facts are introduced."
+          }
+        },
+        {
+          "query": "How are physics goals and machine-design motivations connected in the muon collider case?",
+          "set": "set_qa40_publishable",
+          "query_type": "reasoning",
+          "difficulty": "hard",
+          "system": "Dense",
+          "is_unanswerable": false,
+          "retrieved_chunk_ids": [
+            3628,
+            3198,
+            299,
+            4305,
+            5596,
+            2590,
+            2689,
+            135,
+            2830,
+            4864
+          ],
+          "generated_answer": "The physics program that a muon collider is meant to serve determines almost every aspect of the machine’s design, and the design in turn makes those physics goals attainable.\n\n* **Energy‑frontier reach** – The primary physics goal is to explore the highest possible centre‑of‑mass energies (multi‑TeV) in order to produce heavy new states ( \\(Z′,W′\\), heavy Higgses, leptoquarks, etc.) either on‑shell or in association with a vector boson.  Because the collider must be able to **directly annihilate a lepton pair** at a given \\(\\sqrt{s}\\), the accelerator has to deliver muon beams at multi‑TeV energies.  This requirement leads to the **circular, compact layout** that exploits the muon’s large mass: synchrotron radiation is negligible, so a circular ring can reach the desired energy without the length and cost of a linear electron machine (Context 3).\n\n* **Precision measurements** – A second physics driver is the ability to make very clean, high‑precision measurements of electroweak processes, Higgs couplings and the muon‑specific anomalies (e.g. \\((g-2)_\\mu\\)).  To obtain the needed statistical power the machine must provide **very high luminosity** while keeping the experimental environment free of QCD backgrounds.  The design therefore emphasizes **high beam intensity, strong focusing (small \\(\\beta^*\\)), and a clean lepton‑lepton initial state** (Context 2).\n\n* **Muon‑specific BSM searches** – Models that couple preferentially to muons (muon‑philic or muon‑specific BSM scenarios) benefit from the fact that the primary beams are muons themselves.  This physics motivation pushes the design toward **maximising the muon‑beam quality and minimizing beam‑induced backgrounds** (e.g. neutrino radiation, detector backgrounds from muon decay), which in turn shapes the cooling, acceleration and shielding concepts of the accelerator (Context 3, 6).\n\nIn summary, the **physics goals** (reach the energy frontier, achieve precision electroweak/Higgs measurements, probe muon‑philic new physics) dictate the **machine‑design motivations** (circular compact ring with negligible synchrotron loss, multi‑TeV muon beams, ultra‑high luminosity, low‑background environment).  The design choices are therefore a direct response to the desired scientific capabilities of the muon collider.",
+          "ground_truth_answer": "The physics goals require high centre-of-mass energy, clean electroweak initial states, and high luminosity for rare processes. These goals connect directly to machine design because muons allow circular high-energy lepton collisions with much less synchrotron radiation than electrons, but they also impose challenges from muon decay, neutrino radiation, backgrounds, cooling, acceleration, and detector shielding. Thus the same features that make the machine scientifically attractive also define the accelerator and detector design constraints.",
+          "answer_f1": 0.20673076923076922,
+          "judge": {
+            "grade": "Good",
+            "key_point_coverage": 1.0,
+            "hallucination": false,
+            "unsupported_claims": [],
+            "missing_key_points": [],
+            "abstained_correctly": false,
+            "justification": "The answer addresses all required key points: high energy and luminosity needs, clean lepton initial state, low synchrotron radiation advantage of muons, challenges from muon decay and resulting detector issues, and the coupling between machine and detector design. No unsupported facts or hallucinations are present."
+          }
+        },
+        {
+          "query": "What is meant by energy-frontier physics in the muon collider programme?",
+          "set": "set_qa40_publishable",
+          "query_type": "precise_fact",
+          "difficulty": "medium",
+          "system": "Dense",
+          "is_unanswerable": false,
+          "retrieved_chunk_ids": [
+            3430,
+            3198,
+            2830,
+            5596,
+            4864,
+            3203,
+            3628,
+            4306,
+            471,
+            577
+          ],
+          "generated_answer": "In the muon‑collider programme “energy‑frontier physics’’ refers to the part of the scientific case that exploits the collider’s ability to reach the highest possible centre‑of‑mass energies.  Because muons are elementary particles, a circular muon collider can deliver multi‑TeV √s in a compact ring, giving direct access to the shortest distance scales and to the production of the heaviest new states (e.g. Z′, W′, heavy Higgses or other particles with masses up to ≃ √s/2 and, via associated production, even close to √s).  Thus energy‑frontier physics is the study of new, heavy particles and short‑distance electroweak interactions made possible by the collider’s maximal energy reach.",
+          "ground_truth_answer": "Energy-frontier physics refers to using the collider to probe the highest accessible energies and correspondingly the shortest distance scales. In the muon collider context this includes direct searches for heavy new states and indirect sensitivity through high-energy electroweak processes, vector-boson scattering, and precision measurements whose deviations could reveal new physics.",
+          "answer_f1": 0.2926829268292683,
+          "judge": {
+            "grade": "Below Average",
+            "key_point_coverage": 0.4,
+            "hallucination": false,
+            "unsupported_claims": [],
+            "missing_key_points": [
+              "indirect sensitivity through deviations",
+              "high-energy electroweak processes"
+            ],
+            "abstained_correctly": false,
+            "justification": "The answer mentions highest energies, short distance scales, and direct heavy state searches, but omits indirect sensitivity via precision deviations and the role of high‑energy electroweak processes, resulting in partial coverage of the required key points."
+          }
+        },
+        {
+          "query": "What is said about the muon collider as an efficient machine in terms of power per luminosity?",
+          "set": "set_qa40_publishable",
+          "query_type": "precise_fact",
+          "difficulty": "easy",
+          "system": "Dense",
+          "is_unanswerable": false,
+          "retrieved_chunk_ids": [
+            3195,
+            100,
+            135,
+            101,
+            54,
+            2708,
+            1676,
+            719,
+            1420,
+            1197
+          ],
+          "generated_answer": "The report states that a muon collider would be **the most efficient lepton‑machine when judged by the amount of power required per unit of luminosity** – i.e. it offers the best power‑per‑luminosity performance of any proposed collider. (See the opening sentence of the 2024 Muon‑Collider Forum report.)",
+          "ground_truth_answer": "The muon collider is described as potentially efficient in power per luminosity because it can reach high lepton-collider energies in a compact circular machine. The reduced synchrotron radiation of muons compared with electrons is central to this argument, and the power efficiency is part of the sustainability motivation for the programme.",
+          "answer_f1": 0.3168316831683168,
+          "judge": {
+            "grade": "Below Average",
+            "key_point_coverage": 0.25,
+            "hallucination": false,
+            "unsupported_claims": [],
+            "missing_key_points": [
+              "reduced synchrotron radiation",
+              "compact circular machine",
+              "sustainability motivation"
+            ],
+            "abstained_correctly": false,
+            "justification": "The answer only mentions power‑per‑luminosity and omits the other three required points, resulting in partial coverage."
+          }
+        }
+      ]
+    }
+  }
+}

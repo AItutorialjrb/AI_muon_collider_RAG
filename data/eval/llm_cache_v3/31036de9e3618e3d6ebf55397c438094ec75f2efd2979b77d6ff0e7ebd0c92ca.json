@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor\",\n  \"key_point_coverage\": 1.0,\n  \"hallucination\": true,\n  \"unsupported_claims\": [\n    \"10^7 Higgs bosons and 3.6×10^4 Higgs pairs at a 10 TeV muon collider with 10 ab⁻¹\",\n    \"better than 10% precision on the trilinear coupling\",\n    \"exceeding sensitivity of a 100 TeV proton collider for composite Higgs models\"\n  ],\n  \"missing_key_points\": [],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer correctly mentions the lepton‑collider environment, direct s‑channel production, contrast with hadron colliders, and cleaner initial state, but it also includes unsupported numerical claims and detailed hadron‑collider comparisons that are not allowed, leading to hallucination.\"\n}"
+}

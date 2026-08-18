@@ -1,0 +1,3 @@
+{
+  "content": "The studies that have been done for a muon‑collider detector show that the only way to reject the overwhelming beam‑induced background (BIB) is to keep a very narrow time window around the bunch‑crossing.  In the tracking system a resolution of **30 ps (vertex detector) to 60 ps (inner/outer tracker)** is required, while the calorimeters need a resolution of **≈ 100 ps**.  With a timing resolution at the **30 ps level (or better)** the out‑of‑time BIB can be essentially eliminated, allowing the detector to operate with negligible background contamination."
+}

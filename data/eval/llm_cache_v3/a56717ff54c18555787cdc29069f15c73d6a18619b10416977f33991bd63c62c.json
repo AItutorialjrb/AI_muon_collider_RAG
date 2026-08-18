@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor | Below Average\",\n  \"key_point_coverage\": \"Incomplete\",\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": \"Main motivations such as precision measurements, energy reach, luminosity requirements, and new physics sensitivity were not clearly articulated.\"\n}"
+}

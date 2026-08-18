@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Satisfactory\",\n  \"key_point_coverage\": 0.8,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"trade-off with physics acceptance\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer correctly describes blocking/absorbing secondary particles, reducing background flux, placement near the interaction region, and shaping detector acceptance, but it does not mention the trade‑off with physics acceptance, so one required point is missing.\"\n}"
+}

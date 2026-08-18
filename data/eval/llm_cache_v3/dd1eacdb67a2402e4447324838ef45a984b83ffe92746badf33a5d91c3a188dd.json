@@ -1,0 +1,3 @@
+{
+  "content": "The beam‑induced background (BIB) produces a diffuse, high‑rate flux of low‑momentum, out‑of‑time photons, neutrons and e⁺/e⁻ that can deposit large amounts of energy in the detector.  This requires a machine‑detector interface that:\n\n* **provides heavy shielding** (e.g., tungsten nozzles cladded with borated polyethylene) to reduce the BIB rate and energy by several orders of magnitude, and  \n* **limits the detector acceptance** to polar angles θ > 10° so that only the most forward‑shielded region is exposed.\n\nThus, the main MDI challenge is designing sufficient shielding and angular cuts to suppress the BIB while preserving physics acceptance."
+}

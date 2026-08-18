@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Satisfactory\",\n  \"key_point_coverage\": 0.75,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\"sustainability depends on implementation\"],\n  \"abstained_correctly\": false,\n  \"justification\": \"The generated answer correctly covers 3 of 4 required key points (less synchrotron radiation than electrons, compact circular lepton collider, power per luminosity) with all factual claims supported by the provided retrieved context and no hallucinations. It omits the required key point that practical sustainability depends on accelerator design, luminosity goals, and technical implementation.\"\n}"
+}

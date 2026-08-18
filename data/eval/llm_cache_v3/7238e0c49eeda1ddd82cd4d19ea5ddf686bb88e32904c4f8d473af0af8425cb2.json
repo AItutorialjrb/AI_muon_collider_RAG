@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\":\"Good\",\n  \"key_point_coverage\": 1.0,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer correctly addresses all required key points: multi-TeV regime, muons radiating electroweak bosons, growing importance of VBF/VBS, EWSB and Higgs/gauge couplings, and aQGC sensitivity, with no unsupported facts or hallucinations.\"\n}"
+}

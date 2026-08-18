@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Below Average\",\n  \"key_point_coverage\": 1.0,\n  \"hallucination\": true,\n  \"unsupported_claims\": [\n    \"Muons are fundamental, yielding precise, interpretable collisions.\",\n    \"No practical γγ or µγ options.\"\n  ],\n  \"missing_key_points\": [],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer correctly lists all required key points, but it contains unsupported statements (e.g., claims about γγ/µγ options) that are not supported by the provided context, leading to hallucination.\"\n}"
+}

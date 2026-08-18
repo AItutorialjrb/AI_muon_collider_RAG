@@ -1,0 +1,3 @@
+{
+  "content": "The best evidence from the provided context is the right panel of Figure 2, which plots the time of arrival of beam-induced background (BIB) particles at the detector entry point relative to the beam bunch crossing time for different BIB components. The context notes only minimally-shielded interaction point leakage (photons, electrons) produces peaks around zero (synchronized with the beam crossing), while other BIB components (neutrons, charged hadrons) arrive at non-zero times, confirming asynchronous arrival relative to the beam crossing. This asynchronous arrival is also explicitly listed as a core property of BIB particles in the text, with the Figure 2 data cited as support."
+}

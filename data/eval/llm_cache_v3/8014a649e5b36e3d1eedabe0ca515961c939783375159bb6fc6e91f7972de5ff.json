@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Good\",\n  \"key_point_coverage\": \"The physics goals (precision Higgs, BSM searches, electroweak studies) directly drive the muon collider design choices, while machine constraints like energy, luminosity, and beam lifetime shape what is achievable.\",\n  \"hallucination\": false,\n  \"unsupported_claims\": []\n}"
+}

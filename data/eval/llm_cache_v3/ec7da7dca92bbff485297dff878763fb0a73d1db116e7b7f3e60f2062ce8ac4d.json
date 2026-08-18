@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Satisfactory\",\n  \"key_point_coverage\": 1.0,\n  \"hallucination\": true,\n  \"unsupported_claims\": [\n    \"tens‑to‑hundreds of femtobarns at √s = 10 TeV (see Table 1 in the “Electroweak couplings of the Higgs boson at a multi‑TeV muon collider” study)\"\n  ],\n  \"missing_key_points\": [],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer covers all required key points (muon Yukawa coupling, s‑channel production, importance of beam‑energy spread, QCD‑dominated hadron collider production, and clean lepton environment). However it introduces a specific cross‑section figure that is not supported by the retrieved context, constituting a hallucination.\"\n}"
+}

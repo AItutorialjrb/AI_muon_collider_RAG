@@ -1,0 +1,3 @@
+{
+  "content": "```json\n{\n  \"grade\": \"Below Average\",\n  \"key_point_coverage\": 0.6,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"power per luminosity\",\n    \"physics goals require high energy\"\n  ],\n  \"abstained_correctly\": true,\n  \"justification\": \"The answer covers some key points like clean lepton environment and compactness, but misses important aspects like power per luminosity and doesn't explicitly state that physics goals require high energy. The answer correctly abstains from making unsupported claims about technical feasibility or providing cost values.\"\n}\n```"
+}

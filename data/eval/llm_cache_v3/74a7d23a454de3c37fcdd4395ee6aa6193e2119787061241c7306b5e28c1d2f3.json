@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor\",\n  \"key_point_coverage\": 0.0,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"hybrid is strongest first-stage retriever\",\n    \"agentic decomposition can dilute top-rank precision\",\n    \"protect top-k evidence\",\n    \"agentic subqueries expand evidence\",\n    \"useful for complex reasoning\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The response claimed no relevant context and gave no answer, missing all required key points.\"\n}"
+}

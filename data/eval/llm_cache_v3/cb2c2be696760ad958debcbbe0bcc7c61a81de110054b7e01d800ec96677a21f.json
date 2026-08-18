@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor\",\n  \"key_point_coverage\": 1.0,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [],\n  \"abstained_correctly\": false,\n  \"justification\": \"All required key points are covered, but the answer is overly verbose and structured differently from the ground truth. The ground truth emphasizes a concise, focused summary, while the generated answer includes additional details (e.g., comparisons to other colliders, bunch crossing rates) that, while accurate, dilute the core message. The grade reflects structural and conciseness issues despite full key point coverage.\"\n}"
+}

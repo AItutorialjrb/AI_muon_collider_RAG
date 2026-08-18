@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Good\",\n  \"key_point_coverage\": 1.0,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [],\n  \"abstained_correctly\": false,\n  \"justification\": \"The response covers all required key points: multi-TeV regime, muons radiate electroweak bosons, VBF/VBS grows in importance, EWSB and Higgs/gauge couplings, aQGC sensitivity. It does not invent unsupported facts or numerical results. The response is concise and directly addresses the query, providing a clear and accurate explanation of the importance of vector-boson scattering and vector-boson fusion at multi-TeV muon colliders.\"\n}"
+}

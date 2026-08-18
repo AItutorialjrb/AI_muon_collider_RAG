@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor\",\n  \"key_point_coverage\": 0.0,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"correct paper can be useful even if exact chunk differs\",\n    \"chunk-level measures evidence localisation\",\n    \"source-level measures document retrieval\",\n    \"scientific literature search context\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The generated answer covers none of the four required key points, instead providing general, plausible reasons for source-level retrieval that are not aligned with the ground truth. No hallucinated or unsupported claims are present, but all mandatory key points are missing, resulting in 0.0 key point coverage.\"\n}"
+}

@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor\",\n  \"key_point_coverage\": 0.2,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"non-abelian gauge interactions\",\n    \"aTGC/aQGC or EFT sensitivity\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer lists several multi‑boson final states but omits key concepts required by the ground truth, such as the role of non‑abelian gauge interactions and the sensitivity to anomalous triple/quartic gauge couplings or EFT operators. Consequently, it fails to cover important key points.\"\n}"
+}

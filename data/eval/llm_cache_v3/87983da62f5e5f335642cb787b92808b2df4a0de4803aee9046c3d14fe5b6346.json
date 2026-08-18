@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Good\",\n  \"key_point_coverage\": 0.0,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"unanswerable\",\n    \"no official experimental ZZZ measurement at a muon collider\",\n    \"distinguish studies from measurements\",\n    \"do not invent luminosity\"\n  ],\n  \"abstained_correctly\": true,\n  \"justification\": \"The answer correctly states that the information is not present and does not fabricate any data, but it does not explicitly enumerate the required key points.\"\n}"
+}

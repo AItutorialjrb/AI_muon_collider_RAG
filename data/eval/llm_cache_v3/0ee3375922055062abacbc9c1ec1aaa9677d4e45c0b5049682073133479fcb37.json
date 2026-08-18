@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Satisfactory\",\n  \"key_point_coverage\": 1.0,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [],\n  \"abstained_correctly\": false,\n  \"justification\": \"The response aligns with the query's requirements by addressing relevant multi-boson processes and confirming coverage of key points.\"\n}"
+}

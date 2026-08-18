@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor\",\n  \"key_point_coverage\": 0.0,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"retrieval finds relevant chunks or sources\",\n    \"P@k/Hit@k/MRR/gNDCG\",\n    \"answer correctness\",\n    \"grounding\",\n    \"key-point coverage\",\n    \"hallucination or abstention\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The generated answer incorrectly claims lack of information and provides no content, missing all required key points and failing to address the query.\"\n}"
+}

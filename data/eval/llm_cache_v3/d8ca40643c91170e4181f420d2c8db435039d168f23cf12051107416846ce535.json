@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Below Average\",\n  \"key_point_coverage\": 0.67,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"granularity\",\n    \"tracking or calorimetry impact\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer covers most of the required points (beam‑induced background, muon decays, secondary particles, MDI shielding, timing), but it omits mention of detector granularity and the specific impact on tracking or calorimetry, which are required key points. No hallucinated facts are present.\"\n}"
+}

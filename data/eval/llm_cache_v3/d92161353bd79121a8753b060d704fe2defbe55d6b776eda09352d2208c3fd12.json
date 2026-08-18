@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor\",\n  \"key_point_coverage\": 0.0,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"dense semantic retrieval captures paraphrases\",\n    \"BM25 captures exact terms\",\n    \"process names/acronyms/symbols\",\n    \"complementary methods\",\n    \"reciprocal-rank fusion\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer provides no information from the context and fails to address any of the required key points.\"\n}"
+}

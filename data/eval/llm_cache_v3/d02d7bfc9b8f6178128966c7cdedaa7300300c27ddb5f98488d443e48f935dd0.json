@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor\",\n  \"key_point_coverage\": 0,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": []\n}"
+}

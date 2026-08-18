@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Good\",\n  \"key_point_coverage\": 1.0,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [],\n  \"abstained_correctly\": true,\n  \"justification\": \"The response correctly identifies the query as unanswerable from the provided corpus, abstains from fabricating data, and includes all required key points.\"\n}"
+}

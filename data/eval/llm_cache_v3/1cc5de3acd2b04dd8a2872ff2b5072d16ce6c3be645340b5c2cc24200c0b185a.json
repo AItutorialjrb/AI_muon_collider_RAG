@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor\",\n  \"key_point_coverage\": 0.0,\n  \"hallucination\": true,\n  \"unsupported_claims\": [\n    \"Grounded answers must align with the empirical data and theoretical frameworks presented in the context.\"\n  ],\n  \"missing_key_points\": [\n    \"claims supported by retrieved evidence\",\n    \"no invented physics claims\",\n    \"no unsupported numbers or process names\",\n    \"abstain when evidence is insufficient\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer does not reflect any of the required key points, incorrectly states a generic definition, and fails to mention evidence support or abstention.\"\n}"
+}

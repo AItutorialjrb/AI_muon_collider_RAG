@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Satisfactory\",\n  \"key_point_coverage\": 0.6,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"shape detector acceptance\",\n    \"trade‑off with physics acceptance\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer correctly describes how shielding nozzles block/absorb secondary particles, reduce background flux, and are placed near the interaction region. However, it does not discuss how the nozzles shape the detector acceptance or the trade‑off between background suppression and physics acceptance, which are required key points.\"\n}"
+}

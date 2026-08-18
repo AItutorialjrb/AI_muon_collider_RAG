@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor | Below Average\",\n  \"key_point_coverage\": 0,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [],\n  \"justification\": \"The query lacks sufficient context and specific details to evaluate the machine-detector interface challenge posed by beam-induced background. Key references and technical depth are insufficient.\"\n}"
+}

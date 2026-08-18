@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Good\",\n  \"key_point_coverage\": 1.0,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer correctly states that shielding nozzles block/absorb secondary particles, reduce detector background flux, are placed near the interaction region, shape the detector acceptance, and notes the trade‑off between background suppression and physics acceptance without adding unsupported details.\"\n}"
+}

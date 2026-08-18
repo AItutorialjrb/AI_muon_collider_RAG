@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Good\",\n  \"key_point_coverage\": 1.0,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer correctly mentions that beam‑induced backgrounds arrive asynchronously, timing allows rejection of out‑of‑time hits, reduces occupancies, and improves tracking and calorimetry, thereby supporting reconstruction. No unsupported facts are present.\"\n}"
+}

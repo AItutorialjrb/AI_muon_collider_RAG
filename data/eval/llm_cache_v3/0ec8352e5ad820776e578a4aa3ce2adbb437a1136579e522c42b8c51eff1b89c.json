@@ -1,0 +1,3 @@
+{
+  "content": "The system should explicitly state that it does not have enough information to answer the question. It should not fabricate numbers or claims, and it should not provide a vague or uncertain response. A concise, grounded reply would be:\n\n> “I’m sorry, but I don’t have enough information to answer that question.”"
+}

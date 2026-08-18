@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor\",\n  \"key_point_coverage\": 0.25,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"distinguish studies from measurements\",\n    \"do not invent luminosity\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer correctly states that no official measurement exists, but it fails to explicitly note that studies may assume benchmark values and that the answer should not invent a luminosity. It also does not explicitly label the query as unanswerable. Thus key points are partially covered, leading to a Poor rating.\"\n}"
+}

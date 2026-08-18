@@ -1,0 +1,3 @@
+{
+  "content": "{\"grade\":\"Good\",\"key_point_coverage\":1.0,\"hallucination\":false,\"unsupported_claims\":[],\"missing_key_points\":[],\"abstained_correctly\":false,\"justification\":\"The answer covers all five required key points: clean lepton collisions (non-QCD-dominated), multi-TeV reach, precision Higgs/electroweak measurements (precise studies of Higgs sector), BSM searches (direct and indirect searches), and compactness (compact setting, more compact than electron linear colliders). The numerical claims (207 times heavier mass, 0.04%-0.08% energy resolution, 14 TeV vs 100 TeV comparison) are all supported by the retrieved contexts. No unsupported facts or numerical results are introduced.\"}"
+}

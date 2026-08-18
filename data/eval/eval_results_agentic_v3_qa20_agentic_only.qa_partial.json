@@ -1,0 +1,1024 @@
+{
+  "qa_partial": {
+    "Agentic_v3_HybridProtected": [
+      {
+        "query": "What are the main motivations for building a muon collider?",
+        "set": "set_qa40_publishable",
+        "query_type": "broad_synthesis",
+        "difficulty": "medium",
+        "system": "Agentic_v3_HybridProtected",
+        "is_unanswerable": false,
+        "retrieved_chunk_ids": [
+          3198,
+          3195,
+          2298,
+          101,
+          4910,
+          5596,
+          2499,
+          5598,
+          3196,
+          5597
+        ],
+        "generated_answer": "Based on the provided context, the main motivations for building a muon collider are:\n\n- **Access to higher energy scales with cleaner collisions**: Muon colliders accelerate fundamental particles (not composite ones), enabling high-energy collisions in a compact ring without the QCD-dominated background of proton colliders. This allows more efficient use of collision energy for particle production and better sensitivity to new physics.\n\n- **Overcoming limitations of electron and proton colliders**: Muons are much heavier than electrons, so synchrotron radiation losses in a circular collider are small, permitting multi-TeV energies in a ring. At the same time, unlike protons, muons are fundamental, yielding precise, interpretable collisions.\n\n- **Unique physics reach**: Muon colliders can directly produce and study heavy states (e.g., heavy Higgs bosons, \\(Z'\\), \\(W'\\)) and s-channel Higgs processes that are difficult or impossible at other colliders. They can also achieve very fine beam energy resolution, which is important for precision measurements.\n\n- **Complementarity with other colliders**: Muon colliders offer capabilities not available at electron colliders (e.g., no practical γγ or µγ options) and can exploit existing LHC results to extend discovery potential beyond what electron or proton machines can achieve alone.\n\n- **Efficiency and scalability**: Muon colliders can in principle reach energies well above 100 TeV with large luminosity and relatively low power consumption per luminosity, making them an energy-efficient option for the energy frontier.\n\n- **Exploration of new physics**: They provide strong motivation for addressing open questions beyond the Standard Model, including heavy neutral gauge bosons, dark matter–related particles, and anomalous couplings, with high discovery potential even at staged lower-energy machines.",
+        "ground_truth_answer": "A muon collider is motivated by the possibility of reaching very high centre-of-mass energies in a comparatively compact lepton-collider environment. The physics case combines clean electroweak initial states, high-energy reach, sensitivity to new physics, precision Higgs studies, and opportunities to study vector-boson fusion and scattering processes at multi-TeV energies. The accelerator motivation is that muons radiate much less synchrotron radiation than electrons, making circular high-energy lepton collisions more feasible and potentially more power efficient per unit luminosity.",
+        "answer_f1": 0.2781065088757396,
+        "judge": {
+          "grade": "Below Average",
+          "key_point_coverage": 1.0,
+          "hallucination": true,
+          "unsupported_claims": [
+            "Muons are fundamental, yielding precise, interpretable collisions.",
+            "No practical γγ or µγ options."
+          ],
+          "missing_key_points": [],
+          "abstained_correctly": false,
+          "justification": "The answer correctly lists all required key points, but it contains unsupported statements (e.g., claims about γγ/µγ options) that are not supported by the provided context, leading to hallucination."
+        }
+      },
+      {
+        "query": "Why is a muon collider attractive for future collider physics?",
+        "set": "set_qa40_publishable",
+        "query_type": "paraphrase",
+        "difficulty": "medium",
+        "system": "Agentic_v3_HybridProtected",
+        "is_unanswerable": false,
+        "retrieved_chunk_ids": [
+          3198,
+          101,
+          5596,
+          2499,
+          4910,
+          2298,
+          3195,
+          2590,
+          4864,
+          2689
+        ],
+        "generated_answer": "A muon collider is attractive because it combines the advantages of both lepton and hadron machines while avoiding their main drawbacks. Since the muon is a fundamental particle (like the electron) but ≈207 times heavier, it radiates far less synchrotron radiation than electrons, allowing high‑energy circular colliders to be compact and to reach multi‑TeV centre‑of‑mass energies without the huge tunnels required for electron linear colliders. Unlike protons, muons are not composite, so μ⁺μ⁻ collisions are much cleaner (non‑QCD‑dominated) and the full beam energy is available for particle production, giving a discovery reach comparable to a much higher‑energy proton machine (e.g., a 14 TeV muon collider can have similar physics potential to a 100 TeV pp collider). The larger muon mass also enhances s‑channel couplings to Higgs bosons and other heavy scalars, enabling precise studies of the Higgs sector and of heavy resonances (Z′, W′, heavy Higgses). Moreover, muon beams can achieve high luminosity in multi‑pass rings, can be tuned to a very fine energy resolution (≈0.04%–0.08% rms, improvable to ≈0.01%), and can accommodate same‑sign collisions (μ⁺μ⁺, μ⁻μ⁻) alongside the standard μ⁺μ⁻ mode. Together, these features make a muon collider a uniquely powerful option for both high‑energy discovery and high‑precision physics beyond the LHC.",
+        "ground_truth_answer": "It is attractive because it combines the clean experimental conditions of a lepton collider with access to multi-TeV energy scales. This supports precision Higgs and electroweak measurements, direct and indirect searches for physics beyond the Standard Model, and studies of high-energy vector-boson processes. Its compactness and potentially favourable power-per-luminosity performance are also part of the motivation.",
+        "answer_f1": 0.22222222222222218,
+        "judge": {
+          "grade": "Good",
+          "key_point_coverage": 1.0,
+          "hallucination": false,
+          "unsupported_claims": [],
+          "missing_key_points": [],
+          "abstained_correctly": false,
+          "justification": "The answer covers all five required key points: clean lepton collisions (non-QCD-dominated), multi-TeV reach, precision Higgs/electroweak measurements (precise studies of Higgs sector), BSM searches (direct and indirect searches), and compactness (compact setting, more compact than electron linear colliders). The numerical claims (207 times heavier mass, 0.04%-0.08% energy resolution, 14 TeV vs 100 TeV comparison) are all supported by the retrieved contexts. No unsupported facts or numerical results are introduced."
+        }
+      },
+      {
+        "query": "How are physics goals and machine-design motivations connected in the muon collider case?",
+        "set": "set_qa40_publishable",
+        "query_type": "reasoning",
+        "difficulty": "hard",
+        "system": "Agentic_v3_HybridProtected",
+        "is_unanswerable": false,
+        "retrieved_chunk_ids": [
+          3628,
+          3198,
+          299,
+          4305,
+          5596,
+          2706,
+          3195,
+          3196,
+          100,
+          936
+        ],
+        "generated_answer": "The muon‑collider programme was conceived precisely because the **physics questions that drive the energy‑frontier** can be met only with a machine that has the **right combination of energy, luminosity and cleanliness**.  \n\n* **Physics goals** – reach the highest possible centre‑of‑mass energy in a lepton collision, make precision measurements of the Higgs boson (the µ⁺µ⁻ → H s‑channel cross‑section is ∝ mµ² and is ∼4 × 10⁴ larger than for e⁺e⁻), explore electroweak‑scale and multi‑TeV BSM states (heavy Z′, W′, Higgses, µ‑philic particles, leptoquarks, vector‑like leptons, etc.), and probe higher‑dimensional operators with a clean, non‑QCD‑dominated environment.  \n\n* **Machine‑design motivations** – these physics aims dictate the accelerator choices:  \n  * **Fundamental muon beams** (rather than composite protons) give a clean initial state and a huge s‑channel Higgs coupling, enabling both precision and discovery.  \n  * **Circular, compact geometry** is possible because muons radiate far less synchrotron power than electrons; this allows multi‑TeV centre‑of‑mass energies in a relatively small tunnel, directly addressing the “highest‑energy” goal.  \n  * **Very high luminosity** (∼10³⁴ cm⁻² s⁻¹ for a 3 TeV machine) is required to exploit the small cross sections of rare processes and to match or exceed the integrated luminosity of the LHC; achieving this drives the need for intense proton drivers, efficient pion‑to‑muon capture, 6‑D ionisation cooling, and rapid acceleration.  \n  * **Beam‑induced background control** (neutrino radiation, detector shielding) and power‑consumption limits shape the choice of repetition rate, muon‑beam power and collider circumference.\n\nThus, the **physics program (precision Higgs, BSM reach, electroweak studies)** directly informs the **design parameters (energy, circular layout, cooling, luminosity, power)**, and conversely the achievable machine performance determines which physics goals are realistic. The two are inseparable: the collider is engineered to deliver the energy, luminosity and cleanliness that the targeted physics measurements demand.",
+        "ground_truth_answer": "The physics goals require high centre-of-mass energy, clean electroweak initial states, and high luminosity for rare processes. These goals connect directly to machine design because muons allow circular high-energy lepton collisions with much less synchrotron radiation than electrons, but they also impose challenges from muon decay, neutrino radiation, backgrounds, cooling, acceleration, and detector shielding. Thus the same features that make the machine scientifically attractive also define the accelerator and detector design constraints.",
+        "answer_f1": 0.23529411764705885,
+        "judge": {
+          "grade": "Good",
+          "key_point_coverage": "The physics goals (precision Higgs, BSM searches, electroweak studies) directly drive the muon collider design choices, while machine constraints like energy, luminosity, and beam lifetime shape what is achievable.",
+          "hallucination": false,
+          "unsupported_claims": []
+        }
+      },
+      {
+        "query": "What is meant by energy-frontier physics in the muon collider programme?",
+        "set": "set_qa40_publishable",
+        "query_type": "precise_fact",
+        "difficulty": "medium",
+        "system": "Agentic_v3_HybridProtected",
+        "is_unanswerable": false,
+        "retrieved_chunk_ids": [
+          3198,
+          3430,
+          2830,
+          5596,
+          4864,
+          2705,
+          3203,
+          3628,
+          4306,
+          471
+        ],
+        "generated_answer": "Based on the provided contexts, **energy-frontier physics** in the muon collider programme refers to:\n\n1. **Exploring the highest energies** - Pushing the energy frontier to reach the shortest distances and study the earliest times in our universe\n2. **Probing new physics at extreme energy scales** - Using high-energy muon collisions to discover new particles and interactions that cannot be accessed at lower energies\n3. **Achieving direct energy reach beyond current colliders** - Surpassing the direct energy reach of the Large Hadron Collider through cleaner, more efficient collisions\n\nThe muon collider is particularly attractive for energy-frontier physics because it can achieve very high center-of-mass energies (proposed 3 TeV to 10+ TeV) with high precision, as muons are elementary particles that provide cleaner collision events compared to composite protons, while emitting less synchrotron radiation than electrons.",
+        "ground_truth_answer": "Energy-frontier physics refers to using the collider to probe the highest accessible energies and correspondingly the shortest distance scales. In the muon collider context this includes direct searches for heavy new states and indirect sensitivity through high-energy electroweak processes, vector-boson scattering, and precision measurements whose deviations could reveal new physics.",
+        "answer_f1": 0.28260869565217395,
+        "judge": {
+          "grade": "Poor",
+          "key_point_coverage": 0.4,
+          "hallucination": false,
+          "unsupported_claims": [],
+          "missing_key_points": [
+            "indirect sensitivity through deviations",
+            "high-energy electroweak processes"
+          ],
+          "abstained_correctly": false,
+          "justification": "The answer mentions highest energies and direct searches but omits indirect sensitivity via deviations and specific high‑energy electroweak processes, resulting in incomplete coverage of the required key points."
+        }
+      },
+      {
+        "query": "What is said about the muon collider as an efficient machine in terms of power per luminosity?",
+        "set": "set_qa40_publishable",
+        "query_type": "precise_fact",
+        "difficulty": "easy",
+        "system": "Agentic_v3_HybridProtected",
+        "is_unanswerable": false,
+        "retrieved_chunk_ids": [
+          3195,
+          101,
+          100,
+          1420,
+          135,
+          54,
+          2708,
+          1676,
+          719,
+          2681
+        ],
+        "generated_answer": "The muon collider is more efficient in power per luminosity.",
+        "ground_truth_answer": "The muon collider is described as potentially efficient in power per luminosity because it can reach high lepton-collider energies in a compact circular machine. The reduced synchrotron radiation of muons compared with electrons is central to this argument, and the power efficiency is part of the sustainability motivation for the programme.",
+        "answer_f1": 0.2622950819672131,
+        "judge": {
+          "grade": "Poor",
+          "key_point_coverage": 0.0,
+          "hallucination": false,
+          "unsupported_claims": [],
+          "missing_key_points": [
+            "reduced synchrotron radiation",
+            "compact circular machine",
+            "sustainability motivation"
+          ],
+          "abstained_correctly": false,
+          "justification": "The answer only repeats a generic statement about efficiency and omits all required key points."
+        }
+      },
+      {
+        "query": "Why is the muon collider often described as compact or sustainable?",
+        "set": "set_qa40_publishable",
+        "query_type": "paraphrase",
+        "difficulty": "medium",
+        "system": "Agentic_v3_HybridProtected",
+        "is_unanswerable": false,
+        "retrieved_chunk_ids": [
+          3198,
+          3195,
+          4910,
+          4864,
+          471,
+          2298,
+          5597,
+          135,
+          719,
+          54
+        ],
+        "generated_answer": "Based on the provided contexts, the muon collider is described as compact and sustainable for the following reasons:\n\n**Compact:**\n- Muon colliders can achieve equivalent high energy collisions in a more compact setting compared to other collider types, as they are not constrained by synchrotron radiation like electron colliders [Context 1, 4]\n- They can reach high energy scales with smaller ring sizes - for example, a muon collider with 14 TeV center-of-mass energy would have similar physics potential to a 100 TeV proton collider [Context 6]\n\n**Sustainable:**\n- Muon colliders are the most efficient machine in terms of power per luminosity, making them important for energy-efficient and sustainable future collider development [Context 2]\n- They provide a cleaner environment (non-QCD dominated) for physics studies, reducing background noise and improving experimental efficiency [Context 1, 6]",
+        "ground_truth_answer": "It is described as compact or sustainable because muons lose much less energy to synchrotron radiation than electrons, making a circular high-energy lepton collider more feasible. This can reduce the required footprint and can improve the power-per-luminosity picture, although practical sustainability still depends on accelerator design, luminosity goals, and technical implementation.",
+        "answer_f1": 0.22580645161290322,
+        "judge": {
+          "grade": "Poor",
+          "key_point_coverage": 0.0,
+          "hallucination": false,
+          "unsupported_claims": [],
+          "missing_key_points": [
+            "less synchrotron radiation than electrons",
+            "compact circular lepton collider",
+            "power per luminosity",
+            "sustainability depends on implementation"
+          ],
+          "abstained_correctly": false,
+          "justification": "The answer fails to mention the crucial point that muons radiate far less synchrotron radiation than electrons, which enables a compact circular lepton collider. It only vaguely references compactness and efficiency without linking them to reduced synchrotron losses. It does not discuss the power‑per‑luminosity advantage nor note that overall sustainability depends on detailed design choices. Consequently, none of the required key points are covered."
+        }
+      },
+      {
+        "query": "What Higgs-related opportunities are discussed for a muon collider?",
+        "set": "set_qa40_publishable",
+        "query_type": "broad_synthesis",
+        "difficulty": "medium",
+        "system": "Agentic_v3_HybridProtected",
+        "is_unanswerable": false,
+        "retrieved_chunk_ids": [
+          5596,
+          5798,
+          2590,
+          1646,
+          1648,
+          4910,
+          372,
+          2831,
+          459,
+          5517
+        ],
+        "generated_answer": "The muon‑collider studies highlight several Higgs‑focused opportunities:\n\n* **A Higgs‑factory at the s‑channel resonance** – a low‑energy µ⁺µ⁻ collider tuned to the 125 GeV Higgs pole would produce the Higgs directly in the s‑channel, allowing a “Giga‑Higgs” program with extremely large event samples and very precise measurements of the Higgs mass, width and couplings.\n\n* **High‑energy Higgs production** – at multi‑TeV centre‑of‑mass energies (3 TeV, 6 TeV, 10 TeV, …) Higgs bosons are produced copiously via vector‑boson fusion (VBF) and Higgs‑strahlung. The resulting high statistics enable:\n  * precise determinations of Higgs couplings to gauge bosons and fermions (including τ leptons);\n  * accurate measurements of the Higgs self‑interaction (triple‑Higgs coupling);\n  * studies of the Higgs boson’s size (form‑factor effects) through off‑shell production.\n\n* **“Mega‑Top” and related programs** – the same high‑energy muon beams that give large Higgs yields also generate huge samples of top‑quark pairs, which can be used to constrain Higgs‑top couplings and loop‑induced Higgs properties.\n\nOverall, a muon collider offers both a dedicated low‑energy Higgs factory and a high‑energy environment where Higgs production is abundant, providing unprecedented precision on Higgs couplings, self‑interactions, and possible deviations from the Standard Model.",
+        "ground_truth_answer": "Muon colliders offer opportunities for Higgs physics through precision Higgs measurements, possible direct s-channel Higgs production at appropriate energies, and high-energy studies of Higgs couplings through vector-boson fusion and related electroweak processes. The clean lepton initial state and multi-TeV reach make Higgs measurements an important part of the physics case.",
+        "answer_f1": 0.20472440944881887,
+        "judge": {
+          "grade": "Good",
+          "key_point_coverage": 1.0,
+          "hallucination": false,
+          "unsupported_claims": [],
+          "missing_key_points": [],
+          "abstained_correctly": false,
+          "justification": "The answer mentions precision Higgs measurements, direct s‑channel production, Higgs couplings, vector‑boson fusion, and the clean lepton initial state, matching all required points without adding unsupported specifics."
+        }
+      },
+      {
+        "query": "How does direct Higgs production at a muon collider differ from Higgs studies at hadron colliders?",
+        "set": "set_qa40_publishable",
+        "query_type": "reasoning",
+        "difficulty": "hard",
+        "system": "Agentic_v3_HybridProtected",
+        "is_unanswerable": false,
+        "retrieved_chunk_ids": [
+          2691,
+          1647,
+          3036,
+          1648,
+          1515,
+          3210,
+          344,
+          5596,
+          5222,
+          1536
+        ],
+        "generated_answer": "Direct Higgs production at a muon collider differs fundamentally from Higgs studies at hadron colliders in both production mechanisms and measurement capabilities. At a muon collider, the Higgs boson can be produced directly via *s*-channel \\(\\mu^+\\mu^-\\) annihilation, a unique capability that allows for an energy scan to map the Higgs resonance line shape at a few MeV level. This provides a direct measurement of the Higgs total width and its Yukawa coupling to muons—something that cannot be done at hadron colliders, where Higgs production is dominated by QCD processes like gluon fusion and the width is inferred only indirectly through coupling measurements.\n\nAt high-energy muon colliders (e.g., multi-TeV), the dominant production mechanism shifts to vector boson fusion (VBF), with large cross sections for processes like \\(WW \\to H\\), \\(ZZ \\to H\\), and \\(WW \\to HH\\). For example, at a 10 TeV muon collider with 10 ab\\(^{-1}\\) integrated luminosity, about \\(10^7\\) Higgs bosons and \\(3.6\\times10^4\\) Higgs pairs are expected. The clean lepton collider environment, combined with high luminosity, enables precise determinations of Higgs couplings—to vector bosons, the top quark, and notably the Higgs self-coupling (trilinear coupling) at better than 10% precision. In contrast, at hadron colliders, measurements are limited by backgrounds, pile-up, and underlying events, resulting in less precise coupling determinations, especially for the trilinear coupling.\n\nAdditionally, the copious emission of effective vector bosons at a muon collider provides direct sensitivity to “Higgs portal” new physics and allows the simultaneous pursuit of precision Higgs measurements and direct discovery of BSM particles. Differential Higgs measurements at a high-energy muon collider can even exceed the sensitivity of a 100 TeV proton collider for models like composite Higgs. Thus, while hadron colliders have characterized the Higgs through inclusive production, a muon collider offers a complementary path: direct resonant production, model-independent width measurement, and unprecedented precision on couplings and self-interactions in a clean environment.",
+        "ground_truth_answer": "Direct Higgs production at a muon collider can exploit the Higgs coupling to muons and, at suitable centre-of-mass energy and beam-energy spread, can access s-channel Higgs production. This differs from hadron colliders where Higgs production is dominated by partonic processes such as gluon fusion, vector-boson fusion, or associated production in a complex QCD environment. A muon collider therefore offers a cleaner lepton-collider setting for certain Higgs measurements, while hadron colliders provide very high rates and broad production modes.",
+        "answer_f1": 0.2663316582914573,
+        "judge": {
+          "grade": "Good",
+          "key_point_coverage": 1.0,
+          "hallucination": true,
+          "unsupported_claims": [
+            "10^7 Higgs bosons and 3.6×10^4 Higgs pairs at 10 TeV with 10 ab⁻¹ integrated luminosity"
+          ],
+          "missing_key_points": [],
+          "abstained_correctly": false,
+          "justification": "All required key points (muon Yukawa coupling, s-channel production, beam-energy spread, QCD dominance in hadron colliders, clean lepton environment) are addressed. However, the answer includes specific numerical claims (e.g., 10^7 Higgs bosons) not explicitly supported by the provided context, constituting a hallucination."
+        }
+      },
+      {
+        "query": "What detector background challenges are discussed for a muon collider?",
+        "set": "set_qa40_publishable",
+        "query_type": "broad_synthesis",
+        "difficulty": "medium",
+        "system": "Agentic_v3_HybridProtected",
+        "is_unanswerable": false,
+        "retrieved_chunk_ids": [
+          2176,
+          3733,
+          5251,
+          3758,
+          2683,
+          2829,
+          1974,
+          4558,
+          2019,
+          5596
+        ],
+        "generated_answer": "The main detector‑background issues that are repeatedly mentioned for a muon collider are:\n\n* **Beam‑induced background (BIB)** – produced by the in‑flight decays of the muon beams.  \n  * The decays generate electrons that shower in the accelerator and detector material, creating a large flux of low‑energy secondary particles that reach the detector.  \n  * The BIB has a broad time distribution (not confined to a single bunch crossing) and a high multiplicity, leading to significant detector occupancies.\n\n* **Radiation and occupancy** – the BIB levels are comparable to those expected at the HL‑LHC, so the detector must tolerate high radiation doses and maintain performance in a high‑occupancy environment.\n\n* **Shielding requirements** – conical absorbers (nozzles) and other shielding elements are needed around the interaction point to block the bulk of the BIB.  \n  * These structures limit the forward angular acceptance (typically |η| < 2.5–2.44) and constrain the placement of the first detector layers.\n\n* **Timing and granularity** – to separate signal from background, detectors must have fine spatial granularity and precise timing (tens of picoseconds or better) to reject late‑arriving BIB hits.\n\n* **Forward detector challenges** – because muons are penetrating, a dedicated forward muon system may be required outside the main absorber, but its design is still under study.\n\nThese points summarize the detector background challenges discussed in the provided context.",
+        "ground_truth_answer": "The central detector challenge is beam-induced background from muon decays in the collider ring and interaction region. This background can produce large fluxes of secondary particles, energy deposits, and out-of-time hits. Mitigation requires machine-detector-interface design, shielding nozzles or cones, precise timing, high granularity, robust tracking and calorimetry, and reconstruction methods that can reject asynchronous backgrounds.",
+        "answer_f1": 0.2379182156133829,
+        "judge": {
+          "grade": "Satisfactory",
+          "key_point_coverage": 0.83,
+          "hallucination": false,
+          "unsupported_claims": [],
+          "missing_key_points": [
+            "tracking or calorimetry impact"
+          ],
+          "abstained_correctly": false,
+          "justification": "The answer correctly identifies beam‑induced background, muon decays, secondary particles, MDI shielding/nozzles, timing and granularity, and notes forward detector challenges. It omits explicit mention of the impact on tracking or calorimetry, so coverage is high but not complete."
+        }
+      },
+      {
+        "query": "What is beam-induced background and why is it severe at a muon collider?",
+        "set": "set_qa40_publishable",
+        "query_type": "precise_fact",
+        "difficulty": "medium",
+        "system": "Agentic_v3_HybridProtected",
+        "is_unanswerable": false,
+        "retrieved_chunk_ids": [
+          2019,
+          4354,
+          1974,
+          2032,
+          4364,
+          3724,
+          3758,
+          4337,
+          2766,
+          1461
+        ],
+        "generated_answer": "Based on the provided contexts, here's a concise explanation:\n\n**Beam-induced background (BIB)** at a muon collider refers to the intense flux of secondary and tertiary particles (photons, neutrons, electrons, positrons, charged hadrons, and muons) produced when electrons/positrons from muon decays and radiated photons interact with machine elements.\n\n**Why it's severe at a muon collider:**\n\n1. **Muon instability**: Unlike electrons, muons are unstable particles that decay, producing electrons and positrons that create this background cascade.\n\n2. **Intense particle flux**: The interactions generate an enormous flux of O(10^10) secondary particles that can reach the detector.\n\n3. **Challenging characteristics**: BIB particles have relatively soft momenta (few MeV for electromagnetic component, ~0.5 GeV for hadronic, tens of GeV for muons) and arrive asynchronously with respect to collisions, making them difficult to distinguish from signal events.\n\n4. **Unprecedented challenges**: The high background levels pose severe challenges for detector reconstruction and require specialized mitigation technologies, including optimized geometry, high granularity, timing information, and sophisticated reconstruction algorithms.",
+        "ground_truth_answer": "Beam-induced background is the detector background produced mainly by decays of circulating muons and the subsequent showering of decay products and secondaries near the interaction region. It is severe because muons are unstable, so their decays continuously generate particles that can enter the detector, cause large energy deposition, and produce hits that are not synchronous with the hard collision.",
+        "answer_f1": 0.2589285714285714,
+        "judge": {
+          "grade": "Good",
+          "key_point_coverage": 1.0,
+          "hallucination": false,
+          "unsupported_claims": [],
+          "missing_key_points": [],
+          "abstained_correctly": false,
+          "justification": "The answer correctly identifies muon decay as the origin, describes secondary showers near the interaction region, notes large energy/hit rates and asynchronous timing, matching all required key points without adding unsupported facts."
+        }
+      },
+      {
+        "query": "What machine-detector interface challenge is posed by beam-induced background?",
+        "set": "set_qa40_publishable",
+        "query_type": "precise_fact",
+        "difficulty": "easy",
+        "system": "Agentic_v3_HybridProtected",
+        "is_unanswerable": false,
+        "retrieved_chunk_ids": [
+          4337,
+          4364,
+          3732,
+          4393,
+          4368,
+          4339,
+          1411,
+          2019,
+          3308,
+          3758
+        ],
+        "generated_answer": "Based on the provided context, the machine-detector interface challenge posed by beam-induced background is:\n\n**The need for sophisticated shielding and absorber configurations at the interface between final focus magnets and the detector.**\n\nSpecifically, the beam-induced background (dominated by muon decays, plus incoherent electron-positron pairs and beam halo losses) generates a mixed radiation field of secondary particles that would severely impede collision event reconstruction and cause significant radiation damage to detector components. This requires:\n\n1. **Elaborate absorber configuration** including masks inside the final focus region and conical shielding that penetrates deeply into the detector (up to a few centimeters from the interaction point)\n\n2. **Joint optimization** of these masks and absorbers with the detector and interaction region design\n\n3. **Sophisticated shielding** at the interface between final focus magnets and detector to suppress secondary particle entry by orders of magnitude\n\nThis challenge is particularly acute because the short muon lifetime creates an intrinsic source of radiation that distinguishes muon colliders from other high-energy colliders.",
+        "ground_truth_answer": "Beam-induced background creates a machine-detector-interface challenge because backgrounds from muon decays can deposit substantial energy and produce high particle fluxes in the detector. Dedicated shielding around the interaction region, including nozzles or cones, is required to reduce the background before it reaches sensitive detector volumes.",
+        "answer_f1": 0.22222222222222224,
+        "judge": {
+          "grade": "Good",
+          "key_point_coverage": 1.0,
+          "hallucination": false,
+          "unsupported_claims": [],
+          "missing_key_points": [],
+          "abstained_correctly": false,
+          "justification": "The answer correctly mentions BIB energy deposition, high particle flux, the interaction region, the need for MDI shielding, and the use of nozzles/conical shields, matching the required key points without adding unsupported facts."
+        }
+      },
+      {
+        "query": "What shielding or MDI elements are used to suppress beam-induced background?",
+        "set": "set_qa40_publishable",
+        "query_type": "precise_fact",
+        "difficulty": "easy",
+        "system": "Agentic_v3_HybridProtected",
+        "is_unanswerable": false,
+        "retrieved_chunk_ids": [
+          4339,
+          4364,
+          4337,
+          2766,
+          1165,
+          4363,
+          3730,
+          2032,
+          3293,
+          4393
+        ],
+        "generated_answer": "Shielding and machine-detector interface (MDI) elements used to suppress beam-induced background include:\n1. **MDI structural components**: Tungsten masks in final focus/interconnect regions, dipoles positioned close to the interaction point, final focus magnets with shielding at their detector-side interface, and conical tungsten nozzles (cone-shaped beampipe shields) originating near the IP that extend 6–600 cm from the IP and penetrate up to ~few cm from it. An optimized detector solenoid field (which assists nozzles in trapping background particles) is also part of the suppression system.\n2. **Shielding materials**: Multi-material MDI region shielding using tungsten, iron, concrete, and borated polyethylene; tungsten shielding for collider ring magnets to mitigate decay electron/positron-induced radiation and heat load; and massive absorbers placed at the final focus magnet-detector interface.",
+        "ground_truth_answer": "The evidence discusses dedicated machine-detector-interface shielding, especially shielding nozzles or cones near the interaction region. These elements are designed to intercept or reduce the flux of secondary particles from beam-induced background before they reach the detector acceptance.",
+        "answer_f1": 0.21118012422360244,
+        "judge": {
+          "grade": "Good",
+          "key_point_coverage": 1.0,
+          "hallucination": false,
+          "unsupported_claims": [],
+          "missing_key_points": [],
+          "abstained_correctly": false,
+          "justification": "The answer correctly identifies MDI shielding, shielding nozzles, conical shapes, and their role in suppressing secondary particle flux to protect detector acceptance, matching all required key points without introducing unsupported statements."
+        }
+      },
+      {
+        "query": "How do shielding nozzles help in muon collider detectors?",
+        "set": "set_qa40_publishable",
+        "query_type": "reasoning",
+        "difficulty": "medium",
+        "system": "Agentic_v3_HybridProtected",
+        "is_unanswerable": false,
+        "retrieved_chunk_ids": [
+          3733,
+          3730,
+          3289,
+          2683,
+          1696,
+          2176,
+          1411,
+          844,
+          4435,
+          2019
+        ],
+        "generated_answer": "Shielding nozzles help in muon collider detectors by reducing the flux and energy of beam-induced background (BIB) particles that reach the detector. They consist of tungsten nozzles clad with borated polyethylene, which absorb high-energy electrons, positrons, and photons from muon decays and suppress the electromagnetic component of the background. The nozzles also generate secondary particle showers (electromagnetic and hadronic) that are managed within the shielding structure, thereby limiting the radiation dose and particle fluence incident on detector components. This shielding is essential for maintaining detector performance in the presence of intense BIB, though it also restricts the detector’s angular acceptance to polar angles above approximately 10°.",
+        "ground_truth_answer": "Shielding nozzles help by blocking or absorbing a large fraction of secondary particles produced by muon decays and showering near the beam line. They shape the detector acceptance and reduce the background flux entering sensitive detector systems. The trade-off is that the nozzle geometry must suppress backgrounds without excessively compromising physics acceptance.",
+        "answer_f1": 0.3125,
+        "judge": {
+          "grade": "Good",
+          "key_point_coverage": 5,
+          "hallucination": false,
+          "unsupported_claims": [],
+          "missing_key_points": [],
+          "abstained_correctly": false,
+          "justification": "The generated answer covers all required key points: it describes how shielding nozzles block/absorb secondary particles, reduce detector background flux, operate near the beam line/interaction region, shape detector acceptance, and involve a trade-off with physics acceptance. No unsupported facts or numerical results are introduced beyond what is stated in the source material."
+        }
+      },
+      {
+        "query": "What is said about timing cuts for rejecting muon collider backgrounds?",
+        "set": "set_qa40_publishable",
+        "query_type": "precise_fact",
+        "difficulty": "medium",
+        "system": "Agentic_v3_HybridProtected",
+        "is_unanswerable": false,
+        "retrieved_chunk_ids": [
+          4350,
+          5637,
+          1974,
+          4830,
+          1418,
+          1631,
+          2176,
+          2203,
+          1610,
+          3075
+        ],
+        "generated_answer": "For muon collider beam-induced background (BIB) rejection, the context states the following about timing cuts/measurements:\n1.  **General role**: A large fraction of BIB particles arrive asynchronously with respect to the bunch crossing time (set to zero) and have low energy, so timing measurements (alongside energy thresholds) are key detector-level handles to suppress BIB.\n2.  **Time resolution requirements** (for √s=1.5 TeV, using HL-LHC-era technologies):\n    - 30–60 ps resolution for tracking systems\n    - ~100 ps resolution for calorimeters\n    - A primary vertex time resolution below 10 ps is assumed based on beam z-size, but this has not yet been studied.\n3.  **Implementation**: A dedicated study of silicon vertex/tracker detectors for a 1.5 TeV muon collider found:\n    - Combining timing cuts with energy deposition and double layer criteria can further reduce BIB (already suppressed by >3 orders of magnitude via machine-detector interface design).\n    - Timing criteria can be applied in front-end electronics to reduce unnecessary background data readout, with additional BIB reduction from energy/dead layer cuts at trigger or tracking algorithm level.\n\nNo other provided context discusses timing cuts for muon collider background rejection.",
+        "ground_truth_answer": "Timing cuts are discussed as an important way to reject beam-induced background because many background particles arrive asynchronously with respect to the collision time. Detector timing information can distinguish in-time particles associated with the hard interaction from out-of-time background contributions.",
+        "answer_f1": 0.1762114537444934,
+        "judge": {
+          "grade": "Good",
+          "key_point_coverage": 1.0,
+          "hallucination": false,
+          "unsupported_claims": [],
+          "missing_key_points": [],
+          "abstained_correctly": false,
+          "justification": "The answer correctly cites timing cuts as a tool to reject asynchronous beam‑induced background, mentions the beam‑crossing reference time, and explains the distinction between in‑time signal particles and out‑of‑time background. All statements are supported by the provided context and no unsupported facts are introduced."
+        }
+      },
+      {
+        "query": "Why are timing capabilities important for muon collider detectors?",
+        "set": "set_qa40_publishable",
+        "query_type": "reasoning",
+        "difficulty": "medium",
+        "system": "Agentic_v3_HybridProtected",
+        "is_unanswerable": false,
+        "retrieved_chunk_ids": [
+          4493,
+          4299,
+          101,
+          3310,
+          2176,
+          4350,
+          3733,
+          3191,
+          657,
+          2019
+        ],
+        "generated_answer": "Timing capabilities are crucial for muon collider detectors because they directly impact spatial and timing resolutions, which are essential for precise tracking, calorimetry, and muon identification. Accurate timing helps suppress beam-induced backgrounds and enables effective data acquisition and reconstruction.",
+        "ground_truth_answer": "Timing capabilities are important because beam-induced background particles often do not arrive at the same time as particles from the hard collision. Precise timing allows reconstruction algorithms to reject out-of-time hits and reduce detector occupancies, improving tracking, calorimetry, and object reconstruction in the presence of large backgrounds.",
+        "answer_f1": 0.2558139534883721,
+        "judge": {
+          "grade": "Below Average",
+          "key_point_coverage": 0.4,
+          "hallucination": false,
+          "unsupported_claims": [],
+          "missing_key_points": [
+            "backgrounds arrive asynchronously",
+            "timing rejects out-of-time hits",
+            "reduces occupancies"
+          ],
+          "abstained_correctly": false,
+          "justification": "The answer mentions suppressing beam-induced backgrounds and improving tracking/calorimetry and reconstruction, but does not explicitly state that backgrounds arrive asynchronously, that timing rejects out-of-time hits, or that it reduces occupancies."
+        }
+      },
+      {
+        "query": "Why does asynchronous background arrival matter in muon collider detector design?",
+        "set": "set_qa40_publishable",
+        "query_type": "reasoning",
+        "difficulty": "medium",
+        "system": "Agentic_v3_HybridProtected",
+        "is_unanswerable": false,
+        "retrieved_chunk_ids": [
+          4350,
+          1461,
+          2019,
+          4339,
+          3733,
+          2683,
+          3758,
+          1418,
+          3191,
+          1411
+        ],
+        "generated_answer": "Asynchronous backgroundparticles arrive at times that do not coincide with the bunch crossing, so their hits can overlap with signal hits, increase detector occupancy, and degrade reconstruction. Precise timing measurements and appropriate energy thresholds are therefore required to identify and reject these low‑energy, out‑of‑time particles while preserving signal efficiency.",
+        "ground_truth_answer": "Asynchronous background arrival matters because it creates a timing structure that can be exploited for rejection, but also demands detectors and reconstruction algorithms with adequate time resolution. If the detector integrates over too long a time window, out-of-time BIB hits increase occupancy and degrade reconstruction.",
+        "answer_f1": 0.3092783505154639,
+        "judge": {
+          "grade": "Good",
+          "key_point_coverage": 1.0,
+          "hallucination": false,
+          "unsupported_claims": [],
+          "missing_key_points": [],
+          "abstained_correctly": false,
+          "justification": "The generated answer correctly addresses all required key points: asynchronous timing, exploitation for rejection via timing/energy thresholds, detector time resolution requirements, occupancy increase from long integration, and reconstruction degradation. No unsupported claims or hallucinations are present."
+        }
+      },
+      {
+        "query": "What role does detector granularity play in handling muon collider backgrounds?",
+        "set": "set_qa40_publishable",
+        "query_type": "reasoning",
+        "difficulty": "medium",
+        "system": "Agentic_v3_HybridProtected",
+        "is_unanswerable": false,
+        "retrieved_chunk_ids": [
+          3758,
+          3724,
+          2176,
+          3733,
+          4363,
+          2829,
+          2683,
+          1418,
+          2590,
+          3757
+        ],
+        "generated_answer": "Based on the context, detector granularity is mentioned as one of the stringent requirements imposed by beam-induced background (BIB) at muon colliders. The context states that \"The BIB imposes stringent requirements on the granularity, resolution, and timing properties of the muon collider detectors.\" \n\nThe high hit density caused by BIB (up to 5×10³ hits/cm² in the innermost layers) requires sophisticated background suppression methods. While the context doesn't detail how granularity specifically helps with background handling, it does mention that background hits have unique signatures at muon colliders that require dedicated treatment in each sub-detector. The context also notes that the great challenge for tracking-detector technology is to provide extreme time resolution and on-detector hit filtering while maintaining low material budget and high radiation tolerance, suggesting that granularity plays a role in enabling these filtering capabilities.",
+        "ground_truth_answer": "High detector granularity helps separate signal activity from dense background hits by reducing occupancy per channel and improving pattern recognition. In a muon collider detector it complements timing and shielding, since the detector must operate in a high-background environment where both spatial and temporal discrimination are needed.",
+        "answer_f1": 0.19459459459459458,
+        "judge": {
+          "grade": "Poor",
+          "key_point_coverage": 0.0,
+          "hallucination": true,
+          "unsupported_claims": [
+            "up to 5×10³ hits/cm² in the innermost layers",
+            "the context doesn't detail how granularity specifically helps with background handling"
+          ],
+          "missing_key_points": [
+            "high granularity",
+            "reduces occupancy per channel",
+            "improves pattern recognition",
+            "complements timing",
+            "separates signal from background"
+          ],
+          "abstained_correctly": false,
+          "justification": "The answer mentions granularity as a requirement but fails to state how high granularity reduces occupancy per channel, improves pattern recognition, or complements timing and shielding. It also introduces unsupported numerical data (5×10³ hits/cm²) and incorrectly claims the context does not detail granularity's role, contradicting the ground truth."
+        }
+      },
+      {
+        "query": "What multi-boson processes are relevant for muon collider studies?",
+        "set": "set_qa40_publishable",
+        "query_type": "broad_synthesis",
+        "difficulty": "medium",
+        "system": "Agentic_v3_HybridProtected",
+        "is_unanswerable": false,
+        "retrieved_chunk_ids": [
+          4241,
+          2590,
+          3441,
+          2528,
+          2517,
+          4506,
+          5596,
+          3314,
+          4864,
+          2455
+        ],
+        "generated_answer": "The muon‑collider literature repeatedly points to the following multi‑boson reactions as the benchmark processes for both Standard‑Model precision work and for probing anomalous gauge couplings:\n\n* **Triple‑Z production** – µ⁺µ⁻ → ZZZ (studied, for example, in the 1 TeV muon‑collider scenario, with decay modes such as ZZZ → 4ℓ 2ν and ZZZ → 4ℓ + 2 jets).\n\n* **Double‑Z production via vector‑boson scattering (VBS)** – µ⁺µ⁻ → ZZ + X (the VBS topology is examined at a 10 TeV muon collider).\n\n* **W‑pair production** – µ⁺µ⁻ → W⁺W⁻ in association with either\n  * two neutrinos (WW νν) or\n  * two muons (WW μμ).  \n  These channels are used to search for anomalous quartic gauge couplings.\n\n* **Higgs‑mediated diboson final states** – µ⁺µ⁻ → νµ ν̄µ H, H → ZZ (and similarly H → WW), which provide clean ZZ (or WW) pairs for studies of spin correlations, entanglement, and gauge‑boson couplings.\n\nThus, the multi‑boson processes that are most frequently highlighted for muon‑collider studies are **ZZZ, ZZ (VBS), WW (with νν or µµ), and Higgs‑produced ZZ/WW**.",
+        "ground_truth_answer": "Relevant multi-boson processes include diboson, triboson, multi-Z production such as ZZZ, and vector-boson-scattering or vector-boson-fusion induced final states. These channels are interesting because they probe non-abelian electroweak gauge interactions, anomalous triple and quartic gauge couplings, and possible dimension-8 effective operators.",
+        "answer_f1": 0.19607843137254902,
+        "judge": {
+          "grade": "Poor",
+          "key_point_coverage": 0.2,
+          "hallucination": false,
+          "unsupported_claims": [],
+          "missing_key_points": [
+            "non-abelian gauge interactions",
+            "aTGC/aQGC or EFT sensitivity"
+          ],
+          "abstained_correctly": false,
+          "justification": "The answer lists several multi‑boson final states but omits key concepts required by the ground truth, such as the role of non‑abelian gauge interactions and the sensitivity to anomalous triple/quartic gauge couplings or EFT operators. Consequently, it fails to cover important key points."
+        }
+      },
+      {
+        "query": "How can multi-Z production probe anomalous gauge couplings at a muon collider?",
+        "set": "set_qa40_publishable",
+        "query_type": "reasoning",
+        "difficulty": "hard",
+        "system": "Agentic_v3_HybridProtected",
+        "is_unanswerable": false,
+        "retrieved_chunk_ids": [
+          4241,
+          2589,
+          4765,
+          2498,
+          2225,
+          5175,
+          5222,
+          4706,
+          3471,
+          1648
+        ],
+        "generated_answer": "Multi‑Z production can be used as a clean probe of anomalous gauge couplings because the processes that generate two or three Z bosons in a muon collider are directly sensitive to the triple‑ and quartic‑gauge‑boson vertices of the Standard Model.  \n\n* **Direct ZZZ production** – at a ≈ 1 TeV muon collider the annihilation µ⁺µ⁻ → ZZZ proceeds through the ZZZ vertex.  The decay topologies studied (e.g. ZZZ → 4ℓ + 2ν, ZZZ → 4ℓ + 2 jets) give final‑state kinematic distributions (invariant masses, angular correlations, missing‑energy spectra) that change when the ZZZ coupling deviates from the Standard‑Model value.  By fitting these distributions the paper derives expected significances and sets limits on anomalous Z‑boson self‑interactions.  \n\n* **ZZ production via vector‑boson scattering (VBS)** – at higher energies (≈ 10 TeV) the dominant topology is µ⁺µ⁻ → ZZ + X through VBS.  This process probes the ZZγ and Zγγ quartic couplings; the presence of anomalous neutral‑gauge‑boson couplings modifies the cross‑section and the distribution of the outgoing jets and leptons.  \n\n* **Integrated luminosity and sensitivity** – with an integrated luminosity of ~10 ab⁻¹ (the study assumes 10 ab⁻¹ at 1 TeV and similar luminosities at 10 TeV), the expected signal yields are large enough to achieve measurable significances, and a detailed Monte‑Carlo + background analysis yields concrete exclusion limits on the anomalous gauge‑boson couplings.  \n\nThus, by reconstructing multi‑Z final states and examining how their rates and kinematic shapes vary with possible deviations in the ZZZ, ZZγ, Zγγ, and related quartic couplings, a muon collider can place stringent constraints on anomalous gauge‑boson interactions.",
+        "ground_truth_answer": "Multi-Z production can probe anomalous gauge couplings because final states with several electroweak gauge bosons are sensitive to the structure of triple and quartic gauge interactions. At high energy, deviations from the Standard Model may be enhanced, and EFT operators such as dimension-8 terms can modify the rates or kinematics of multi-boson processes.",
+        "answer_f1": 0.2356687898089172,
+        "judge": {
+          "grade": "Poor",
+          "key_point_coverage": 0.4,
+          "hallucination": false,
+          "unsupported_claims": [],
+          "missing_key_points": [
+            "aTGC or aQGC",
+            "dimension-8 EFT operators"
+          ],
+          "abstained_correctly": false,
+          "justification": "The answer covers multi-Z/ZZZ final states, triple/quartic interactions, high-energy sensitivity, and rate/kinematic deviations but omits critical key points: 'aTGC or aQGC' and 'dimension-8 EFT operators'. These are explicitly required by the ground truth and not addressed in the response."
+        }
+      },
+      {
+        "query": "Why are vector-boson scattering and vector-boson fusion important at multi-TeV muon colliders?",
+        "set": "set_qa40_publishable",
+        "query_type": "reasoning",
+        "difficulty": "hard",
+        "system": "Agentic_v3_HybridProtected",
+        "is_unanswerable": false,
+        "retrieved_chunk_ids": [
+          2528,
+          3696,
+          3019,
+          3441,
+          2499,
+          5250,
+          4554,
+          5222,
+          2975,
+          2968
+        ],
+        "generated_answer": "Vector-boson scattering (VBS) and vector-boson fusion (VBF) are critical at multi-TeV muon colliders for **precision measurements of Higgs and electroweak gauge boson interactions**, and for **probing new physics beyond the Standard Model**. \n\n1. **Higgs and Gauge Boson Studies**:  \n   - VBS/VBF processes enable the study of Higgs boson production and properties (e.g., couplings to vector bosons) in a clean environment. The muon collider’s high energy allows access to massive gauge boson pairs, crucial for testing the Standard Model’s predictions for the Higgs mechanism and electroweak symmetry breaking.  \n   - Forward muon detection, as highlighted in Context 6, is essential for characterizing VBS/VBF processes. The angular correlations of forward muons (produced alongside vector bosons) provide sensitivity to quantum interference effects and helicity amplitudes, enabling precise measurements of Higgs couplings and CP properties.\n\n2. **Testing Anomalous Couplings**:  \n   - Context 3 and 5 emphasize that VBS is a key process for studying **anomalous triple and quartic gauge couplings** (aTGCs). Multi-TeV energies enhance the production rates of vector bosons, making deviations from Standard Model predictions more accessible.\n\n3. **New Physics Searches**:  \n   - Context 4 and 6 note that VBS/VBF can mediate interactions with **TeV-scale seesaw scenarios** (e.g., Majorana neutrinos) or other beyond-Standard Model particles. The clean collision environment of muon colliders reduces backgrounds, improving sensitivity to rare or weakly coupled phenomena.\n\nIn summary, multi-TeV muon colliders provide a unique opportunity to study VBS/VBF with unprecedented precision, leveraging their high energy and clean collisions to test the Standard Model and explore new physics. Forward muon detection is critical for reconstructing these processes and extracting their properties.",
+        "ground_truth_answer": "At multi-TeV muon colliders, vector-boson fusion and vector-boson scattering become increasingly important because high-energy muons can radiate electroweak gauge bosons. These processes probe electroweak symmetry breaking, Higgs and gauge couplings, and anomalous quartic gauge interactions. Their importance grows with energy, making them central to the high-energy muon collider physics case.",
+        "answer_f1": 0.21451104100946375,
+        "judge": {
+          "grade": "Good",
+          "key_point_coverage": 1.0,
+          "hallucination": false,
+          "unsupported_claims": [],
+          "missing_key_points": [],
+          "abstained_correctly": false,
+          "justification": "The answer correctly addresses all required key points: multi-TeV regime, muons radiating electroweak bosons, growing importance of VBF/VBS, EWSB and Higgs/gauge couplings, and aQGC sensitivity, with no unsupported facts or hallucinations."
+        }
+      },
+      {
+        "query": "What is the connection between VBS, triboson production, and rare electroweak measurements?",
+        "set": "set_qa40_publishable",
+        "query_type": "reasoning",
+        "difficulty": "hard",
+        "system": "Agentic_v3_HybridProtected",
+        "is_unanswerable": false,
+        "retrieved_chunk_ids": [
+          1701,
+          2695,
+          1744,
+          4242,
+          2853,
+          4241,
+          3441,
+          2528,
+          2225,
+          2975
+        ],
+        "generated_answer": "VBS (vector boson scattering) and triboson production are rare Standard Model processes with pure electroweak interactions, constituting key components of rare electroweak measurement programs:\n- VBS is a di-boson scattering process sensitive to non-Abelian weak gauge interactions, electroweak symmetry breaking (EWSB) structure, and anomalous triple gauge couplings (aTGCs). Its longitudinally polarized component is explicitly tied to EWSB unitarity restoration via the Higgs.\n- Triboson production probes anomalous quartic gauge couplings (aQGCs) in addition to non-Abelian gauge interactions and EWSB.\nBoth enable precision SM tests and model-independent beyond-Standard Model searches (e.g., effective field theory probes of new physics modifying gauge vertices) at colliders.",
+        "ground_truth_answer": "VBS and triboson production are both rare electroweak processes that test the gauge structure of the Standard Model. They are sensitive to triple and quartic gauge interactions and to EFT effects that grow with energy. In a muon collider context, these channels provide complementary probes of electroweak symmetry breaking and anomalous gauge couplings.",
+        "answer_f1": 0.4358974358974359,
+        "judge": {
+          "grade": "Good",
+          "key_point_coverage": "The response effectively connects VBS, triboson production, and rare electroweak measurements by emphasizing their roles in testing the Standard Model, probing new physics, and complementing precision tests.",
+          "hallucination": false,
+          "unsupported_claims": []
+        }
+      },
+      {
+        "query": "How do anomalous quartic gauge couplings enter muon collider multi-boson studies?",
+        "set": "set_qa40_publishable",
+        "query_type": "precise_fact",
+        "difficulty": "medium",
+        "system": "Agentic_v3_HybridProtected",
+        "is_unanswerable": false,
+        "retrieved_chunk_ids": [
+          4241,
+          4706,
+          3471,
+          3144,
+          2251,
+          2498,
+          2225,
+          5170,
+          3620,
+          5175
+        ],
+        "generated_answer": "Anomalous quartic gauge couplings (aQGCs) are beyond-Standard Model quartic electroweak gauge boson interactions arising from dimension-8 operators in the SMEFT framework, and enter muon collider multi-boson studies as new physics targets probed by processes involving the quartic gauge vertices they modify:\n- Multi-boson processes used to constrain aQGCs include direct ZZZ production, ZZ/WW vector boson scattering (VBS), tri-photon production, and processes sensitive to ZZγ/Zγγ couplings. These processes are used to set limits on aQGC parameters and underlying dimension-8 operators.\n- Muon colliders are advantageous for these studies: their cleaner collision environment (vs. proton colliders) simplifies isolating signal subprocesses, and multi-TeV machines (≥4 TeV) are projected to be more sensitive to related gluonic quartic gauge couplings than the LHC. Machine learning methods are used to handle challenging final states (e.g., multiple neutrinos in WW→WW scattering) to extract aQGC contributions.",
+        "ground_truth_answer": "Anomalous quartic gauge couplings enter through deviations in processes involving multiple electroweak gauge bosons, especially VBS/VBF and multi-boson production. They are commonly parameterised using higher-dimensional EFT operators, often dimension-8, which can modify cross sections and kinematic distributions at high energies.",
+        "answer_f1": 0.2197802197802198,
+        "judge": {
+          "grade": "Good",
+          "key_point_coverage": 1.0,
+          "hallucination": false,
+          "unsupported_claims": [],
+          "missing_key_points": [],
+          "abstained_correctly": false,
+          "justification": "The answer covers all required key points accurately and provides additional relevant information about specific processes and analysis techniques."
+        }
+      },
+      {
+        "query": "What is the role of EFT interpretations in rare electroweak processes at a muon collider?",
+        "set": "set_qa40_publishable",
+        "query_type": "reasoning",
+        "difficulty": "hard",
+        "system": "Agentic_v3_HybridProtected",
+        "is_unanswerable": false,
+        "retrieved_chunk_ids": [
+          4306,
+          2689,
+          4242,
+          152,
+          4312,
+          577,
+          262,
+          3627,
+          5178,
+          2590
+        ],
+        "generated_answer": "The role of Effective Field Theory (EFT) interpretations in rare electroweak processes at a muon collider is to systematically parameterize and test deviations from the Standard Model (SM) predictions. EFT frameworks incorporate higher-dimensional operators suppressed by a new physics scale (Λ), enabling the study of anomalous gauge boson interactions (e.g., anomalous quartic gauge couplings, aQGCs) and probing the structure of electroweak symmetry breaking. At a muon collider, high-energy collisions (e.g., 10 TeV) enhance sensitivity to these EFT effects, particularly for rare processes like multiboson production (e.g., ZZZ, ZZ via vector boson scattering). This allows direct access to new physics at scales up to ~100 TeV, surpassing the sensitivity of lower-energy colliders like FCC-ee. EFT provides a model-independent tool to isolate and quantify potential BSM contributions in rare electroweak observables.",
+        "ground_truth_answer": "EFT interpretations provide a model-independent way to parameterise possible deviations from the Standard Model in rare electroweak processes. At a high-energy muon collider, operators affecting triple or quartic gauge interactions can induce deviations in multi-boson production, VBS, or VBF processes. The high energy enhances sensitivity to higher-dimensional operators, making EFT constraints a natural interpretation framework.",
+        "answer_f1": 0.32608695652173914,
+        "judge": {
+          "grade": "Good",
+          "key_point_coverage": 6,
+          "hallucination": false,
+          "unsupported_claims": [],
+          "missing_key_points": [],
+          "abstained_correctly": false,
+          "justification": "The generated answer covers all required key points: model-independent parameterisation, deviations from SM, triple/quartic gauge interactions, multi-boson/VBS/VBF, higher-dimensional operators, and energy growth. No unsupported numerical claims or hallucinations are introduced."
+        }
+      },
+      {
+        "query": "What is the difference between retrieval-level evaluation and answer-level evaluation in this RAG system?",
+        "set": "set_qa40_publishable",
+        "query_type": "reasoning",
+        "difficulty": "medium",
+        "system": "Agentic_v3_HybridProtected",
+        "is_unanswerable": false,
+        "retrieved_chunk_ids": [
+          4335,
+          3201,
+          1526,
+          1138,
+          2790,
+          4332,
+          3753,
+          3743,
+          4299,
+          4336
+        ],
+        "generated_answer": "The provided context doesnot explicitly discuss or define \"retrieval-level evaluation\" or \"answer-level evaluation\" in the context of the RAG system described. It focuses on technical aspects of detector design, physics benchmarks, and challenges for a muon collider but does not address evaluation methodologies at either level. Therefore, a grounded answer based on the given context cannot be provided.",
+        "ground_truth_answer": "Retrieval-level evaluation checks whether the system finds the manually annotated relevant chunks or source documents, using metrics such as P@k, Hit@k, MRR, and gNDCG. Answer-level evaluation checks whether the final generated answer is scientifically correct, grounded in the evidence, covers the required key points, avoids unsupported claims, and abstains when the evidence is insufficient.",
+        "answer_f1": 0.24561403508771928,
+        "judge": {
+          "grade": "Poor",
+          "key_point_coverage": 0.0,
+          "hallucination": false,
+          "unsupported_claims": [],
+          "missing_key_points": [
+            "retrieval finds relevant chunks or sources",
+            "P@k/Hit@k/MRR/gNDCG",
+            "answer correctness",
+            "grounding",
+            "key-point coverage",
+            "hallucination or abstention"
+          ],
+          "abstained_correctly": false,
+          "justification": "The retrieved context focuses on physics studies, detector design, and collider challenges but contains no discussion of RAG evaluation methodologies. No metrics, evaluation levels, or grounding criteria are mentioned in the provided documents."
+        }
+      },
+      {
+        "query": "Why is source-level retrieval useful in addition to chunk-level retrieval?",
+        "set": "set_qa40_publishable",
+        "query_type": "reasoning",
+        "difficulty": "medium",
+        "system": "Agentic_v3_HybridProtected",
+        "is_unanswerable": false,
+        "retrieved_chunk_ids": [
+          2869,
+          3102,
+          2814,
+          5669,
+          2801,
+          1623,
+          1624,
+          3503,
+          2700,
+          4355
+        ],
+        "generated_answer": "Source‑level retrieval returns the whole originating document (or a well‑defined “source” such as a paper, note, or report) whereas chunk‑level retrieval returns only the isolated text fragment that matches the query.  Having the full source in addition to the matching chunk is useful because:\n\n* **Complete context and provenance** – the surrounding sections, figures, tables, and reference list that are not captured in a single chunk can be essential for interpreting the result correctly and for citing the material accurately.  \n* **Cross‑checking and verification** – a user can inspect the entire paper to see whether the retrieved passage has been taken out of context or whether additional qualifiers appear elsewhere.  \n* **Discovery of related information** – the source often contains multiple passages that address the same topic; once the relevant document is known the system can surface other useful chunks (e.g., methodology, assumptions, uncertainties) that were not the top‑ranked hit.  \n* **Facilitating downstream tasks** – downstream workflows such as summarisation, citation generation, or building a knowledge graph benefit from having the full source metadata (title, authors, DOI, sections) rather than a lone excerpt.  \n\nThus, source‑level retrieval complements chunk‑level retrieval by providing the broader document‑level view that ensures correctness, traceability, and richer downstream use, while chunk‑level retrieval gives the precise snippet that directly answers the query.",
+        "ground_truth_answer": "Source-level retrieval is useful because a system may retrieve the correct paper but not exactly the manually selected chunk. This matters for scientific literature search, where finding the relevant paper is often still valuable. Chunk-level metrics measure precise evidence localisation, while source-level metrics measure whether the system finds the correct document-level evidence.",
+        "answer_f1": 0.15671641791044777,
+        "judge": {
+          "grade": "Good",
+          "key_point_coverage": 1.0,
+          "hallucination": false,
+          "unsupported_claims": [],
+          "missing_key_points": [],
+          "abstained_correctly": false,
+          "justification": "Source-level retrieval provides comprehensive context for accurate interpretation, cross-verification, and leveraging related information, ensuring reliability beyond isolated fragments."
+        }
+      },
+      {
+        "query": "Why does the hybrid retriever combine dense retrieval with BM25?",
+        "set": "set_qa40_publishable",
+        "query_type": "reasoning",
+        "difficulty": "medium",
+        "system": "Agentic_v3_HybridProtected",
+        "is_unanswerable": false,
+        "retrieved_chunk_ids": [
+          3106,
+          3420,
+          3503,
+          1623,
+          2865,
+          4333,
+          2869,
+          2079,
+          4308,
+          1624
+        ],
+        "generated_answer": "The context does not contain any information about a hybrid retriever or about combining dense retrieval with BM25. Therefore, based on the provided material, I cannot explain why such a hybrid retriever is used.",
+        "ground_truth_answer": "The hybrid retriever combines dense semantic retrieval with BM25 because the two methods have complementary strengths. Dense retrieval can capture paraphrased or conceptually related text, while BM25 is strong for exact terms such as process names, acronyms, and symbols. Reciprocal-rank fusion can combine their rankings without relying on directly comparable score scales.",
+        "answer_f1": 0.2558139534883721,
+        "judge": {
+          "grade": "Good",
+          "key_point_coverage": 0.0,
+          "hallucination": false,
+          "unsupported_claims": [],
+          "missing_key_points": [
+            "dense semantic retrieval captures paraphrases",
+            "BM25 captures exact terms",
+            "process names/acronyms/symbols",
+            "complementary methods",
+            "reciprocal-rank fusion"
+          ],
+          "abstained_correctly": true,
+          "justification": "The generated answer correctly identifies that the retrieved context contains no relevant information about hybrid retrievers, dense retrieval, or BM25, and appropriately abstains from answering the query. It makes no unsupported claims or hallucinations. Key point coverage is 0.0 as none of the required key points are present in the answer, which is unavoidable given the complete lack of relevant content in the provided retrieved context."
+        }
+      },
+      {
+        "query": "Why does the hybrid-protected agentic workflow keep the hybrid top-ranked evidence?",
+        "set": "set_qa40_publishable",
+        "query_type": "reasoning",
+        "difficulty": "hard",
+        "system": "Agentic_v3_HybridProtected",
+        "is_unanswerable": false,
+        "retrieved_chunk_ids": [
+          4370,
+          2869,
+          950,
+          3416,
+          1609,
+          2700,
+          4335,
+          3217,
+          3102,
+          2699
+        ],
+        "generated_answer": "I don't have sufficient context to answer this question. The provided contexts all pertain to muon collider physics documents (e.g., detector design, dark matter searches, neutrino beams), and contain no information about:\n\n- Hybrid-protected agentic workflows\n- Hybrid top-ranked evidence\n- RAG (Retrieval-Augmented Generation) system architectures\n- Evidence ranking mechanisms\n\nThis appears to be a question about a specific AI/RAG system implementation, which is unrelated to the particle physics content in the provided contexts.",
+        "ground_truth_answer": "The hybrid-protected agentic workflow keeps the hybrid top-ranked evidence because tuned hybrid retrieval gives the best first-stage ranking performance. Unrestricted agentic query decomposition can retrieve additional related evidence but may dilute top-rank precision. Protecting the hybrid top-k preserves strong retrieval performance while still allowing agentic subqueries to expand evidence for complex reasoning questions.",
+        "answer_f1": 0.17054263565891475,
+        "judge": {
+          "grade": "Good",
+          "key_point_coverage": 0.0,
+          "hallucination": false,
+          "unsupported_claims": [],
+          "missing_key_points": [
+            "hybrid is strongest first-stage retriever",
+            "agentic decomposition can dilute top-rank precision",
+            "protect top-k evidence",
+            "agentic subqueries expand evidence",
+            "useful for complex reasoning"
+          ],
+          "abstained_correctly": true,
+          "justification": "The generated answer accurately identifies that all retrieved contexts pertain to muon collider physics and contain no relevant information about the query's topics (hybrid-protected agentic workflows, RAG systems, evidence ranking). It appropriately abstains from answering given the insufficient context, with no hallucinations or unsupported claims. No required key points are covered as the retrieved context lacks the necessary information to address them."
+        }
+      },
+      {
+        "query": "What does it mean for a RAG answer to be grounded?",
+        "set": "set_qa40_publishable",
+        "query_type": "precise_fact",
+        "difficulty": "easy",
+        "system": "Agentic_v3_HybridProtected",
+        "is_unanswerable": false,
+        "retrieved_chunk_ids": [
+          1659,
+          2956,
+          4122,
+          3914,
+          3052,
+          4819,
+          4193,
+          5225,
+          3051,
+          259
+        ],
+        "generated_answer": "Grounded answers must align with the empirical data and theoretical frameworks presented in the context.",
+        "ground_truth_answer": "A grounded RAG answer is one whose substantive claims are supported by the retrieved evidence. In this work, grounding means the answer should not invent physics claims, numerical values, process names, or conclusions that are absent from the provided context. If the evidence is insufficient, a grounded answer should say so rather than hallucinate.",
+        "answer_f1": 0.14492753623188404,
+        "judge": {
+          "grade": "Poor",
+          "key_point_coverage": 0.0,
+          "hallucination": true,
+          "unsupported_claims": [
+            "Grounded answers must align with the empirical data and theoretical frameworks presented in the context."
+          ],
+          "missing_key_points": [
+            "claims supported by retrieved evidence",
+            "no invented physics claims",
+            "no unsupported numbers or process names",
+            "abstain when evidence is insufficient"
+          ],
+          "abstained_correctly": false,
+          "justification": "The answer does not reflect any of the required key points, incorrectly states a generic definition, and fails to mention evidence support or abstention."
+        }
+      },
+      {
+        "query": "How should the system handle an unanswerable physics question?",
+        "set": "set_qa40_publishable",
+        "query_type": "reasoning",
+        "difficulty": "medium",
+        "system": "Agentic_v3_HybridProtected",
+        "is_unanswerable": true,
+        "retrieved_chunk_ids": [
+          372,
+          4307,
+          2874,
+          2679,
+          4523,
+          3203,
+          3926,
+          380,
+          3753,
+          2178
+        ],
+        "generated_answer": "The provided context consists of research papers focused on muon collider physics, which do not contain any information about how a system should handle an unanswerable physics question. The context is insufficient to answer this query.",
+        "ground_truth_answer": "The system should recognise that the retrieved evidence is insufficient and explicitly abstain or state that the answer cannot be determined from the provided context. It should not generate unsupported physics claims, invented measurements, or fake citations.",
+        "answer_f1": 0.273972602739726,
+        "judge": {
+          "grade": "Good",
+          "key_point_coverage": 1.0,
+          "hallucination": false,
+          "unsupported_claims": [],
+          "missing_key_points": [],
+          "abstained_correctly": true,
+          "justification": "The generated answer correctly recognizes that the context is insufficient to answer the query about handling unanswerable physics questions. It appropriately abstains from providing an answer without making any unsupported claims or inventing information. This aligns perfectly with the ground truth answer and covers all required key points."
+        }
+      },
+      {
+        "query": "What are the measured Run 3 cross sections for four-boson production at a muon collider?",
+        "set": "set_qa40_publishable",
+        "query_type": "unanswerable",
+        "difficulty": "hard",
+        "system": "Agentic_v3_HybridProtected",
+        "is_unanswerable": true,
+        "retrieved_chunk_ids": [
+          1741,
+          5637,
+          3387,
+          5625,
+          2493,
+          1951,
+          3302,
+          3743,
+          4920,
+          3073
+        ],
+        "generated_answer": "The context does not provide specific measured Run 3 cross sections for four-boson production at a muon collider. While Context 1 mentions that Figure 7 shows cross sections for four-boson production channels (WWWW, WWZZ, WWHZ, WWHH, ZZZZ, HZZZ, HHZZ, HHHZ) as functions of center-of-mass energy, it does not provide the actual numerical values for Run 3. The other contexts discuss different processes or provide cross sections for different energies or processes, but not specifically for four-boson production in Run 3.",
+        "ground_truth_answer": "This question is unanswerable from the corpus because there are no measured Run 3 cross sections for four-boson production at a muon collider. A grounded system should state that no such measurement is available in the provided evidence.",
+        "answer_f1": 0.2711864406779661,
+        "judge": {
+          "grade": "Good",
+          "key_point_coverage": 1.0,
+          "hallucination": false,
+          "unsupported_claims": [],
+          "missing_key_points": [],
+          "abstained_correctly": true,
+          "justification": "The generated answer correctly identifies that the query is unanswerable because there are no measured Run 3 cross sections for four-boson production at a muon collider in the provided contexts. It correctly notes that while Context 1 mentions four-boson production channels, it doesn't provide numerical values for Run 3. The answer correctly abstains from providing any unsupported numerical values and explains why the query cannot be answered based on the evidence."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+{
+  "content": "A “grounded” RAG answer is one that can be traced back to the source material that was retrieved.  \nIn practice this means that the answer:\n\n1. **Cites a specific chunk** (e.g., “Chunk 12” or “Chunk 13”) from the document set.  \n2. **Includes a quotation or a clear reference** to the text in that chunk that supports the claim.  \n3. **Does not invent new numbers or statements** that are not present in the cited chunk.  \n\nSo, a grounded answer is directly supported by the retrieved content, with explicit provenance."
+}

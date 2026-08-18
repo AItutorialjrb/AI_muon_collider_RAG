@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor\",\n  \"key_point_coverage\": 0.0,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"correct paper can be useful even if exact chunk differs\",\n    \"chunk-level measures evidence localisation\",\n    \"source-level measures document retrieval\",\n    \"scientific literature search context\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer discusses general benefits of source-level retrieval but does not address the specific key points required about document vs chunk relevance, evidence localisation, and the scientific literature search context.\"\n}"
+}

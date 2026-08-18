@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Satisfactory\",\n  \"key_point_coverage\": 0.6,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"BIB energy deposition\",\n    \"interaction region\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer correctly mentions high particle flux, the need for MDI shielding, and the use of nozzles or cones, covering three of the five required points. It does not explicitly discuss energy deposition by the BIB nor reference the interaction region, so key point coverage is partial.\"\n}"
+}

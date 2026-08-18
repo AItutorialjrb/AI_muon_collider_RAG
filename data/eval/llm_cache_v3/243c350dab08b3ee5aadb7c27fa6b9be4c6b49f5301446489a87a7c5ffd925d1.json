@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Satisfactory\",\n  \"key_point_coverage\": 0.8,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"reduces occupancy per channel\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer covers most required points (high granularity, pattern recognition, timing, signal/background separation) but omits the specific benefit of reduced occupancy per channel, so it does not fully meet the key‑point list.\"\n}"
+}

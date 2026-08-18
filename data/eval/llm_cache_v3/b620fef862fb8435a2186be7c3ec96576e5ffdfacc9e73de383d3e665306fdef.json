@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Good\",\n  \"key_point_coverage\": 1.0,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer correctly lists how to distinguish theoretical projections from measurements, notes that future muon collider studies are projections, warns against calling them measurements, and emphasizes using evidence wording, matching all required key points without hallucination.\"\n}"
+}

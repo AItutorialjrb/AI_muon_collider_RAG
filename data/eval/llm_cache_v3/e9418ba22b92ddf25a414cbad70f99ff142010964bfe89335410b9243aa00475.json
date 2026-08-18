@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Below Average\",\n  \"key_point_coverage\": 0.8,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"muon decay creates accelerator and detector challenges\",\n    \"machine and detector design are coupled\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer covers most required points (high energy/luminosity, clean lepton state, low synchrotron radiation) but omits discussion of muon decay challenges and the coupling between accelerator and detector design, which are essential key points.\"\n}"
+}

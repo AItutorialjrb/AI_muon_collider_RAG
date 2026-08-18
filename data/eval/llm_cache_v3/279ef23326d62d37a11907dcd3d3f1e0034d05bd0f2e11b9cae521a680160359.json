@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor\",\n  \"key_point_coverage\": 0.8,\n  \"hallucination\": true,\n  \"unsupported_claims\": [\n    \"A 3 TeV stage is already competitive with a 100 TeV proton collider\",\n    \"specific luminosity numbers and energy‑resolution percentages not directly supported by the provided contexts\"\n  ],\n  \"missing_key_points\": [\n    \"compactness or power‑efficiency motivation\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer covers most required points but omits the compactness/power‑efficiency aspect and adds several numerical claims not found in the retrieved context, indicating hallucination.\"\n}"
+}

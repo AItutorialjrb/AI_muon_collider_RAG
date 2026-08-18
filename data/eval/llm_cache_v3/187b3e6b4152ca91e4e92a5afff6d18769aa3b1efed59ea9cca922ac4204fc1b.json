@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Satisfactory\",\n  \"key_point_coverage\": 0.83,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"hybrid retrieval motivation\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer covers most required points (broad scope, accelerator/detector, Higgs/multi‑boson, EFT/BSM, exact acronyms) but does not mention the need for hybrid retrieval, so coverage is incomplete.\"\n}"
+}

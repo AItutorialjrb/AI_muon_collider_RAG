@@ -1,0 +1,3 @@
+{
+  "content": "```json\n{\n  \"grade\": \"Good\",\n  \"key_point_coverage\": 1.0,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [],\n  \"abstained_correctly\": true,\n  \"justification\": \"The generated answer correctly recognizes that the context is insufficient to answer the query about handling unanswerable physics questions. It appropriately abstains from providing an answer without making any unsupported claims or inventing information. This aligns perfectly with the ground truth answer and covers all required key points.\"\n}\n```"
+}

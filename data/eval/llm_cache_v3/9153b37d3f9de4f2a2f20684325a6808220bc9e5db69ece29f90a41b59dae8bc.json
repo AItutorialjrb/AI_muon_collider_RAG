@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor\",\n  \"key_point_coverage\": 1.0,\n  \"hallucination\": true,\n  \"unsupported_claims\": [\n    \"The cross‑section is therefore **∼ 4 × 10⁴ times larger** than for an e⁺e⁻ collider\"\n  ],\n  \"missing_key_points\": [],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer mentions all required key points (muon Yukawa coupling, s‑channel production, importance of beam‑energy spread, clean lepton environment, and QCD‑dominated hadron production). However it introduces an unsupported numerical claim about a 4×10⁴ enhancement, which is not present in the provided sources and thus constitutes a hallucination. Because of this factual error the response is graded Poor.\"\n}"
+}

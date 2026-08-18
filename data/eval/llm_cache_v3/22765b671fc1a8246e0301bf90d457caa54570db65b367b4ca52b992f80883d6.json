@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Below Average\",\n  \"key_point_coverage\": 0.2,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"BIB energy deposition\",\n    \"high particle flux\",\n    \"interaction region\",\n    \"nozzles or cones\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer mentions shielding and angular cuts but omits several required key points such as the energy deposition, high flux, interaction region, and the use of nozzles or cones. It therefore covers only a fraction of the required content.\"\n}"
+}

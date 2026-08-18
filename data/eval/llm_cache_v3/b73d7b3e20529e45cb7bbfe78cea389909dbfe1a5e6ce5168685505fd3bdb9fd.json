@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Below Average\",\n  \"key_point_coverage\": 0.25,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"Higgs physics spans multiple documents\",\n    \"requires synthesis\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer discusses physics goals and experimental context but does not explicitly acknowledge that the information is spread across multiple documents or that a RAG system must synthesize them.\"\n}"
+}

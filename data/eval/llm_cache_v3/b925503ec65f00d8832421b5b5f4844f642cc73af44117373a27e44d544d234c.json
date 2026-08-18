@@ -1,0 +1,3 @@
+{
+  "content": "Asynchronous backgroundparticles arrive at times that do not coincide with the bunch crossing, so their hits can overlap with signal hits, increase detector occupancy, and degrade reconstruction. Precise timing measurements and appropriate energy thresholds are therefore required to identify and reject these low‑energy, out‑of‑time particles while preserving signal efficiency."
+}

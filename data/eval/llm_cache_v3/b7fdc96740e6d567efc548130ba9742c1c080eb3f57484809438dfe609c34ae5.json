@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor\",\n  \"key_point_coverage\": 0.75,\n  \"hallucination\": true,\n  \"unsupported_claims\": [\n    \"synchrotron radiation suppression by about a factor of 10⁹\",\n    \"muon collider delivers the full beam energy in a much shorter accelerator footprint than a proton‑proton machine of comparable reach\"\n  ],\n  \"missing_key_points\": [\n    \"sustainability depends on implementation\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer covers most required points but adds unsupported numerical claims and omits the qualifier that sustainability depends on implementation, leading to a poor overall grade.\"\n}"
+}

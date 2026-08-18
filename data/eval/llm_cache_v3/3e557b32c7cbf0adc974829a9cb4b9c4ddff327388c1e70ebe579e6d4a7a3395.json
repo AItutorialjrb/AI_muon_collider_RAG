@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor\",\n  \"key_point_coverage\": 0.3,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"rare processes\",\n    \"distinguish projections from measurements\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer covers some required points (distinguishing processes, mentions diboson/triboson/VBS/VBF/multi-Z and aTGC/aQGC/EFT) but omits key aspects about rare processes and the need to separate theoretical projections from actual measurements, resulting in low overall coverage.\"\n}"
+}

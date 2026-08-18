@@ -1,0 +1,3 @@
+{
+  "content": "The studies show that, in order to reject essentially all of the beam‑induced background, the detector must be able to time‑stamp hits with **tens‑of‑picosecond precision**.  In particular, the tracking system needs a time resolution of **≈ 30 ps (or better, up to about 60 ps)**, while the calorimeters require roughly **100 ps**.  Achieving a ≈ 30 ps timing resolution in the tracker is therefore the key requirement for fully eliminating the beam‑induced background."
+}

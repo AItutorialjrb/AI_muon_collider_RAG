@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor\",\n  \"key_point_coverage\": 1.0,\n  \"hallucination\": true,\n  \"unsupported_claims\": [\n    \"hundreds of thousands of Higgs bosons per year\",\n    \"specific projected luminosities and event counts\",\n    \"Giga‑Higgs program\",\n    \"precision determination of the Higgs size\"\n  ],\n  \"missing_key_points\": [],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer mentions all required key points but adds unsupported numerical claims and details not present in the retrieved context, constituting hallucinations.\"\n}"
+}

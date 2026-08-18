@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor\",\n  \"key_point_coverage\": 1.0,\n  \"hallucination\": true,\n  \"unsupported_claims\": [\n    \"Citation to “Muon‑Collider Forum report” with specific line numbers (e.g., 【6†L13-L16】) that do not appear in the provided context\",\n    \"Specific numerical statements about cross‑section growth and logarithmic enhancements that are not directly supported by the retrieved passages\"\n  ],\n  \"missing_key_points\": [],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer mentions all required key points, but it introduces fabricated citations and quantitative claims not found in the supplied context, constituting hallucinations. Because of these unsupported statements, the overall quality is judged Poor.\"\n}"
+}

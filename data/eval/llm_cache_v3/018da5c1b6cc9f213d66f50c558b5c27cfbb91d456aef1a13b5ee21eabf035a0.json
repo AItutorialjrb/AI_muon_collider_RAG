@@ -1,0 +1,3 @@
+{
+  "content": "The studies show that, in order to reject essentially all of the beam‑induced background, the detector must be able to measure the time of each hit with **tens‑of‑picosecond precision**:\n\n* **Tracking system:** a time resolution of **30 – 60 ps** per hit is required.  \n* **Calorimeters (ECAL/HCAL):** a resolution of about **100 ps** per hit is needed.\n\nThese resolutions are sufficient to separate the asynchronous, low‑energy background particles from the prompt collision products and thus remove the beam‑induced background to a negligible level."
+}

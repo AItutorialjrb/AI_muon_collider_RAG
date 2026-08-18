@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Satisfactory\",\n  \"key_point_coverage\": 0.5,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"EFT effects\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer correctly identifies VBS and triboson production as rare electroweak processes that test the SM gauge structure, probe triple and quartic gauge couplings, and serve as complementary probes of EWSB. However, it does not mention EFT effects, which is a required key point.\"\n}"
+}

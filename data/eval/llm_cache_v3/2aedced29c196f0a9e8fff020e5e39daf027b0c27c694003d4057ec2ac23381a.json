@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Satisfactory\",\n  \"key_point_coverage\": 0.83,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\"tracking or calorimetry impact\"],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer correctly identifies beam‑induced background, muon decays, secondary particles, MDI shielding/nozzles, timing and granularity, and notes forward detector challenges. It omits explicit mention of the impact on tracking or calorimetry, so coverage is high but not complete.\"\n}"
+}

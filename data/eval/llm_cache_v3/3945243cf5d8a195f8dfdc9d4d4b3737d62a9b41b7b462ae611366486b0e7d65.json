@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor\",\n  \"key_point_coverage\": 0.0,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"diboson or triboson production\",\n    \"multi-Z or ZZZ production\",\n    \"VBS or VBF induced processes\",\n    \"non-abelian gauge interactions\",\n    \"aTGC/aQGC or EFT sensitivity\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer lists many specific multi‑boson final states but omits all required key concepts such as diboson/triboson relevance, multi‑Z production, vector‑boson‑scattering/fusion, the role of non‑abelian gauge interactions, and sensitivity to anomalous or EFT couplings. Consequently, none of the key points are covered.\"\n}"
+}

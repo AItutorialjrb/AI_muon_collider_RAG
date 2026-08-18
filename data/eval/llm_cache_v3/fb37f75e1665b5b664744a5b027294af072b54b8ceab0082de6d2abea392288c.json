@@ -1,0 +1,3 @@
+{
+  "content": "The beam‑induced background at a muon collider is largely asynchronous with respect to the bunch crossing, so the detectors rely on very tight timing requirements to reject it.  Studies of the detector concept have identified **timing measurements with resolutions of 30–60 ps for the tracking system and ≈ 100 ps for the calorimeters** as the primary “timing cuts’’ used to suppress background particles while keeping signal efficiency high.  These picosecond‑level timing windows are applied to the arrival time of hits relative to the bunch‑crossing time, effectively rejecting the large low‑energy, out‑of‑time component of the muon‑collider background."
+}

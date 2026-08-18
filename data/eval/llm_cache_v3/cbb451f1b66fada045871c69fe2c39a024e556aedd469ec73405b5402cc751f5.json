@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor\",\n  \"key_point_coverage\": 0.2,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"triple or quartic gauge interactions\",\n    \"multi-boson / VBS / VBF processes\",\n    \"energy growth of EFT effects\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer mentions EFT and higher‑dimensional operators but focuses on dipole operators and rare Higgs decays, omitting the required discussion of triple/quartic gauge couplings, multi‑boson/VBS/VBF processes, and the characteristic energy‑growth of EFT contributions. Consequently, key points are largely missing, leading to a poor grade.\"\n}"
+}

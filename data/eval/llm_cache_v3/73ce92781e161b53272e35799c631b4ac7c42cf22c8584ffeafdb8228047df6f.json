@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor\",\n  \"key_point_coverage\": 0.0,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"broad corpus scope\",\n    \"accelerator and detector topics\",\n    \"Higgs and multi-boson physics\",\n    \"EFT/BSM topics\",\n    \"exact acronyms and semantic understanding\",\n    \"hybrid retrieval motivation\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer focuses on general retrieval challenges and does not mention the specific physics topics (Higgs, multi‑boson, EFT/BSM) or the need for exact acronym handling and hybrid retrieval, thus missing all required key points.\"\n}"
+}

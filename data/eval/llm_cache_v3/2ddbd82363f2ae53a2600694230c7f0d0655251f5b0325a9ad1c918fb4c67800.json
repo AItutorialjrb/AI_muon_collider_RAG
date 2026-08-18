@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Good\",\n  \"key_point_coverage\": 0.8,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\"protect detector acceptance\"],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer correctly identifies MDI shielding, shielding nozzles, cones, and suppression of secondary particle flux. However, it does not explicitly mention 'protect detector acceptance,' which is a required key point. The response is supported by the provided contexts and does not include unsupported claims.\"\n}"
+}

@@ -1,0 +1,3 @@
+{
+  "content": "{\n\"grade\": \"Satisfactory\",\n  \"key_point_coverage\": 0.6,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\"muons radiate electroweak bosons\", \"aQGC sensitivity\"],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer covers some key points (multi-TeV regime, VBS/VBF importance, Higgs couplings) but misses critical elements like 'muons radiate electroweak bosons' and 'aQGC sensitivity'. It also lacks explicit mention of VBF/VBS growth with energy.\"\n}"
+}

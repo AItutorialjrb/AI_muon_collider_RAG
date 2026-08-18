@@ -1,0 +1,3 @@
+{
+  "content": "The hybrid‑protected agentic workflow is designed to preserve the evidence that is ranked highest by the hybrid scoring function.  \nWhen the system evaluates a set of candidate documents, it first applies the hybrid relevance model (combining lexical, semantic, and policy‑based signals). The top‑ranked item according to this hybrid score is then “protected” – it is exempt from any subsequent pruning or re‑ranking that might be performed by the agentic component. This guarantees that the evidence that the hybrid model judged most relevant remains in the final answer set, which is why the hybrid‑top‑ranked evidence is always retained."
+}

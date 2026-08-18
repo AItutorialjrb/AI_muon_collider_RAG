@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Satisfactory\",\n  \"key_point_coverage\": 0.8,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"trade-off with physics acceptance\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer covers most required points (blocking secondary particles, reducing background flux, proximity to the beam line, shaping acceptance) but omits the explicit trade‑off with physics acceptance, so coverage is partial.\"\n}"
+}

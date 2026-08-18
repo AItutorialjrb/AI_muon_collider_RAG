@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Good\",\n  \"key_point_coverage\": \"Compactness, power per luminosity, and sustainability are interconnected for muon colliders. Compact rings enable high luminosity, efficient power use, and better sustainability. However, achieving high energies and luminosity at ~100 TeV poses significant technical and cost challenges.\",\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": []\n}"
+}

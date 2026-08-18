@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor\",\n  \"key_point_coverage\": 0.0,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"reduced synchrotron radiation\",\n    \"compact circular machine\",\n    \"sustainability motivation\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer only mentions power per luminosity and efficiency, but omits the required key points about reduced synchrotron radiation, the compact circular machine, and the sustainability motivation.\"\n}"
+}

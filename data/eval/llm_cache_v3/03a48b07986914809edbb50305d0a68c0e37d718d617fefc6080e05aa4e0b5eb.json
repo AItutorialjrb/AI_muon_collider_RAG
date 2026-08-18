@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Good\",\n  \"key_point_coverage\": 1.0,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer explicitly covers all required key points: it explains how to distinguish theory/projection/simulation from measurement, notes that many muon‑collider results are projections, warns against labeling projections as measurements, and stresses using the wording in the evidence. No unsupported facts or hallucinations are present.\"\n}"
+}

@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Satisfactory\",\n  \"key_point_coverage\": 0.6,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"indirect sensitivity through deviations\",\n    \"high-energy electroweak processes\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer correctly mentions highest energies, shortest distance scales and direct heavy state searches, but omits indirect sensitivity via precision deviations and the role of high‑energy electroweak processes, so it only partially covers the required key points.\"\n}"
+}

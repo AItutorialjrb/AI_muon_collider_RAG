@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Good\",\n  \"key_point_coverage\": 1.0,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer mentions high granularity, reduced occupancy per channel, improved pattern recognition, complementarity with timing, and separation of signal from background, matching all required key points without unsupported details.\"\n}"
+}

@@ -1,0 +1,235 @@
+{
+  "set1_exact_match": [
+    {
+      "query": "What are the main motivations for a muon collider?",
+      "query_type": "broad_synthesis",
+      "relevant_chunk_ids": [12, 13, 2620, 2622, 3194, 3195],
+      "rubric": "A good answer should mention both physics and accelerator motivations, including high-energy reach, clean lepton collisions, Higgs precision opportunities, and compactness or power efficiency.",
+      "reference_points": [
+        "high-energy reach",
+        "clean lepton collider environment",
+        "precision Higgs physics",
+        "new physics reach",
+        "compact footprint or power efficiency"
+      ]
+    },
+    {
+      "query": "What detector background challenges are discussed for a muon collider?",
+      "query_type": "broad_synthesis",
+      "relevant_chunk_ids": [1183, 1460, 1461, 1686, 3288, 3289, 3292],
+      "rubric": "A good answer should mention beam-induced background, shielding or machine-detector interface, timing or granularity requirements, and detector performance impacts.",
+      "reference_points": [
+        "beam-induced background",
+        "machine-detector interface",
+        "shielding nozzles or cones",
+        "timing or granularity",
+        "impact on tracking or calorimetry"
+      ]
+    },
+    {
+      "query": "What Higgs-related opportunities are discussed for a muon collider?",
+      "query_type": "broad_synthesis",
+      "relevant_chunk_ids": [11, 12, 13, 15, 2623, 2629],
+      "rubric": "A good answer should mention Higgs production, precision Higgs studies, or unique Higgs opportunities at a muon collider.",
+      "reference_points": [
+        "Higgs production",
+        "precision Higgs measurement",
+        "unique Higgs opportunities"
+      ]
+    },
+    {
+      "query": "What is said about the muon collider as an efficient machine in terms of power per luminosity?",
+      "query_type": "precise_fact",
+      "relevant_chunk_ids": [3194, 3195],
+      "rubric": "A good answer should identify that the muon collider is described as very efficient in power per luminosity and explain why this matters.",
+      "reference_points": [
+        "power per luminosity",
+        "efficiency",
+        "sustainability or energy efficiency"
+      ]
+    },
+    {
+      "query": "What shielding or MDI elements are used to suppress beam-induced background at a muon collider?",
+      "query_type": "precise_fact",
+      "relevant_chunk_ids": [1411, 3289, 3292],
+      "rubric": "A good answer should mention shielding cones or nozzles and explain their role in reducing beam-induced background.",
+      "reference_points": [
+        "shielding cones or nozzles",
+        "machine-detector interface",
+        "background suppression"
+      ]
+    },
+    {
+      "query": "What is said about timing cuts for rejecting muon collider backgrounds?",
+      "query_type": "precise_fact",
+      "relevant_chunk_ids": [559, 565, 1461],
+      "rubric": "A good answer should mention timing cuts or asynchronous background arrival and explain how timing helps reject background.",
+      "reference_points": [
+        "timing cut",
+        "asynchronous background",
+        "background rejection"
+      ]
+    },
+    {
+      "query": "What is said about asynchronous arrival times of beam-induced background particles in the detector?",
+      "query_type": "precise_fact",
+      "relevant_chunk_ids": [1461],
+      "rubric": "A good answer should mention that many background particles arrive asynchronously with respect to the beam crossing.",
+      "reference_points": [
+        "asynchronous arrival",
+        "beam crossing",
+        "background timing"
+      ]
+    },
+    {
+      "query": "What does the forum report say about the highest energies and shortest distances as motivations for the energy frontier?",
+      "query_type": "precise_fact",
+      "relevant_chunk_ids": [2620, 3198],
+      "rubric": "A good answer should explain that reaching the highest energies and shortest distances is framed as a prime motivation for the energy frontier.",
+      "reference_points": [
+        "highest energies",
+        "shortest distances",
+        "prime motivation"
+      ]
+    },
+    {
+      "query": "What is said about sustainability or compactness as an advantage of a muon collider?",
+      "query_type": "precise_fact",
+      "relevant_chunk_ids": [2612, 3194, 3195, 2715],
+      "rubric": "A good answer should mention compact footprint, energy efficiency, sustainability, or lower cost/space advantages.",
+      "reference_points": [
+        "compact footprint",
+        "energy efficiency",
+        "sustainability",
+        "lower cost"
+      ]
+    },
+    {
+      "query": "What machine-detector interface challenge is posed by beam-induced background in the forum report?",
+      "query_type": "precise_fact",
+      "relevant_chunk_ids": [3289, 3292],
+      "rubric": "A good answer should mention that BIB can deposit large amounts of energy in the detector and therefore requires dedicated MDI shielding.",
+      "reference_points": [
+        "BIB energy deposition",
+        "MDI",
+        "shielding requirement"
+      ]
+    }
+  ],
+  "set2_paraphrase": [
+    {
+      "query": "Why is a muon collider attractive for future collider physics?",
+      "query_type": "broad_synthesis",
+      "relevant_chunk_ids": [12, 13, 2620, 2622, 3194, 3195],
+      "rubric": "A good answer should cover both physics motivations and accelerator motivations for a muon collider.",
+      "reference_points": [
+        "clean lepton collisions",
+        "higher achievable energy",
+        "precision Higgs studies",
+        "new physics reach",
+        "reduced size, power, or sustainability advantages"
+      ]
+    },
+    {
+      "query": "Why do detector designs at a muon collider need strong mitigation of backgrounds?",
+      "query_type": "broad_synthesis",
+      "relevant_chunk_ids": [1183, 1460, 1461, 1686, 3288, 3289, 3292],
+      "rubric": "A good answer should explain beam-induced background and its consequences for shielding, timing, and detector layout.",
+      "reference_points": [
+        "beam-induced background",
+        "shielding",
+        "timing",
+        "detector layout"
+      ]
+    },
+    {
+      "query": "What makes a muon collider interesting for Higgs studies?",
+      "query_type": "broad_synthesis",
+      "relevant_chunk_ids": [11, 12, 13, 15, 2623, 2629],
+      "rubric": "A good answer should mention Higgs production, precision Higgs studies, or unique Higgs opportunities.",
+      "reference_points": [
+        "Higgs production",
+        "precision Higgs studies",
+        "unique Higgs physics"
+      ]
+    },
+    {
+      "query": "Why is the muon collider considered energy efficient compared with other future machines?",
+      "query_type": "precise_fact",
+      "relevant_chunk_ids": [3194, 3195],
+      "rubric": "A good answer should mention power per luminosity and relate it to compactness, efficiency, or sustainability.",
+      "reference_points": [
+        "power per luminosity",
+        "compact machine",
+        "sustainability"
+      ]
+    },
+    {
+      "query": "How are machine-detector interface designs used to control BIB at a muon collider?",
+      "query_type": "precise_fact",
+      "relevant_chunk_ids": [1411, 3289, 3292],
+      "rubric": "A good answer should mention the MDI, nozzles or shielding geometry, and their role in suppressing BIB.",
+      "reference_points": [
+        "MDI",
+        "nozzles or shielding",
+        "BIB suppression"
+      ]
+    },
+    {
+      "query": "Why are timing capabilities important for muon collider detectors?",
+      "query_type": "precise_fact",
+      "relevant_chunk_ids": [559, 565, 1461],
+      "rubric": "A good answer should mention that backgrounds arrive asynchronously and that timing helps reject them.",
+      "reference_points": [
+        "asynchronous arrival",
+        "timing cut",
+        "background rejection"
+      ]
+    },
+    {
+      "query": "Why does asynchronous background arrival matter in muon collider detector design?",
+      "query_type": "precise_fact",
+      "relevant_chunk_ids": [1461],
+      "rubric": "A good answer should explain that background particles do not arrive in time with the beam crossing and that this is useful for rejection strategies.",
+      "reference_points": [
+        "asynchronous timing",
+        "beam crossing",
+        "rejection strategy"
+      ]
+    },
+    {
+      "query": "Why are the highest energies and shortest distances described as central motivations for a muon collider program?",
+      "query_type": "precise_fact",
+      "relevant_chunk_ids": [2620, 3198],
+      "rubric": "A good answer should explain that reaching the furthest in energy and shortest distances is a central energy-frontier motivation.",
+      "reference_points": [
+        "highest energies",
+        "shortest distances",
+        "energy frontier"
+      ]
+    },
+    {
+      "query": "Why is a muon collider often described as compact or sustainable?",
+      "query_type": "precise_fact",
+      "relevant_chunk_ids": [2612, 3194, 3195, 2715],
+      "rubric": "A good answer should mention compact footprint, energy efficiency, sustainability, or cost/space advantages.",
+      "reference_points": [
+        "compact footprint",
+        "energy efficiency",
+        "sustainability",
+        "cost or space advantage"
+      ]
+    },
+    {
+      "query": "Why does beam-induced background force dedicated shielding around the interaction region?",
+      "query_type": "precise_fact",
+      "relevant_chunk_ids": [3289, 3292],
+      "rubric": "A good answer should explain that BIB can deposit large energy in the detector and therefore requires dedicated shielding geometry in the interaction region.",
+      "reference_points": [
+        "BIB energy deposition",
+        "interaction region shielding",
+        "detector protection"
+      ]
+    }
+  ]
+}

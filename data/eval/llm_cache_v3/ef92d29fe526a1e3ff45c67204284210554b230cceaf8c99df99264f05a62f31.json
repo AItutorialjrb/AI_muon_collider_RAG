@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor\",\n  \"key_point_coverage\": 0.33,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"rare processes\",\n    \"distinguish projections from measurements\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer covers several required points but omits key aspects about rare processes and the need to distinguish theoretical projections from actual measurements, resulting in low coverage.\"\n}"
+}

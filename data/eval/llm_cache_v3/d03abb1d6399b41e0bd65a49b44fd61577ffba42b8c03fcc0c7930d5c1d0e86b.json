@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Below Average\",\n  \"key_point_coverage\": 0.2,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"direct s-channel Higgs production where applicable\",\n    \"Higgs couplings\",\n    \"vector-boson fusion\",\n    \"clean lepton initial state\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer mentions precision Higgs studies but omits the key points about s‑channel production, couplings, VBF, and the clean lepton environment, resulting in low coverage.\"\n}"
+}

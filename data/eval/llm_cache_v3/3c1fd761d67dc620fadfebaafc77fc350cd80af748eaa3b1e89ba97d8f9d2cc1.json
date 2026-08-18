@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor\",\n  \"key_point_coverage\": 0.0,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"high granularity\",\n    \"reduces occupancy per channel\",\n    \"improves pattern recognition\",\n    \"complements timing\",\n    \"separates signal from background\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer incorrectly states that the context provides no information on detector granularity, whereas the ground truth and relevant literature describe how high granularity mitigates muon‑collider backgrounds. The answer omits all required key points and does not address the question.\"\n}"
+}

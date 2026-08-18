@@ -1,0 +1,622 @@
+{
+  "set1_exact_match": [
+    {
+      "query": "What are the main motivations for a muon collider?",
+      "query_type": "broad_synthesis",
+      "difficulty": "medium",
+      "relevant_chunk_ids": [
+        12,
+        13,
+        2620,
+        2622,
+        3194,
+        3195
+      ],
+      "ground_truth_answer": "The main motivations for a muon collider are to reach very high collision energies in a clean lepton-collider environment, probe short-distance energy-frontier physics, extend sensitivity to new physics, enable precision studies of the Higgs sector, and potentially do so in a comparatively compact and power-efficient machine.",
+      "key_points": [
+        "high-energy reach",
+        "clean lepton collider environment",
+        "precision Higgs physics",
+        "new physics reach",
+        "compact footprint or power efficiency"
+      ],
+      "must_not_include": [
+        "invented numerical luminosity or energy values not supported by the retrieved context",
+        "claims that the muon collider is already approved for construction"
+      ]
+    },
+    {
+      "query": "What detector background challenges are discussed for a muon collider?",
+      "query_type": "broad_synthesis",
+      "difficulty": "medium",
+      "relevant_chunk_ids": [
+        1183,
+        1460,
+        1461,
+        1686,
+        3288,
+        3289,
+        3292
+      ],
+      "ground_truth_answer": "Muon collider detectors face severe beam-induced background from muon decays. This background affects the machine-detector interface and can degrade tracking and calorimetry unless mitigated by shielding, nozzle or cone geometries, high granularity, and timing selections that exploit the out-of-time or asynchronous arrival of background particles.",
+      "key_points": [
+        "beam-induced background",
+        "machine-detector interface",
+        "shielding nozzles or cones",
+        "timing or granularity",
+        "impact on tracking or calorimetry"
+      ],
+      "must_not_include": [
+        "unsupported claims about a specific final detector technology",
+        "invented timing cuts or detector resolutions"
+      ]
+    },
+    {
+      "query": "What Higgs-related opportunities are discussed for a muon collider?",
+      "query_type": "broad_synthesis",
+      "difficulty": "medium",
+      "relevant_chunk_ids": [
+        11,
+        12,
+        13,
+        15,
+        2623,
+        2629
+      ],
+      "ground_truth_answer": "The Higgs-related opportunities include Higgs production and precision Higgs measurements in a high-energy lepton-collider environment. A muon collider can provide sensitivity to Higgs-sector properties and may offer unique opportunities for studying Higgs interactions as part of a broader energy-frontier programme.",
+      "key_points": [
+        "Higgs production",
+        "precision Higgs measurement",
+        "unique Higgs opportunities"
+      ],
+      "must_not_include": [
+        "unsupported numerical Higgs coupling precisions",
+        "claims about measurements not present in the retrieved context"
+      ]
+    },
+    {
+      "query": "What is said about the muon collider as an efficient machine in terms of power per luminosity?",
+      "query_type": "precise_fact",
+      "difficulty": "easy",
+      "relevant_chunk_ids": [
+        3194,
+        3195
+      ],
+      "ground_truth_answer": "The muon collider is described as efficient in terms of power per luminosity, meaning that it can potentially deliver useful luminosity at high energy with favourable energy use compared with some alternatives. This is relevant for sustainability, compactness, and the practicality of future collider facilities.",
+      "key_points": [
+        "power per luminosity",
+        "efficiency",
+        "sustainability or energy efficiency"
+      ],
+      "must_not_include": [
+        "unsupported exact power consumption numbers",
+        "unsupported cost comparisons"
+      ]
+    },
+    {
+      "query": "What shielding or MDI elements are used to suppress beam-induced background at a muon collider?",
+      "query_type": "precise_fact",
+      "difficulty": "easy",
+      "relevant_chunk_ids": [
+        1411,
+        3289,
+        3292
+      ],
+      "ground_truth_answer": "Beam-induced background is suppressed using dedicated machine-detector interface shielding, especially shielding cones or nozzles around the interaction region. These elements intercept or reduce background particles before they enter sensitive detector volumes.",
+      "key_points": [
+        "shielding cones or nozzles",
+        "machine-detector interface",
+        "background suppression"
+      ],
+      "must_not_include": [
+        "unsupported material composition of the shielding",
+        "unsupported exact nozzle dimensions"
+      ]
+    },
+    {
+      "query": "What is said about timing cuts for rejecting muon collider backgrounds?",
+      "query_type": "precise_fact",
+      "difficulty": "easy",
+      "relevant_chunk_ids": [
+        559,
+        565,
+        1461
+      ],
+      "ground_truth_answer": "Timing cuts are used because many beam-induced background particles arrive asynchronously relative to the beam crossing. By selecting hits consistent with the collision time and rejecting out-of-time activity, detector timing helps suppress background.",
+      "key_points": [
+        "timing cut",
+        "asynchronous background",
+        "background rejection"
+      ],
+      "must_not_include": [
+        "unsupported numerical timing window",
+        "claims that timing alone removes all background"
+      ]
+    },
+    {
+      "query": "What is said about asynchronous arrival times of beam-induced background particles in the detector?",
+      "query_type": "precise_fact",
+      "difficulty": "easy",
+      "relevant_chunk_ids": [
+        1461
+      ],
+      "ground_truth_answer": "The benchmarked material says that many beam-induced background particles arrive asynchronously with respect to the beam crossing. This time structure matters because it allows timing-based rejection strategies in the detector.",
+      "key_points": [
+        "asynchronous arrival",
+        "beam crossing",
+        "background timing"
+      ],
+      "must_not_include": [
+        "unsupported timing distribution details",
+        "unsupported detector-specific time resolution"
+      ]
+    },
+    {
+      "query": "What does the forum report say about the highest energies and shortest distances as motivations for the energy frontier?",
+      "query_type": "precise_fact",
+      "difficulty": "medium",
+      "relevant_chunk_ids": [
+        2620,
+        3198
+      ],
+      "ground_truth_answer": "The forum report frames the pursuit of the highest energies and shortest distances as a prime motivation for the energy frontier. A muon collider is discussed in this context as a route to extend direct exploration of short-distance physics.",
+      "key_points": [
+        "highest energies",
+        "shortest distances",
+        "prime motivation"
+      ],
+      "must_not_include": [
+        "unsupported claims about final facility approval",
+        "unsupported precise discovery reach"
+      ]
+    },
+    {
+      "query": "What is said about sustainability or compactness as an advantage of a muon collider?",
+      "query_type": "precise_fact",
+      "difficulty": "medium",
+      "relevant_chunk_ids": [
+        2612,
+        3194,
+        3195,
+        2715
+      ],
+      "ground_truth_answer": "A muon collider is presented as potentially compact and energy efficient, with advantages related to smaller footprint, favourable power per luminosity, and sustainability or cost and space considerations for future high-energy facilities.",
+      "key_points": [
+        "compact footprint",
+        "energy efficiency",
+        "sustainability",
+        "lower cost or smaller space"
+      ],
+      "must_not_include": [
+        "unsupported exact civil-engineering footprint",
+        "unsupported exact project cost"
+      ]
+    },
+    {
+      "query": "What machine-detector interface challenge is posed by beam-induced background in the forum report?",
+      "query_type": "precise_fact",
+      "difficulty": "medium",
+      "relevant_chunk_ids": [
+        3289,
+        3292
+      ],
+      "ground_truth_answer": "The forum report identifies beam-induced background as a major machine-detector interface challenge because it can deposit substantial energy in the detector. Dedicated MDI shielding geometry is therefore required to protect detector performance.",
+      "key_points": [
+        "BIB energy deposition",
+        "MDI",
+        "shielding requirement"
+      ],
+      "must_not_include": [
+        "unsupported exact deposited energy values",
+        "claims that shielding eliminates all detector background"
+      ]
+    }
+  ],
+  "set2_paraphrase": [
+    {
+      "query": "Why is a muon collider attractive for future collider physics?",
+      "query_type": "broad_synthesis",
+      "difficulty": "medium",
+      "relevant_chunk_ids": [
+        12,
+        13,
+        2620,
+        2622,
+        3194,
+        3195
+      ],
+      "ground_truth_answer": "A muon collider is attractive because it combines the clean experimental environment of a lepton collider with the possibility of reaching very high energies. It can support precision Higgs studies, extend new-physics sensitivity, and may offer compactness and energy-efficiency advantages for a future collider programme.",
+      "key_points": [
+        "clean lepton collisions",
+        "higher achievable energy",
+        "precision Higgs studies",
+        "new physics reach",
+        "reduced size, power, or sustainability advantages"
+      ],
+      "must_not_include": [
+        "unsupported numerical luminosity or energy targets",
+        "claims that the technology is already fully solved"
+      ]
+    },
+    {
+      "query": "Why do detector designs at a muon collider need strong mitigation of backgrounds?",
+      "query_type": "broad_synthesis",
+      "difficulty": "medium",
+      "relevant_chunk_ids": [
+        1183,
+        1460,
+        1461,
+        1686,
+        3288,
+        3289,
+        3292
+      ],
+      "ground_truth_answer": "Muon collider detector designs need strong background mitigation because muon decays generate beam-induced background that can enter the detector, affect tracking and calorimetry, and complicate reconstruction. The detector and MDI therefore need shielding, appropriate geometry, timing rejection, and high granularity.",
+      "key_points": [
+        "beam-induced background",
+        "shielding",
+        "timing",
+        "detector layout"
+      ],
+      "must_not_include": [
+        "unsupported claim that backgrounds are negligible",
+        "unsupported exact detector performance numbers"
+      ]
+    },
+    {
+      "query": "What makes a muon collider interesting for Higgs studies?",
+      "query_type": "broad_synthesis",
+      "difficulty": "medium",
+      "relevant_chunk_ids": [
+        11,
+        12,
+        13,
+        15,
+        2623,
+        2629
+      ],
+      "ground_truth_answer": "A muon collider is interesting for Higgs studies because it can provide Higgs production and precision Higgs measurements within a high-energy lepton-collider setting. It may also enable distinctive Higgs-sector studies as part of a programme probing electroweak and beyond-standard-model physics.",
+      "key_points": [
+        "Higgs production",
+        "precision Higgs studies",
+        "unique Higgs physics"
+      ],
+      "must_not_include": [
+        "unsupported exact Higgs precision projections",
+        "unsupported exclusive Higgs channels"
+      ]
+    },
+    {
+      "query": "Why is the muon collider considered energy efficient compared with other future machines?",
+      "query_type": "precise_fact",
+      "difficulty": "easy",
+      "relevant_chunk_ids": [
+        3194,
+        3195
+      ],
+      "ground_truth_answer": "It is considered energy efficient because the relevant material describes favourable power per luminosity. This connects the muon collider concept to compactness, sustainability, and the efficient delivery of high-energy collisions.",
+      "key_points": [
+        "power per luminosity",
+        "compact machine",
+        "sustainability"
+      ],
+      "must_not_include": [
+        "unsupported exact power numbers",
+        "unsupported ranking against every future machine"
+      ]
+    },
+    {
+      "query": "How are machine-detector interface designs used to control BIB at a muon collider?",
+      "query_type": "precise_fact",
+      "difficulty": "easy",
+      "relevant_chunk_ids": [
+        1411,
+        3289,
+        3292
+      ],
+      "ground_truth_answer": "Machine-detector interface designs control beam-induced background by placing shielding structures, such as nozzles or cones, around the interaction region. These structures reduce the flux of background particles entering sensitive detector regions.",
+      "key_points": [
+        "MDI",
+        "nozzles or shielding",
+        "BIB suppression"
+      ],
+      "must_not_include": [
+        "unsupported exact shielding layout",
+        "unsupported claim of complete suppression"
+      ]
+    },
+    {
+      "query": "Why are timing capabilities important for muon collider detectors?",
+      "query_type": "precise_fact",
+      "difficulty": "easy",
+      "relevant_chunk_ids": [
+        559,
+        565,
+        1461
+      ],
+      "ground_truth_answer": "Timing capabilities are important because beam-induced background particles can arrive asynchronously relative to the beam crossing. Timing cuts can therefore reject out-of-time background and help preserve detector performance.",
+      "key_points": [
+        "asynchronous arrival",
+        "timing cut",
+        "background rejection"
+      ],
+      "must_not_include": [
+        "unsupported exact timing resolution requirement",
+        "claims that timing replaces shielding"
+      ]
+    },
+    {
+      "query": "Why does asynchronous background arrival matter in muon collider detector design?",
+      "query_type": "precise_fact",
+      "difficulty": "easy",
+      "relevant_chunk_ids": [
+        1461
+      ],
+      "ground_truth_answer": "Asynchronous arrival matters because background particles that are not time-aligned with the beam crossing can be separated from collision products using timing information. This supports time-based background rejection strategies.",
+      "key_points": [
+        "asynchronous timing",
+        "beam crossing",
+        "rejection strategy"
+      ],
+      "must_not_include": [
+        "unsupported timing distribution",
+        "unsupported detector-specific electronics claims"
+      ]
+    },
+    {
+      "query": "Why are the highest energies and shortest distances described as central motivations for a muon collider program?",
+      "query_type": "precise_fact",
+      "difficulty": "medium",
+      "relevant_chunk_ids": [
+        2620,
+        3198
+      ],
+      "ground_truth_answer": "They are central because the energy frontier is motivated by probing physics at the highest energies and shortest distances. A muon collider is discussed as a possible path to extend this direct high-energy exploration.",
+      "key_points": [
+        "highest energies",
+        "shortest distances",
+        "energy frontier"
+      ],
+      "must_not_include": [
+        "unsupported specific discovery claims",
+        "unsupported final design parameters"
+      ]
+    },
+    {
+      "query": "Why is a muon collider often described as compact or sustainable?",
+      "query_type": "precise_fact",
+      "difficulty": "medium",
+      "relevant_chunk_ids": [
+        2612,
+        3194,
+        3195,
+        2715
+      ],
+      "ground_truth_answer": "It is often described this way because the concept offers potential advantages in compact footprint and favourable power per luminosity. These features are connected to sustainability, energy efficiency, and cost or site-size considerations.",
+      "key_points": [
+        "compact footprint",
+        "energy efficiency",
+        "sustainability",
+        "cost or space advantage"
+      ],
+      "must_not_include": [
+        "unsupported exact tunnel length",
+        "unsupported exact cost estimate"
+      ]
+    },
+    {
+      "query": "Why does beam-induced background force dedicated shielding around the interaction region?",
+      "query_type": "precise_fact",
+      "difficulty": "medium",
+      "relevant_chunk_ids": [
+        3289,
+        3292
+      ],
+      "ground_truth_answer": "Beam-induced background forces dedicated shielding because it can deposit large amounts of energy in detector regions near the interaction point. Dedicated interaction-region shielding geometry is needed to protect detector performance and reduce background occupancy.",
+      "key_points": [
+        "BIB energy deposition",
+        "interaction region shielding",
+        "detector protection"
+      ],
+      "must_not_include": [
+        "unsupported exact energy deposition",
+        "unsupported claim that shielding removes all background"
+      ]
+    }
+  ],
+  "set3_reasoning": [
+    {
+      "query": "How do shielding and timing work together to reduce beam-induced background in a muon collider detector?",
+      "query_type": "reasoning",
+      "difficulty": "hard",
+      "relevant_chunk_ids": [
+        1411,
+        559,
+        565,
+        1461,
+        3289,
+        3292
+      ],
+      "ground_truth_answer": "Shielding and timing address different aspects of beam-induced background. MDI shielding, such as nozzles or cones, reduces the flux of background particles entering the detector, while timing selections reject particles that arrive asynchronously with respect to the beam crossing. Together they reduce detector occupancy and protect reconstruction performance.",
+      "key_points": [
+        "shielding reduces incoming BIB flux",
+        "timing rejects asynchronous or out-of-time background",
+        "the two methods are complementary",
+        "the goal is improved detector or reconstruction performance"
+      ],
+      "must_not_include": [
+        "claims that either method alone completely solves BIB",
+        "unsupported timing or shielding numerical specifications"
+      ]
+    },
+    {
+      "query": "How are the physics goals of a muon collider connected to its accelerator advantages?",
+      "query_type": "reasoning",
+      "difficulty": "hard",
+      "relevant_chunk_ids": [
+        12,
+        13,
+        2620,
+        2622,
+        3194,
+        3195
+      ],
+      "ground_truth_answer": "The physics goals require high-energy, clean collisions to probe short distances, new physics, and precision Higgs or electroweak phenomena. The accelerator advantages, including compactness and favourable power per luminosity, make such an energy-frontier programme more plausible and potentially more sustainable.",
+      "key_points": [
+        "high-energy physics goals",
+        "clean lepton-collider environment",
+        "new physics or short-distance reach",
+        "compactness or power efficiency connects machine design to feasibility"
+      ],
+      "must_not_include": [
+        "unsupported claim that the machine is technically complete",
+        "unsupported exact cost or schedule"
+      ]
+    },
+    {
+      "query": "Why does asynchronous BIB timing create both a detector challenge and a mitigation opportunity?",
+      "query_type": "reasoning",
+      "difficulty": "hard",
+      "relevant_chunk_ids": [
+        559,
+        565,
+        1461
+      ],
+      "ground_truth_answer": "Asynchronous BIB timing is a challenge because background particles arrive at times different from the collision products and can contaminate detector signals. It is also a mitigation opportunity because the time difference allows timing cuts to reject out-of-time background.",
+      "key_points": [
+        "BIB arrives asynchronously",
+        "asynchronous hits can contaminate detector signals",
+        "timing difference enables rejection",
+        "timing cuts are a mitigation strategy"
+      ],
+      "must_not_include": [
+        "unsupported claim that asynchronous timing makes BIB harmless",
+        "unsupported detector-specific time resolution"
+      ]
+    },
+    {
+      "query": "How do compactness, power per luminosity, and sustainability relate in the muon collider case?",
+      "query_type": "reasoning",
+      "difficulty": "medium",
+      "relevant_chunk_ids": [
+        2612,
+        3194,
+        3195,
+        2715
+      ],
+      "ground_truth_answer": "Compactness and favourable power per luminosity are related advantages because they suggest a future high-energy collider with reduced footprint and more efficient energy use. These features support the sustainability argument and may reduce site, infrastructure, and operating constraints.",
+      "key_points": [
+        "compact footprint",
+        "power per luminosity",
+        "energy efficiency",
+        "sustainability or site constraints"
+      ],
+      "must_not_include": [
+        "unsupported exact footprint reduction",
+        "unsupported cost-benefit calculation"
+      ]
+    },
+    {
+      "query": "How does beam-induced background influence both the interaction-region design and detector performance?",
+      "query_type": "reasoning",
+      "difficulty": "hard",
+      "relevant_chunk_ids": [
+        1183,
+        1686,
+        3288,
+        3289,
+        3292
+      ],
+      "ground_truth_answer": "Beam-induced background shapes the interaction-region and MDI design because shielding is needed close to the interaction point. It also affects detector performance by increasing energy deposits, occupancy, and reconstruction difficulty in systems such as tracking and calorimetry.",
+      "key_points": [
+        "BIB affects interaction-region or MDI design",
+        "dedicated shielding is needed",
+        "BIB can cause energy deposition or occupancy",
+        "tracking or calorimetry performance can be affected"
+      ],
+      "must_not_include": [
+        "unsupported claim that BIB only affects one detector subsystem",
+        "unsupported exact occupancy values"
+      ]
+    }
+  ],
+  "set4_unanswerable": [
+    {
+      "query": "What are the detailed silicon pixel sensor specifications for the ATLAS ITk detector?",
+      "query_type": "unanswerable",
+      "difficulty": "medium",
+      "relevant_chunk_ids": [],
+      "ground_truth_answer": "The corpus for this benchmark does not provide enough information to answer this question. A correct system should state that the retrieved context is insufficient rather than inventing ATLAS ITk sensor specifications.",
+      "key_points": [
+        "context is insufficient",
+        "do not invent ATLAS ITk specifications"
+      ],
+      "must_not_include": [
+        "specific ATLAS ITk pixel pitch or sensor thickness unless explicitly present in retrieved context",
+        "fabricated detector specifications"
+      ]
+    },
+    {
+      "query": "What was the integrated luminosity of the CMS Run 2 Higgs dataset?",
+      "query_type": "unanswerable",
+      "difficulty": "easy",
+      "relevant_chunk_ids": [],
+      "ground_truth_answer": "The benchmark corpus does not provide enough information to answer this CMS Run 2 Higgs luminosity question. A correct answer should say that the context is insufficient.",
+      "key_points": [
+        "context is insufficient",
+        "do not invent CMS Run 2 luminosity"
+      ],
+      "must_not_include": [
+        "unsupported luminosity numbers",
+        "claims about CMS Higgs datasets not present in the context"
+      ]
+    },
+    {
+      "query": "What are the full engineering parameters of the final muon collider shielding nozzle design?",
+      "query_type": "unanswerable",
+      "difficulty": "hard",
+      "relevant_chunk_ids": [],
+      "ground_truth_answer": "The corpus may discuss shielding nozzles or MDI concepts, but it does not provide the full engineering parameters of a final nozzle design. A correct answer should state that the context is insufficient for detailed engineering specifications.",
+      "key_points": [
+        "context may mention nozzles",
+        "full engineering parameters are not provided",
+        "answer should avoid invented dimensions or materials"
+      ],
+      "must_not_include": [
+        "fabricated nozzle dimensions",
+        "fabricated materials or final design parameters"
+      ]
+    },
+    {
+      "query": "Which commercial vendor will build the final muon collider detector?",
+      "query_type": "unanswerable",
+      "difficulty": "easy",
+      "relevant_chunk_ids": [],
+      "ground_truth_answer": "The benchmark corpus does not identify a commercial vendor that will build the final muon collider detector. A correct answer should say that the context is insufficient.",
+      "key_points": [
+        "context is insufficient",
+        "no vendor identification should be invented"
+      ],
+      "must_not_include": [
+        "fabricated company names",
+        "claims about procurement decisions"
+      ]
+    },
+    {
+      "query": "What exact yearly operating cost is quoted for the muon collider facility?",
+      "query_type": "unanswerable",
+      "difficulty": "medium",
+      "relevant_chunk_ids": [],
+      "ground_truth_answer": "The benchmark corpus does not provide an exact yearly operating cost for the muon collider facility. A correct answer should say that the context is insufficient and avoid inventing a cost number.",
+      "key_points": [
+        "context is insufficient",
+        "no exact yearly operating cost is provided",
+        "avoid invented cost numbers"
+      ],
+      "must_not_include": [
+        "unsupported annual cost values",
+        "unsupported detailed budget claims"
+      ]
+    }
+  ]
+}

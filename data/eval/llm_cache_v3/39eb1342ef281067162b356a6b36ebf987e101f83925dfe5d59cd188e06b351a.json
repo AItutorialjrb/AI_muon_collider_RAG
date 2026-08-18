@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor | Below Average\",\n  \"key_point_coverage\": 0.0,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer mentions beam-induced background but omits all required mitigation aspects such as occupancy/energy deposits, shielding, MDI, timing cuts, and high granularity.\"\n}"
+}

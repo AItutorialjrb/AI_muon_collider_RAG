@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Satisfactory\",\n  \"key_point_coverage\": 0.8,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\"trade-off with physics acceptance\"],\n  \"abstained_correctly\": false,\n  \"justification\": \"The generated answer covers 4 out of 5 required key points: blocking/absorbing secondary particles, reducing background flux, proximity to beam line/IP, and shaping detector acceptance. However, it does not explicitly mention the trade-off between background suppression and physics acceptance, which is a critical aspect of the ground truth. The answer implies the trade-off by preserving forward muon detection but does not state it directly. No hallucinations or unsupported claims are present.\"\n}"
+}

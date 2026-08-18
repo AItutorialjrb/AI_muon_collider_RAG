@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Good\",\n  \"key_point_coverage\": 1.0,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer directly quotes the relevant chunk that describes the asynchronous arrival of BIB particles relative to the bunch crossing and links this to the use of timing information for background rejection, covering all required key points without adding unsupported information.\"\n}"
+}

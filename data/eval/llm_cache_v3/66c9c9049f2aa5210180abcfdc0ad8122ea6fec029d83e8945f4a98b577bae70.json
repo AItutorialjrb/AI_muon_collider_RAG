@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor\",\n  \"key_point_coverage\": 0.0,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"state supported claims\",\n    \"state uncertainty\",\n    \"partial answer is acceptable\",\n    \"avoid unsupported extrapolation\",\n    \"need for more evidence\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The response refused to answer despite the query being answerable with a partial answer; it omitted all required key points.\"\n}"
+}

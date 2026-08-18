@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Good\",\n  \"key_point_coverage\": 1.0,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer mentions beam‑induced background from muon decays, secondary particles and energy deposits, MDI shielding/nozzles, timing and granularity requirements, and the impact on tracking and calorimetry, matching all required key points without adding unsupported facts.\"\n}"
+}

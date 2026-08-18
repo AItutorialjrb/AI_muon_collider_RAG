@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Satisfactory\",\n  \"key_point_coverage\": 0.75,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\"BIB energy deposition\"],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer correctly identifies the MDI challenge and the need for dedicated shielding, covering most of the required points, but it omits explicit mention of beam‑induced background energy deposition.\"\n}"
+}

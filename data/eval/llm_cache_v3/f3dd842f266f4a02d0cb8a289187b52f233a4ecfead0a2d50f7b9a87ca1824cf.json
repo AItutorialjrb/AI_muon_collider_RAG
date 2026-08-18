@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor\",\n  \"key_point_coverage\": 0.0,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"distinguish related electroweak processes\",\n    \"diboson/triboson/VBS/VBF/multi-Z\",\n    \"aTGC/aQGC/EFT\",\n    \"rare processes\",\n    \"distinguish projections from measurements\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer focuses on theoretical richness and experimental signatures but fails to mention any of the required key points such as distinguishing diboson, triboson, VBS, VBF, multi‑Z processes, anomalous couplings/EFT, rarity of the processes, or the need to separate projections from actual measurements.\"\n}"
+}

@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor\",\n  \"key_point_coverage\": 0.25,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"reduced synchrotron radiation\",\n    \"compact circular machine\",\n    \"sustainability motivation\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer only mentions power per luminosity and cites a source, but omits the other required points about reduced synchrotron radiation, the compact circular nature of the machine, and the sustainability motivation. No hallucinated facts are present, but key point coverage is low.\"\n}"
+}

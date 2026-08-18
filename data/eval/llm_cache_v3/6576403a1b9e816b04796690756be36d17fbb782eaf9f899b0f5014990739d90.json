@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor\",\n  \"key_point_coverage\": 0.0,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"distinguish related electroweak processes\",\n    \"diboson/triboson/VBS/VBF/multi-Z\",\n    \"aTGC/aQGC/EFT\",\n    \"rare processes\",\n    \"distinguish projections from measurements\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer does not mention any of the required key points; it focuses on generic challenges of multi‑boson processes and fails to address distinguishing related processes, specific categories (diboson, triboson, VBS, VBF, multi‑Z), anomalous couplings/EFT, rarity, or the projection vs measurement distinction.\"\n}"
+}

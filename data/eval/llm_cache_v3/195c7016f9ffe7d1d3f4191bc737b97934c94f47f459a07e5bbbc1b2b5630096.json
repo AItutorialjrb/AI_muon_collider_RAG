@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Below Average\",\n  \"key_point_coverage\": 0.4,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"backgrounds arrive asynchronously\",\n    \"timing rejects out-of-time hits\",\n    \"reduces occupancies\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer mentions suppressing beam-induced backgrounds and improving tracking/calorimetry and reconstruction, but does not explicitly state that backgrounds arrive asynchronously, that timing rejects out-of-time hits, or that it reduces occupancies.\"\n}"
+}

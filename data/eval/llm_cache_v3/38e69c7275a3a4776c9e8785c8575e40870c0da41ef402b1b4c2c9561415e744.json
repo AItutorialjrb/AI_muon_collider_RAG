@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor\",\n  \"key_point_coverage\": 0.2,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"broad corpus scope\",\n    \"accelerator and detector topics\",\n    \"Higgs and multi-boson physics\",\n    \"EFT/BSM topics\",\n    \"exact acronyms and semantic understanding\",\n    \"hybrid retrieval motivation\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer focuses on recency, fragmentation, and terminology shifts, but omits the required points about the wide physics scope (accelerator, detector, Higgs, multi‑boson, EFT/BSM), the need for exact acronyms, and the motivation for hybrid retrieval. Coverage of key points is therefore minimal.\"\n}"
+}

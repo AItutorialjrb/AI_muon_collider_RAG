@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Below Average\",\n  \"key_point_coverage\": 0.4,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"shortest distance scales\",\n    \"indirect sensitivity through deviations\",\n    \"high-energy electroweak processes\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer mentions high energies and direct searches but omits several required key points such as probing shortest distance scales, indirect sensitivity via deviations, and high‑energy electroweak processes. No hallucinated facts are present, but coverage of the required concepts is incomplete.\"\n}"
+}

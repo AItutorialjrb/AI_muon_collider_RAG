@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Satisfactory\",\n  \"key_point_coverage\": 0.6667,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\"EFT effects\", \"complementary probes\"],\n  \"abstained_correctly\": false,\n  \"justification\": \"Covers 4 of 6 required key points: correctly identifies VBS and triboson as rare electroweak processes, notes their role in testing SM gauge structure, sensitivity to triple/quartic gauge couplings, and connection to electroweak symmetry breaking (EWSB). Missing required key points are EFT effects and the complementary nature of VBS and triboson probes. No unsupported claims or hallucinations present.\"\n}"
+}

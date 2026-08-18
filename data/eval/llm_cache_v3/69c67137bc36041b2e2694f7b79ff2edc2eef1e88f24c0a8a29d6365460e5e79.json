@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor\",\n  \"key_point_coverage\": 0.0,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"distinguish related electroweak processes\",\n    \"diboson/triboson/VBS/VBF/multi-Z\",\n    \"aTGC/aQGC/EFT\",\n    \"rare processes\",\n    \"distinguish projections from measurements\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer fails to mention any of the required key points and does not address the distinctions between processes, anomalous couplings, rarity, or projection vs measurement.\"\n}"
+}

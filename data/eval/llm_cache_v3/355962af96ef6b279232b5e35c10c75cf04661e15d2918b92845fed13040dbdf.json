@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor\",\n  \"key_point_coverage\": 0.2,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"shortest distance scales\",\n    \"direct heavy new state searches\",\n    \"indirect sensitivity through deviations\",\n    \"high-energy electroweak processes\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer mentions higher energies and a cleaner environment but omits several required key points such as shortest distance scales, direct heavy state searches, indirect sensitivity, and high‑energy electroweak processes. No hallucinated facts are present.\"\n}"
+}

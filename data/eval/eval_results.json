@@ -1,0 +1,4940 @@
+{
+  "set1_exact_match": {
+    "Dense": {
+      "chunk_level": {
+        "P@1": 0.2,
+        "R@1": 0.1,
+        "P@3": 0.13333333333333333,
+        "R@3": 0.225,
+        "P@5": 0.08,
+        "R@5": 0.225,
+        "MRR": 0.2833333333333333,
+        "NDCG@3": 0.20918635021137524,
+        "NDCG@5": 0.20524141640984253
+      },
+      "source_level": {
+        "P@1": 0.4,
+        "R@1": 0.21666666666666665,
+        "P@3": 0.2333333333333333,
+        "R@3": 0.39999999999999997,
+        "P@5": 0.13999999999999999,
+        "R@5": 0.39999999999999997,
+        "MRR": 0.45,
+        "NDCG@3": 0.3804126568628349,
+        "NDCG@5": 0.3804126568628349
+      }
+    },
+    "BM25": {
+      "chunk_level": {
+        "P@1": 0.2,
+        "R@1": 0.1,
+        "P@3": 0.13333333333333333,
+        "R@3": 0.25,
+        "P@5": 0.12000000000000002,
+        "R@5": 0.3,
+        "MRR": 0.29500000000000004,
+        "NDCG@3": 0.22440769463369162,
+        "NDCG@5": 0.2577389370349805
+      },
+      "source_level": {
+        "P@1": 0.3,
+        "R@1": 0.175,
+        "P@3": 0.26666666666666666,
+        "R@3": 0.4833333333333333,
+        "P@5": 0.28,
+        "R@5": 0.85,
+        "MRR": 0.465,
+        "NDCG@3": 0.42618595071429144,
+        "NDCG@5": 0.582539027882146
+      }
+    },
+    "Hybrid": {
+      "chunk_level": {
+        "P@1": 0.2,
+        "R@1": 0.1,
+        "P@3": 0.13333333333333333,
+        "R@3": 0.25,
+        "P@5": 0.1,
+        "R@5": 0.275,
+        "MRR": 0.27,
+        "NDCG@3": 0.21637977354851037,
+        "NDCG@5": 0.23148173537129088
+      },
+      "source_level": {
+        "P@1": 0.4,
+        "R@1": 0.21666666666666665,
+        "P@3": 0.26666666666666666,
+        "R@3": 0.5166666666666667,
+        "P@5": 0.22000000000000003,
+        "R@5": 0.6083333333333333,
+        "MRR": 0.475,
+        "NDCG@3": 0.43760608019997005,
+        "NDCG@5": 0.49278374773087175
+      }
+    },
+    "by_query_type": {
+      "Dense": {
+        "broad_synthesis": {
+          "chunk_level": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_level": {
+            "P@1": 0.3333333333333333,
+            "R@1": 0.1111111111111111,
+            "P@3": 0.1111111111111111,
+            "R@3": 0.1111111111111111,
+            "P@5": 0.06666666666666667,
+            "R@5": 0.1111111111111111,
+            "MRR": 0.3333333333333333,
+            "NDCG@3": 0.15642624200758548,
+            "NDCG@5": 0.15642624200758548
+          },
+          "n_queries": 3
+        },
+        "precise_fact": {
+          "chunk_level": {
+            "P@1": 0.2857142857142857,
+            "R@1": 0.14285714285714285,
+            "P@3": 0.19047619047619047,
+            "R@3": 0.32142857142857145,
+            "P@5": 0.1142857142857143,
+            "R@5": 0.32142857142857145,
+            "MRR": 0.40476190476190477,
+            "NDCG@3": 0.2988376431591075,
+            "NDCG@5": 0.2932020234426322
+          },
+          "source_level": {
+            "P@1": 0.42857142857142855,
+            "R@1": 0.2619047619047619,
+            "P@3": 0.2857142857142857,
+            "R@3": 0.5238095238095238,
+            "P@5": 0.17142857142857146,
+            "R@5": 0.5238095238095238,
+            "MRR": 0.5,
+            "NDCG@3": 0.47640683465794176,
+            "NDCG@5": 0.47640683465794176
+          },
+          "n_queries": 7
+        }
+      },
+      "BM25": {
+        "broad_synthesis": {
+          "chunk_level": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.06666666666666667,
+            "R@5": 0.05555555555555555,
+            "MRR": 0.06666666666666667,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.04373502583744726
+          },
+          "source_level": {
+            "P@1": 0.3333333333333333,
+            "R@1": 0.08333333333333333,
+            "P@3": 0.3333333333333333,
+            "R@3": 0.27777777777777773,
+            "P@5": 0.26666666666666666,
+            "R@5": 0.38888888888888884,
+            "MRR": 0.5,
+            "NDCG@3": 0.3333333333333333,
+            "NDCG@5": 0.3543979261637902
+          },
+          "n_queries": 3
+        },
+        "precise_fact": {
+          "chunk_level": {
+            "P@1": 0.2857142857142857,
+            "R@1": 0.14285714285714285,
+            "P@3": 0.19047619047619047,
+            "R@3": 0.35714285714285715,
+            "P@5": 0.14285714285714285,
+            "R@5": 0.4047619047619047,
+            "MRR": 0.39285714285714285,
+            "NDCG@3": 0.3205824209052737,
+            "NDCG@5": 0.34945489897678045
+          },
+          "source_level": {
+            "P@1": 0.2857142857142857,
+            "R@1": 0.21428571428571427,
+            "P@3": 0.23809523809523808,
+            "R@3": 0.5714285714285714,
+            "P@5": 0.2857142857142857,
+            "R@5": 1.0476190476190477,
+            "MRR": 0.45000000000000007,
+            "NDCG@3": 0.46597992959184503,
+            "NDCG@5": 0.6803137857614414
+          },
+          "n_queries": 7
+        }
+      },
+      "Hybrid": {
+        "broad_synthesis": {
+          "chunk_level": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_level": {
+            "P@1": 0.3333333333333333,
+            "R@1": 0.1111111111111111,
+            "P@3": 0.1111111111111111,
+            "R@3": 0.1111111111111111,
+            "P@5": 0.20000000000000004,
+            "R@5": 0.3055555555555555,
+            "MRR": 0.4166666666666667,
+            "NDCG@3": 0.15642624200758548,
+            "NDCG@5": 0.2798378695981405
+          },
+          "n_queries": 3
+        },
+        "precise_fact": {
+          "chunk_level": {
+            "P@1": 0.2857142857142857,
+            "R@1": 0.14285714285714285,
+            "P@3": 0.19047619047619047,
+            "R@3": 0.35714285714285715,
+            "P@5": 0.14285714285714285,
+            "R@5": 0.39285714285714285,
+            "MRR": 0.38571428571428573,
+            "NDCG@3": 0.30911396221215764,
+            "NDCG@5": 0.3306881933875584
+          },
+          "source_level": {
+            "P@1": 0.42857142857142855,
+            "R@1": 0.2619047619047619,
+            "P@3": 0.33333333333333337,
+            "R@3": 0.6904761904761905,
+            "P@5": 0.2285714285714286,
+            "R@5": 0.7380952380952381,
+            "MRR": 0.5,
+            "NDCG@3": 0.5581117251395634,
+            "NDCG@5": 0.5840462669306137
+          },
+          "n_queries": 7
+        }
+      }
+    },
+    "debug_examples": {
+      "Dense": [
+        {
+          "query": "What are the main motivations for a muon collider?",
+          "query_type": "broad_synthesis",
+          "system": "Dense",
+          "gold_chunk_ids_raw": [
+            12,
+            13,
+            2620,
+            2622,
+            3194,
+            3195
+          ],
+          "gold_chunk_ids_valid": [
+            12,
+            13,
+            2620,
+            2622,
+            3194,
+            3195
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1995__recid_394368__hep-ph_9504330__s_channel_Higgs_boson_production_at_a_muon_muon_collider.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2617476__2212.11900__Going_all_the_way_in_the_search_for_WIMP_dark_matter_at_the_muon_collider_through_precisio.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 3198,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.7319737672805786
+            },
+            {
+              "rank": 2,
+              "chunk_id": 2298,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2022__recid_2078094__2205.02912__Model-independent_study_on_the_anomalous_ZZgamma__and_Zgamma_gamma__couplings_at_the_futur.md",
+              "score": 0.7186857461929321
+            },
+            {
+              "rank": 3,
+              "chunk_id": 2590,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2122450__2207.11585__Probe_of_the_anomalous_neutral_triple_gauge_couplings_in_photon-induced_collision_at_futur.md",
+              "score": 0.7111133933067322
+            },
+            {
+              "rank": 4,
+              "chunk_id": 2499,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_1999801__2201.00787__Investigation_of_anomalous_triple_gauge_couplings_in__collision_at_multi-TeV_muon_collider.md",
+              "score": 0.7104842662811279
+            },
+            {
+              "rank": 5,
+              "chunk_id": 4910,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2025__recid_2822440__2408.15471__Phenomenological_study_of_heavy_neutral_gauge_bosons_in_the_left-right_symmetric_model_at_.md",
+              "score": 0.7022880911827087
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_metrics": {
+            "P@1": 1.0,
+            "R@1": 0.3333333333333333,
+            "P@3": 0.3333333333333333,
+            "R@3": 0.3333333333333333,
+            "P@5": 0.2,
+            "R@5": 0.3333333333333333,
+            "MRR": 1.0,
+            "NDCG@3": 0.46927872602275644,
+            "NDCG@5": 0.46927872602275644
+          }
+        },
+        {
+          "query": "What detector background challenges are discussed for a muon collider?",
+          "query_type": "broad_synthesis",
+          "system": "Dense",
+          "gold_chunk_ids_raw": [
+            1183,
+            1460,
+            1461,
+            1686,
+            3288,
+            3289,
+            3292
+          ],
+          "gold_chunk_ids_valid": [
+            1183,
+            1460,
+            1461,
+            1686,
+            3288,
+            3289,
+            3292
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2011__recid_928018__1204.6026__Muon_Collider_Machine-Detector_Interface.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2021__recid_1864142__2105.09116__Advanced_assessment_of_beam-induced_background_at_a_muon_collider.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 5251,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2025__recid_2844972__2411.00096__Building_the_case_for_forward_muon_detection_at_a_muon_collider.md",
+              "score": 0.8110995888710022
+            },
+            {
+              "rank": 2,
+              "chunk_id": 3758,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2719293__2311.03280__Experimentation_at_a_muon_collider.md",
+              "score": 0.8021113276481628
+            },
+            {
+              "rank": 3,
+              "chunk_id": 2176,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2022__recid_2054121__2203.08825__Complementary_signals_of_lepton_flavor_violation_at_a_high-energy_muon_collider.md",
+              "score": 0.7882022261619568
+            },
+            {
+              "rank": 4,
+              "chunk_id": 2683,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2642414__2303.08533__Towards_a_muon_collider.md",
+              "score": 0.7793076038360596
+            },
+            {
+              "rank": 5,
+              "chunk_id": 3733,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2719293__2311.03280__Experimentation_at_a_muon_collider.md",
+              "score": 0.7735350728034973
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          }
+        },
+        {
+          "query": "What Higgs-related opportunities are discussed for a muon collider?",
+          "query_type": "broad_synthesis",
+          "system": "Dense",
+          "gold_chunk_ids_raw": [
+            11,
+            12,
+            13,
+            15,
+            2623,
+            2629
+          ],
+          "gold_chunk_ids_valid": [
+            11,
+            12,
+            13,
+            15,
+            2623,
+            2629
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1995__recid_394368__hep-ph_9504330__s_channel_Higgs_boson_production_at_a_muon_muon_collider.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2617476__2212.11900__Going_all_the_way_in_the_search_for_WIMP_dark_matter_at_the_muon_collider_through_precisio.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 5596,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2025__recid_2911607__2504.10295__Essay_A_Path_for_the_Construction_of_a_Muon_Collider.md",
+              "score": 0.8201360702514648
+            },
+            {
+              "rank": 2,
+              "chunk_id": 5798,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2026__recid_3097869__2601.01674__Tau_Lepton_Reconstruction_at_the_Muon_Collider_Cross_Section_Measurement_of_the_H___Proces.md",
+              "score": 0.7967838048934937
+            },
+            {
+              "rank": 3,
+              "chunk_id": 2590,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2122450__2207.11585__Probe_of_the_anomalous_neutral_triple_gauge_couplings_in_photon-induced_collision_at_futur.md",
+              "score": 0.7777486443519592
+            },
+            {
+              "rank": 4,
+              "chunk_id": 1646,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2021__recid_1858037__2104.05770__Higgs_and_BSM_Physics_at_the_Future_Muon_Collider.md",
+              "score": 0.7765548825263977
+            },
+            {
+              "rank": 5,
+              "chunk_id": 1648,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2021__recid_1858037__2104.05770__Higgs_and_BSM_Physics_at_the_Future_Muon_Collider.md",
+              "score": 0.7756443619728088
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          }
+        },
+        {
+          "query": "What is said about the muon collider as an efficient machine in terms of power per luminosity?",
+          "query_type": "precise_fact",
+          "system": "Dense",
+          "gold_chunk_ids_raw": [
+            3194,
+            3195
+          ],
+          "gold_chunk_ids_valid": [
+            3194,
+            3195
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 3195,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.8135985136032104
+            },
+            {
+              "rank": 2,
+              "chunk_id": 100,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1996__recid_418960__hep-ph_9605396__Physics_motivations_for_a_muon_collider.md",
+              "score": 0.7905808687210083
+            },
+            {
+              "rank": 3,
+              "chunk_id": 135,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1996__recid_425234__physics_9610009__High_luminosity_muon_collider_design.md",
+              "score": 0.7729769349098206
+            },
+            {
+              "rank": 4,
+              "chunk_id": 101,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1996__recid_418960__hep-ph_9605396__Physics_motivations_for_a_muon_collider.md",
+              "score": 0.7629417181015015
+            },
+            {
+              "rank": 5,
+              "chunk_id": 54,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1996__recid_417505__acc-phys_9604001__Muon_collider_design.md",
+              "score": 0.7607178688049316
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 1.0,
+            "R@1": 0.5,
+            "P@3": 0.3333333333333333,
+            "R@3": 0.5,
+            "P@5": 0.2,
+            "R@5": 0.5,
+            "MRR": 1.0,
+            "NDCG@3": 0.6131471927654584,
+            "NDCG@5": 0.6131471927654584
+          },
+          "source_metrics": {
+            "P@1": 1.0,
+            "R@1": 1.0,
+            "P@3": 0.3333333333333333,
+            "R@3": 1.0,
+            "P@5": 0.2,
+            "R@5": 1.0,
+            "MRR": 1.0,
+            "NDCG@3": 1.0,
+            "NDCG@5": 1.0
+          }
+        },
+        {
+          "query": "What shielding or MDI elements are used to suppress beam-induced background at a muon collider?",
+          "query_type": "precise_fact",
+          "system": "Dense",
+          "gold_chunk_ids_raw": [
+            1411,
+            3289,
+            3292
+          ],
+          "gold_chunk_ids_valid": [
+            1411,
+            3289,
+            3292
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2018__recid_1680523__1807.00074__A_Study_of_Muon_Collider_Background_Rejection_Criteria_in_Silicon_Vertex_and_Tracker_Detec.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 4337,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 0.7012797594070435
+            },
+            {
+              "rank": 2,
+              "chunk_id": 1974,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2022__recid_1893619__2107.12442__Displaced_Higgs_production_in_Type-III_seesaw_at_the_LHCFCC_MATHUSLA_and_muon_collider.md",
+              "score": 0.682597279548645
+            },
+            {
+              "rank": 3,
+              "chunk_id": 73,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1996__recid_417505__acc-phys_9604001__Muon_collider_design.md",
+              "score": 0.6627581119537354
+            },
+            {
+              "rank": 4,
+              "chunk_id": 2766,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2642414__2303.08533__Towards_a_muon_collider.md",
+              "score": 0.655097246170044
+            },
+            {
+              "rank": 5,
+              "chunk_id": 2032,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2022__recid_1976969__2111.13220__Monochromatic_single_photon_events_at_the_muon_collider.md",
+              "score": 0.6539175510406494
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          }
+        },
+        {
+          "query": "What is said about timing cuts for rejecting muon collider backgrounds?",
+          "query_type": "precise_fact",
+          "system": "Dense",
+          "gold_chunk_ids_raw": [
+            559,
+            565,
+            1461
+          ],
+          "gold_chunk_ids_valid": [
+            559,
+            565,
+            1461
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1999__recid_496004__physics_9901022__Status_of_muon_collider_research_and_development_and_future_plans.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 5637,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2025__recid_2920233__2505.07331__Lepton_number_violation_Higgs_decay_at_muon_collider.md",
+              "score": 0.6114206314086914
+            },
+            {
+              "rank": 2,
+              "chunk_id": 1974,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2022__recid_1893619__2107.12442__Displaced_Higgs_production_in_Type-III_seesaw_at_the_LHCFCC_MATHUSLA_and_muon_collider.md",
+              "score": 0.6048617959022522
+            },
+            {
+              "rank": 3,
+              "chunk_id": 4350,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 0.6044906377792358
+            },
+            {
+              "rank": 4,
+              "chunk_id": 4830,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2025__recid_2791399__2405.19314__Aspects_of_Higgs_Physics_at_a_sqrts3_TeV_Muon_Collider_with_detailed_detector_simulation.md",
+              "score": 0.6016560792922974
+            },
+            {
+              "rank": 5,
+              "chunk_id": 1631,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2021__recid_1848034__2102.11292__Hunting_wino_and_higgsino_dark_matter_at_the_muon_collider_with_disappearing_tracks.md",
+              "score": 0.5992821455001831
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          }
+        },
+        {
+          "query": "What is said about asynchronous arrival times of beam-induced background particles in the detector?",
+          "query_type": "precise_fact",
+          "system": "Dense",
+          "gold_chunk_ids_raw": [
+            1461
+          ],
+          "gold_chunk_ids_valid": [
+            1461
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 4350,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 0.6446776390075684
+            },
+            {
+              "rank": 2,
+              "chunk_id": 1461,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md",
+              "score": 0.6417715549468994
+            },
+            {
+              "rank": 3,
+              "chunk_id": 4364,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 0.6070867776870728
+            },
+            {
+              "rank": 4,
+              "chunk_id": 4339,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 0.5995227098464966
+            },
+            {
+              "rank": 5,
+              "chunk_id": 2019,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2022__recid_1976969__2111.13220__Monochromatic_single_photon_events_at_the_muon_collider.md",
+              "score": 0.5685708522796631
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.3333333333333333,
+            "R@3": 1.0,
+            "P@5": 0.2,
+            "R@5": 1.0,
+            "MRR": 0.5,
+            "NDCG@3": 0.6309297535714575,
+            "NDCG@5": 0.6309297535714575
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.3333333333333333,
+            "R@3": 1.0,
+            "P@5": 0.2,
+            "R@5": 1.0,
+            "MRR": 0.5,
+            "NDCG@3": 0.6309297535714575,
+            "NDCG@5": 0.6309297535714575
+          }
+        },
+        {
+          "query": "What does the forum report say about the highest energies and shortest distances as motivations for the energy frontier?",
+          "query_type": "precise_fact",
+          "system": "Dense",
+          "gold_chunk_ids_raw": [
+            2620,
+            3198
+          ],
+          "gold_chunk_ids_valid": [
+            2620,
+            3198
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2617476__2212.11900__Going_all_the_way_in_the_search_for_WIMP_dark_matter_at_the_muon_collider_through_precisio.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 3198,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.43662089109420776
+            },
+            {
+              "rank": 2,
+              "chunk_id": 2629,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2617476__2212.11900__Going_all_the_way_in_the_search_for_WIMP_dark_matter_at_the_muon_collider_through_precisio.md",
+              "score": 0.4077939987182617
+            },
+            {
+              "rank": 3,
+              "chunk_id": 4272,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 0.4056957960128784
+            },
+            {
+              "rank": 4,
+              "chunk_id": 197,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1997__recid_440434__hep-ph_9702334__Precision_W_boson_and_top_quark_mass_determinations_at_a_muon_collider.md",
+              "score": 0.38973212242126465
+            },
+            {
+              "rank": 5,
+              "chunk_id": 1091,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2010__recid_849071__1003.3051__When_Will_We_Know_a_Muon_Collider_is_Feasible_Status_and_Directions_of_Muon_Accelerator_RD.md",
+              "score": 0.38873568177223206
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 1.0,
+            "R@1": 0.5,
+            "P@3": 0.3333333333333333,
+            "R@3": 0.5,
+            "P@5": 0.2,
+            "R@5": 0.5,
+            "MRR": 1.0,
+            "NDCG@3": 0.6131471927654584,
+            "NDCG@5": 0.6131471927654584
+          },
+          "source_metrics": {
+            "P@1": 1.0,
+            "R@1": 0.5,
+            "P@3": 0.6666666666666666,
+            "R@3": 1.0,
+            "P@5": 0.4,
+            "R@5": 1.0,
+            "MRR": 1.0,
+            "NDCG@3": 1.0,
+            "NDCG@5": 1.0
+          }
+        },
+        {
+          "query": "What is said about sustainability or compactness as an advantage of a muon collider?",
+          "query_type": "precise_fact",
+          "system": "Dense",
+          "gold_chunk_ids_raw": [
+            2612,
+            2715,
+            3194,
+            3195
+          ],
+          "gold_chunk_ids_valid": [
+            2612,
+            2715,
+            3194,
+            3195
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2617476__2212.11900__Going_all_the_way_in_the_search_for_WIMP_dark_matter_at_the_muon_collider_through_precisio.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2642414__2303.08533__Towards_a_muon_collider.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 3198,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.7304565906524658
+            },
+            {
+              "rank": 2,
+              "chunk_id": 4910,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2025__recid_2822440__2408.15471__Phenomenological_study_of_heavy_neutral_gauge_bosons_in_the_left-right_symmetric_model_at_.md",
+              "score": 0.6639837026596069
+            },
+            {
+              "rank": 3,
+              "chunk_id": 3195,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.6631967425346375
+            },
+            {
+              "rank": 4,
+              "chunk_id": 101,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1996__recid_418960__hep-ph_9605396__Physics_motivations_for_a_muon_collider.md",
+              "score": 0.6620014905929565
+            },
+            {
+              "rank": 5,
+              "chunk_id": 54,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1996__recid_417505__acc-phys_9604001__Muon_collider_design.md",
+              "score": 0.6547188758850098
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.3333333333333333,
+            "R@3": 0.25,
+            "P@5": 0.2,
+            "R@5": 0.25,
+            "MRR": 0.3333333333333333,
+            "NDCG@3": 0.23463936301137822,
+            "NDCG@5": 0.19519002499605084
+          },
+          "source_metrics": {
+            "P@1": 1.0,
+            "R@1": 0.3333333333333333,
+            "P@3": 0.6666666666666666,
+            "R@3": 0.6666666666666666,
+            "P@5": 0.4,
+            "R@5": 0.6666666666666666,
+            "MRR": 1.0,
+            "NDCG@3": 0.7039180890341347,
+            "NDCG@5": 0.7039180890341347
+          }
+        },
+        {
+          "query": "What machine-detector interface challenge is posed by beam-induced background in the forum report?",
+          "query_type": "precise_fact",
+          "system": "Dense",
+          "gold_chunk_ids_raw": [
+            3289,
+            3292
+          ],
+          "gold_chunk_ids_valid": [
+            3289,
+            3292
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 3732,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2719293__2311.03280__Experimentation_at_a_muon_collider.md",
+              "score": 0.5403879284858704
+            },
+            {
+              "rank": 2,
+              "chunk_id": 4337,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 0.5365173816680908
+            },
+            {
+              "rank": 3,
+              "chunk_id": 4364,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 0.5250598192214966
+            },
+            {
+              "rank": 4,
+              "chunk_id": 3724,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2719293__2311.03280__Experimentation_at_a_muon_collider.md",
+              "score": 0.523652195930481
+            },
+            {
+              "rank": 5,
+              "chunk_id": 4393,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 0.5105922818183899
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          }
+        }
+      ],
+      "BM25": [
+        {
+          "query": "What are the main motivations for a muon collider?",
+          "query_type": "broad_synthesis",
+          "system": "BM25",
+          "gold_chunk_ids_raw": [
+            12,
+            13,
+            2620,
+            2622,
+            3194,
+            3195
+          ],
+          "gold_chunk_ids_valid": [
+            12,
+            13,
+            2620,
+            2622,
+            3194,
+            3195
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1995__recid_394368__hep-ph_9504330__s_channel_Higgs_boson_production_at_a_muon_muon_collider.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2617476__2212.11900__Going_all_the_way_in_the_search_for_WIMP_dark_matter_at_the_muon_collider_through_precisio.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 1609,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2021__recid_1848034__2102.11292__Hunting_wino_and_higgsino_dark_matter_at_the_muon_collider_with_disappearing_tracks.md",
+              "score": 29.058301424391995
+            },
+            {
+              "rank": 2,
+              "chunk_id": 3200,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 29.01171678738592
+            },
+            {
+              "rank": 3,
+              "chunk_id": 4461,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 28.88101044754167
+            },
+            {
+              "rank": 4,
+              "chunk_id": 784,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2003__recid_590451__hep-ex_0207031__Recent_Progress_in_Neutrino_Factory_and_Muon_Collider_Research_within_the_Muon_Collaborati.md",
+              "score": 28.753867975025273
+            },
+            {
+              "rank": 5,
+              "chunk_id": 3195,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 28.702983694268045
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.2,
+            "R@5": 0.16666666666666666,
+            "MRR": 0.2,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.13120507751234178
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.3333333333333333,
+            "R@3": 0.3333333333333333,
+            "P@5": 0.4,
+            "R@5": 0.6666666666666666,
+            "MRR": 0.5,
+            "NDCG@3": 0.2960819109658652,
+            "NDCG@5": 0.4776237035032179
+          }
+        },
+        {
+          "query": "What detector background challenges are discussed for a muon collider?",
+          "query_type": "broad_synthesis",
+          "system": "BM25",
+          "gold_chunk_ids_raw": [
+            1183,
+            1460,
+            1461,
+            1686,
+            3288,
+            3289,
+            3292
+          ],
+          "gold_chunk_ids_valid": [
+            1183,
+            1460,
+            1461,
+            1686,
+            3288,
+            3289,
+            3292
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2011__recid_928018__1204.6026__Muon_Collider_Machine-Detector_Interface.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2021__recid_1864142__2105.09116__Advanced_assessment_of_beam-induced_background_at_a_muon_collider.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 3195,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 29.368095620555277
+            },
+            {
+              "rank": 2,
+              "chunk_id": 2900,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2642414__2303.08533__Towards_a_muon_collider.md",
+              "score": 28.414989209845388
+            },
+            {
+              "rank": 3,
+              "chunk_id": 3287,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 27.996188775447717
+            },
+            {
+              "rank": 4,
+              "chunk_id": 2176,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2022__recid_2054121__2203.08825__Complementary_signals_of_lepton_flavor_violation_at_a_high-energy_muon_collider.md",
+              "score": 27.9328692712054
+            },
+            {
+              "rank": 5,
+              "chunk_id": 3733,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2719293__2311.03280__Experimentation_at_a_muon_collider.md",
+              "score": 27.82667965177765
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_metrics": {
+            "P@1": 1.0,
+            "R@1": 0.25,
+            "P@3": 0.6666666666666666,
+            "R@3": 0.5,
+            "P@5": 0.4,
+            "R@5": 0.5,
+            "MRR": 1.0,
+            "NDCG@3": 0.7039180890341347,
+            "NDCG@5": 0.5855700749881525
+          }
+        },
+        {
+          "query": "What Higgs-related opportunities are discussed for a muon collider?",
+          "query_type": "broad_synthesis",
+          "system": "BM25",
+          "gold_chunk_ids_raw": [
+            11,
+            12,
+            13,
+            15,
+            2623,
+            2629
+          ],
+          "gold_chunk_ids_valid": [
+            11,
+            12,
+            13,
+            15,
+            2623,
+            2629
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1995__recid_394368__hep-ph_9504330__s_channel_Higgs_boson_production_at_a_muon_muon_collider.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2617476__2212.11900__Going_all_the_way_in_the_search_for_WIMP_dark_matter_at_the_muon_collider_through_precisio.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 3310,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 27.09546879556992
+            },
+            {
+              "rank": 2,
+              "chunk_id": 2900,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2642414__2303.08533__Towards_a_muon_collider.md",
+              "score": 26.982059420084532
+            },
+            {
+              "rank": 3,
+              "chunk_id": 649,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2000__recid_523117__physics_0001037__Muon_collider__neutrino_factory_Status_and_prospects.md",
+              "score": 26.065160073429634
+            },
+            {
+              "rank": 4,
+              "chunk_id": 4317,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 25.73956358105103
+            },
+            {
+              "rank": 5,
+              "chunk_id": 247,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1998__recid_454162__hep-ph_9803468__Strong_dynamics_at_the_muon_collider_Working_group_report.md",
+              "score": 25.607069052315424
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          }
+        },
+        {
+          "query": "What is said about the muon collider as an efficient machine in terms of power per luminosity?",
+          "query_type": "precise_fact",
+          "system": "BM25",
+          "gold_chunk_ids_raw": [
+            3194,
+            3195
+          ],
+          "gold_chunk_ids_valid": [
+            3194,
+            3195
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 3195,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 50.83749009666645
+            },
+            {
+              "rank": 2,
+              "chunk_id": 3194,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 49.2967463540571
+            },
+            {
+              "rank": 3,
+              "chunk_id": 2499,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_1999801__2201.00787__Investigation_of_anomalous_triple_gauge_couplings_in__collision_at_multi-TeV_muon_collider.md",
+              "score": 42.287073430440245
+            },
+            {
+              "rank": 4,
+              "chunk_id": 5664,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2025__recid_2938321__2506.19301__Fixed-target_opportunities_at_the_muon_collider.md",
+              "score": 41.551326864775504
+            },
+            {
+              "rank": 5,
+              "chunk_id": 631,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2000__recid_512789__hep-ph_0001018__Muon_collider_physics_at_very_high-energies.md",
+              "score": 39.85559976066231
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 1.0,
+            "R@1": 0.5,
+            "P@3": 0.6666666666666666,
+            "R@3": 1.0,
+            "P@5": 0.4,
+            "R@5": 1.0,
+            "MRR": 1.0,
+            "NDCG@3": 1.0,
+            "NDCG@5": 1.0
+          },
+          "source_metrics": {
+            "P@1": 1.0,
+            "R@1": 1.0,
+            "P@3": 0.6666666666666666,
+            "R@3": 2.0,
+            "P@5": 0.4,
+            "R@5": 2.0,
+            "MRR": 1.0,
+            "NDCG@3": 1.6309297535714575,
+            "NDCG@5": 1.6309297535714575
+          }
+        },
+        {
+          "query": "What shielding or MDI elements are used to suppress beam-induced background at a muon collider?",
+          "query_type": "precise_fact",
+          "system": "BM25",
+          "gold_chunk_ids_raw": [
+            1411,
+            3289,
+            3292
+          ],
+          "gold_chunk_ids_valid": [
+            1411,
+            3289,
+            3292
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2018__recid_1680523__1807.00074__A_Study_of_Muon_Collider_Background_Rejection_Criteria_in_Silicon_Vertex_and_Tracker_Detec.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 1459,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md",
+              "score": 41.2669246354812
+            },
+            {
+              "rank": 2,
+              "chunk_id": 1460,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md",
+              "score": 40.69773030060332
+            },
+            {
+              "rank": 3,
+              "chunk_id": 4436,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 40.217319488115216
+            },
+            {
+              "rank": 4,
+              "chunk_id": 1411,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2018__recid_1680523__1807.00074__A_Study_of_Muon_Collider_Background_Rejection_Criteria_in_Silicon_Vertex_and_Tracker_Detec.md",
+              "score": 39.112060518001336
+            },
+            {
+              "rank": 5,
+              "chunk_id": 4363,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 38.61923575285811
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.2,
+            "R@5": 0.3333333333333333,
+            "MRR": 0.25,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.20210734650054757
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.2,
+            "R@5": 0.5,
+            "MRR": 0.25,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.2640681225725909
+          }
+        },
+        {
+          "query": "What is said about timing cuts for rejecting muon collider backgrounds?",
+          "query_type": "precise_fact",
+          "system": "BM25",
+          "gold_chunk_ids_raw": [
+            559,
+            565,
+            1461
+          ],
+          "gold_chunk_ids_valid": [
+            559,
+            565,
+            1461
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1999__recid_496004__physics_9901022__Status_of_muon_collider_research_and_development_and_future_plans.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 3309,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 27.00091178249516
+            },
+            {
+              "rank": 2,
+              "chunk_id": 4350,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 26.918493749380566
+            },
+            {
+              "rank": 3,
+              "chunk_id": 3613,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2691964__2308.15664__Comparison_between_math_displayinlinemsupmimimo-momsupmsupmimimomomsupmath_and_math_displa.md",
+              "score": 24.296652092286823
+            },
+            {
+              "rank": 4,
+              "chunk_id": 5625,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2025__recid_2920233__2505.07331__Lepton_number_violation_Higgs_decay_at_muon_collider.md",
+              "score": 24.08086206242824
+            },
+            {
+              "rank": 5,
+              "chunk_id": 569,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1999__recid_496004__physics_9901022__Status_of_muon_collider_research_and_development_and_future_plans.md",
+              "score": 24.0041624499207
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.2,
+            "R@5": 0.5,
+            "MRR": 0.2,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.23719771276929622
+          }
+        },
+        {
+          "query": "What is said about asynchronous arrival times of beam-induced background particles in the detector?",
+          "query_type": "precise_fact",
+          "system": "BM25",
+          "gold_chunk_ids_raw": [
+            1461
+          ],
+          "gold_chunk_ids_valid": [
+            1461
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 4350,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 47.623435199019006
+            },
+            {
+              "rank": 2,
+              "chunk_id": 1461,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md",
+              "score": 46.7239345232422
+            },
+            {
+              "rank": 3,
+              "chunk_id": 2019,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2022__recid_1976969__2111.13220__Monochromatic_single_photon_events_at_the_muon_collider.md",
+              "score": 45.01144173096895
+            },
+            {
+              "rank": 4,
+              "chunk_id": 1460,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md",
+              "score": 43.885018621982006
+            },
+            {
+              "rank": 5,
+              "chunk_id": 1462,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md",
+              "score": 40.419618466929755
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.3333333333333333,
+            "R@3": 1.0,
+            "P@5": 0.2,
+            "R@5": 1.0,
+            "MRR": 0.5,
+            "NDCG@3": 0.6309297535714575,
+            "NDCG@5": 0.6309297535714575
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.3333333333333333,
+            "R@3": 1.0,
+            "P@5": 0.6,
+            "R@5": 3.0,
+            "MRR": 0.5,
+            "NDCG@3": 0.6309297535714575,
+            "NDCG@5": 1.4484591188793923
+          }
+        },
+        {
+          "query": "What does the forum report say about the highest energies and shortest distances as motivations for the energy frontier?",
+          "query_type": "precise_fact",
+          "system": "BM25",
+          "gold_chunk_ids_raw": [
+            2620,
+            3198
+          ],
+          "gold_chunk_ids_valid": [
+            2620,
+            3198
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2617476__2212.11900__Going_all_the_way_in_the_search_for_WIMP_dark_matter_at_the_muon_collider_through_precisio.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 3198,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 49.52720239986254
+            },
+            {
+              "rank": 2,
+              "chunk_id": 3197,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 45.15655705772205
+            },
+            {
+              "rank": 3,
+              "chunk_id": 2167,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2022__recid_2054121__2203.08825__Complementary_signals_of_lepton_flavor_violation_at_a_high-energy_muon_collider.md",
+              "score": 42.054402033273334
+            },
+            {
+              "rank": 4,
+              "chunk_id": 4305,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 41.486922199447605
+            },
+            {
+              "rank": 5,
+              "chunk_id": 631,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2000__recid_512789__hep-ph_0001018__Muon_collider_physics_at_very_high-energies.md",
+              "score": 41.00717623211191
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 1.0,
+            "R@1": 0.5,
+            "P@3": 0.3333333333333333,
+            "R@3": 0.5,
+            "P@5": 0.2,
+            "R@5": 0.5,
+            "MRR": 1.0,
+            "NDCG@3": 0.6131471927654584,
+            "NDCG@5": 0.6131471927654584
+          },
+          "source_metrics": {
+            "P@1": 1.0,
+            "R@1": 0.5,
+            "P@3": 0.6666666666666666,
+            "R@3": 1.0,
+            "P@5": 0.4,
+            "R@5": 1.0,
+            "MRR": 1.0,
+            "NDCG@3": 1.0,
+            "NDCG@5": 1.0
+          }
+        },
+        {
+          "query": "What is said about sustainability or compactness as an advantage of a muon collider?",
+          "query_type": "precise_fact",
+          "system": "BM25",
+          "gold_chunk_ids_raw": [
+            2612,
+            2715,
+            3194,
+            3195
+          ],
+          "gold_chunk_ids_valid": [
+            2612,
+            2715,
+            3194,
+            3195
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2617476__2212.11900__Going_all_the_way_in_the_search_for_WIMP_dark_matter_at_the_muon_collider_through_precisio.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2642414__2303.08533__Towards_a_muon_collider.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 5476,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2025__recid_2861302__2412.14235__Fermion-portal_dark_matter_at_a_high-energy_muon_collider.md",
+              "score": 31.634577660686283
+            },
+            {
+              "rank": 2,
+              "chunk_id": 4290,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 31.54948794731277
+            },
+            {
+              "rank": 3,
+              "chunk_id": 1657,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2021__recid_1858037__2104.05770__Higgs_and_BSM_Physics_at_the_Future_Muon_Collider.md",
+              "score": 31.413538110920328
+            },
+            {
+              "rank": 4,
+              "chunk_id": 631,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2000__recid_512789__hep-ph_0001018__Muon_collider_physics_at_very_high-energies.md",
+              "score": 30.845523591959672
+            },
+            {
+              "rank": 5,
+              "chunk_id": 2681,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2642414__2303.08533__Towards_a_muon_collider.md",
+              "score": 30.546606947474743
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.2,
+            "R@5": 0.3333333333333333,
+            "MRR": 0.2,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.18154179253735267
+          }
+        },
+        {
+          "query": "What machine-detector interface challenge is posed by beam-induced background in the forum report?",
+          "query_type": "precise_fact",
+          "system": "BM25",
+          "gold_chunk_ids_raw": [
+            3289,
+            3292
+          ],
+          "gold_chunk_ids_valid": [
+            3289,
+            3292
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 4337,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 45.76616230204164
+            },
+            {
+              "rank": 2,
+              "chunk_id": 1460,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md",
+              "score": 38.72840471523302
+            },
+            {
+              "rank": 3,
+              "chunk_id": 1183,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2011__recid_928018__1204.6026__Muon_Collider_Machine-Detector_Interface.md",
+              "score": 35.56578908361841
+            },
+            {
+              "rank": 4,
+              "chunk_id": 4279,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 33.457575063038625
+            },
+            {
+              "rank": 5,
+              "chunk_id": 2387,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2022__recid_2094812__2206.05838__Crilin_A_CRystal_calorImeter_with_Longitudinal_InformatioN_for_a_future_Muon_Collider.md",
+              "score": 33.3966591942801
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          }
+        }
+      ],
+      "Hybrid": [
+        {
+          "query": "What are the main motivations for a muon collider?",
+          "query_type": "broad_synthesis",
+          "system": "Hybrid",
+          "gold_chunk_ids_raw": [
+            12,
+            13,
+            2620,
+            2622,
+            3194,
+            3195
+          ],
+          "gold_chunk_ids_valid": [
+            12,
+            13,
+            2620,
+            2622,
+            3194,
+            3195
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1995__recid_394368__hep-ph_9504330__s_channel_Higgs_boson_production_at_a_muon_muon_collider.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2617476__2212.11900__Going_all_the_way_in_the_search_for_WIMP_dark_matter_at_the_muon_collider_through_precisio.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 3198,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.01639344262295082
+            },
+            {
+              "rank": 2,
+              "chunk_id": 1609,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2021__recid_1848034__2102.11292__Hunting_wino_and_higgsino_dark_matter_at_the_muon_collider_with_disappearing_tracks.md",
+              "score": 0.01639344262295082
+            },
+            {
+              "rank": 3,
+              "chunk_id": 2298,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2022__recid_2078094__2205.02912__Model-independent_study_on_the_anomalous_ZZgamma__and_Zgamma_gamma__couplings_at_the_futur.md",
+              "score": 0.016129032258064516
+            },
+            {
+              "rank": 4,
+              "chunk_id": 3200,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.016129032258064516
+            },
+            {
+              "rank": 5,
+              "chunk_id": 2590,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2122450__2207.11585__Probe_of_the_anomalous_neutral_triple_gauge_couplings_in_photon-induced_collision_at_futur.md",
+              "score": 0.015873015873015872
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_metrics": {
+            "P@1": 1.0,
+            "R@1": 0.3333333333333333,
+            "P@3": 0.3333333333333333,
+            "R@3": 0.3333333333333333,
+            "P@5": 0.4,
+            "R@5": 0.6666666666666666,
+            "MRR": 1.0,
+            "NDCG@3": 0.46927872602275644,
+            "NDCG@5": 0.6713860725233041
+          }
+        },
+        {
+          "query": "What detector background challenges are discussed for a muon collider?",
+          "query_type": "broad_synthesis",
+          "system": "Hybrid",
+          "gold_chunk_ids_raw": [
+            1183,
+            1460,
+            1461,
+            1686,
+            3288,
+            3289,
+            3292
+          ],
+          "gold_chunk_ids_valid": [
+            1183,
+            1460,
+            1461,
+            1686,
+            3288,
+            3289,
+            3292
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2011__recid_928018__1204.6026__Muon_Collider_Machine-Detector_Interface.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2021__recid_1864142__2105.09116__Advanced_assessment_of_beam-induced_background_at_a_muon_collider.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 2176,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2022__recid_2054121__2203.08825__Complementary_signals_of_lepton_flavor_violation_at_a_high-energy_muon_collider.md",
+              "score": 0.03149801587301587
+            },
+            {
+              "rank": 2,
+              "chunk_id": 3733,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2719293__2311.03280__Experimentation_at_a_muon_collider.md",
+              "score": 0.03076923076923077
+            },
+            {
+              "rank": 3,
+              "chunk_id": 5251,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2025__recid_2844972__2411.00096__Building_the_case_for_forward_muon_detection_at_a_muon_collider.md",
+              "score": 0.01639344262295082
+            },
+            {
+              "rank": 4,
+              "chunk_id": 3195,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.01639344262295082
+            },
+            {
+              "rank": 5,
+              "chunk_id": 3758,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2719293__2311.03280__Experimentation_at_a_muon_collider.md",
+              "score": 0.016129032258064516
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.2,
+            "R@5": 0.25,
+            "MRR": 0.25,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.16812753627111746
+          }
+        },
+        {
+          "query": "What Higgs-related opportunities are discussed for a muon collider?",
+          "query_type": "broad_synthesis",
+          "system": "Hybrid",
+          "gold_chunk_ids_raw": [
+            11,
+            12,
+            13,
+            15,
+            2623,
+            2629
+          ],
+          "gold_chunk_ids_valid": [
+            11,
+            12,
+            13,
+            15,
+            2623,
+            2629
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1995__recid_394368__hep-ph_9504330__s_channel_Higgs_boson_production_at_a_muon_muon_collider.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2617476__2212.11900__Going_all_the_way_in_the_search_for_WIMP_dark_matter_at_the_muon_collider_through_precisio.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 5596,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2025__recid_2911607__2504.10295__Essay_A_Path_for_the_Construction_of_a_Muon_Collider.md",
+              "score": 0.01639344262295082
+            },
+            {
+              "rank": 2,
+              "chunk_id": 3310,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.01639344262295082
+            },
+            {
+              "rank": 3,
+              "chunk_id": 5798,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2026__recid_3097869__2601.01674__Tau_Lepton_Reconstruction_at_the_Muon_Collider_Cross_Section_Measurement_of_the_H___Proces.md",
+              "score": 0.016129032258064516
+            },
+            {
+              "rank": 4,
+              "chunk_id": 2900,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2642414__2303.08533__Towards_a_muon_collider.md",
+              "score": 0.016129032258064516
+            },
+            {
+              "rank": 5,
+              "chunk_id": 2590,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2122450__2207.11585__Probe_of_the_anomalous_neutral_triple_gauge_couplings_in_photon-induced_collision_at_futur.md",
+              "score": 0.015873015873015872
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          }
+        },
+        {
+          "query": "What is said about the muon collider as an efficient machine in terms of power per luminosity?",
+          "query_type": "precise_fact",
+          "system": "Hybrid",
+          "gold_chunk_ids_raw": [
+            3194,
+            3195
+          ],
+          "gold_chunk_ids_valid": [
+            3194,
+            3195
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 3195,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.03278688524590164
+            },
+            {
+              "rank": 2,
+              "chunk_id": 100,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1996__recid_418960__hep-ph_9605396__Physics_motivations_for_a_muon_collider.md",
+              "score": 0.016129032258064516
+            },
+            {
+              "rank": 3,
+              "chunk_id": 3194,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.016129032258064516
+            },
+            {
+              "rank": 4,
+              "chunk_id": 135,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1996__recid_425234__physics_9610009__High_luminosity_muon_collider_design.md",
+              "score": 0.015873015873015872
+            },
+            {
+              "rank": 5,
+              "chunk_id": 2499,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_1999801__2201.00787__Investigation_of_anomalous_triple_gauge_couplings_in__collision_at_multi-TeV_muon_collider.md",
+              "score": 0.015873015873015872
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 1.0,
+            "R@1": 0.5,
+            "P@3": 0.6666666666666666,
+            "R@3": 1.0,
+            "P@5": 0.4,
+            "R@5": 1.0,
+            "MRR": 1.0,
+            "NDCG@3": 0.9197207891481876,
+            "NDCG@5": 0.9197207891481876
+          },
+          "source_metrics": {
+            "P@1": 1.0,
+            "R@1": 1.0,
+            "P@3": 0.6666666666666666,
+            "R@3": 2.0,
+            "P@5": 0.4,
+            "R@5": 2.0,
+            "MRR": 1.0,
+            "NDCG@3": 1.5,
+            "NDCG@5": 1.5
+          }
+        },
+        {
+          "query": "What shielding or MDI elements are used to suppress beam-induced background at a muon collider?",
+          "query_type": "precise_fact",
+          "system": "Hybrid",
+          "gold_chunk_ids_raw": [
+            1411,
+            3289,
+            3292
+          ],
+          "gold_chunk_ids_valid": [
+            1411,
+            3289,
+            3292
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2018__recid_1680523__1807.00074__A_Study_of_Muon_Collider_Background_Rejection_Criteria_in_Silicon_Vertex_and_Tracker_Detec.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 4337,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 0.01639344262295082
+            },
+            {
+              "rank": 2,
+              "chunk_id": 1459,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md",
+              "score": 0.01639344262295082
+            },
+            {
+              "rank": 3,
+              "chunk_id": 1974,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2022__recid_1893619__2107.12442__Displaced_Higgs_production_in_Type-III_seesaw_at_the_LHCFCC_MATHUSLA_and_muon_collider.md",
+              "score": 0.016129032258064516
+            },
+            {
+              "rank": 4,
+              "chunk_id": 1460,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md",
+              "score": 0.016129032258064516
+            },
+            {
+              "rank": 5,
+              "chunk_id": 73,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1996__recid_417505__acc-phys_9604001__Muon_collider_design.md",
+              "score": 0.015873015873015872
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          }
+        },
+        {
+          "query": "What is said about timing cuts for rejecting muon collider backgrounds?",
+          "query_type": "precise_fact",
+          "system": "Hybrid",
+          "gold_chunk_ids_raw": [
+            559,
+            565,
+            1461
+          ],
+          "gold_chunk_ids_valid": [
+            559,
+            565,
+            1461
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1999__recid_496004__physics_9901022__Status_of_muon_collider_research_and_development_and_future_plans.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 4350,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 0.03200204813108039
+            },
+            {
+              "rank": 2,
+              "chunk_id": 5637,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2025__recid_2920233__2505.07331__Lepton_number_violation_Higgs_decay_at_muon_collider.md",
+              "score": 0.01639344262295082
+            },
+            {
+              "rank": 3,
+              "chunk_id": 3309,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.01639344262295082
+            },
+            {
+              "rank": 4,
+              "chunk_id": 1974,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2022__recid_1893619__2107.12442__Displaced_Higgs_production_in_Type-III_seesaw_at_the_LHCFCC_MATHUSLA_and_muon_collider.md",
+              "score": 0.016129032258064516
+            },
+            {
+              "rank": 5,
+              "chunk_id": 3613,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2691964__2308.15664__Comparison_between_math_displayinlinemsupmimimo-momsupmsupmimimomomsupmath_and_math_displa.md",
+              "score": 0.015873015873015872
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          }
+        },
+        {
+          "query": "What is said about asynchronous arrival times of beam-induced background particles in the detector?",
+          "query_type": "precise_fact",
+          "system": "Hybrid",
+          "gold_chunk_ids_raw": [
+            1461
+          ],
+          "gold_chunk_ids_valid": [
+            1461
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 4350,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 0.03278688524590164
+            },
+            {
+              "rank": 2,
+              "chunk_id": 1461,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md",
+              "score": 0.03225806451612903
+            },
+            {
+              "rank": 3,
+              "chunk_id": 2019,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2022__recid_1976969__2111.13220__Monochromatic_single_photon_events_at_the_muon_collider.md",
+              "score": 0.03125763125763126
+            },
+            {
+              "rank": 4,
+              "chunk_id": 4364,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 0.015873015873015872
+            },
+            {
+              "rank": 5,
+              "chunk_id": 4339,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 0.015625
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.3333333333333333,
+            "R@3": 1.0,
+            "P@5": 0.2,
+            "R@5": 1.0,
+            "MRR": 0.5,
+            "NDCG@3": 0.6309297535714575,
+            "NDCG@5": 0.6309297535714575
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.3333333333333333,
+            "R@3": 1.0,
+            "P@5": 0.2,
+            "R@5": 1.0,
+            "MRR": 0.5,
+            "NDCG@3": 0.6309297535714575,
+            "NDCG@5": 0.6309297535714575
+          }
+        },
+        {
+          "query": "What does the forum report say about the highest energies and shortest distances as motivations for the energy frontier?",
+          "query_type": "precise_fact",
+          "system": "Hybrid",
+          "gold_chunk_ids_raw": [
+            2620,
+            3198
+          ],
+          "gold_chunk_ids_valid": [
+            2620,
+            3198
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2617476__2212.11900__Going_all_the_way_in_the_search_for_WIMP_dark_matter_at_the_muon_collider_through_precisio.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 3198,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.03278688524590164
+            },
+            {
+              "rank": 2,
+              "chunk_id": 2629,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2617476__2212.11900__Going_all_the_way_in_the_search_for_WIMP_dark_matter_at_the_muon_collider_through_precisio.md",
+              "score": 0.016129032258064516
+            },
+            {
+              "rank": 3,
+              "chunk_id": 3197,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.016129032258064516
+            },
+            {
+              "rank": 4,
+              "chunk_id": 4272,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 0.015873015873015872
+            },
+            {
+              "rank": 5,
+              "chunk_id": 2167,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2022__recid_2054121__2203.08825__Complementary_signals_of_lepton_flavor_violation_at_a_high-energy_muon_collider.md",
+              "score": 0.015873015873015872
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 1.0,
+            "R@1": 0.5,
+            "P@3": 0.3333333333333333,
+            "R@3": 0.5,
+            "P@5": 0.2,
+            "R@5": 0.5,
+            "MRR": 1.0,
+            "NDCG@3": 0.6131471927654584,
+            "NDCG@5": 0.6131471927654584
+          },
+          "source_metrics": {
+            "P@1": 1.0,
+            "R@1": 0.5,
+            "P@3": 1.0,
+            "R@3": 1.5,
+            "P@5": 0.6,
+            "R@5": 1.5,
+            "MRR": 1.0,
+            "NDCG@3": 1.3065735963827294,
+            "NDCG@5": 1.3065735963827294
+          }
+        },
+        {
+          "query": "What is said about sustainability or compactness as an advantage of a muon collider?",
+          "query_type": "precise_fact",
+          "system": "Hybrid",
+          "gold_chunk_ids_raw": [
+            2612,
+            2715,
+            3194,
+            3195
+          ],
+          "gold_chunk_ids_valid": [
+            2612,
+            2715,
+            3194,
+            3195
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2617476__2212.11900__Going_all_the_way_in_the_search_for_WIMP_dark_matter_at_the_muon_collider_through_precisio.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2642414__2303.08533__Towards_a_muon_collider.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 3198,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.01639344262295082
+            },
+            {
+              "rank": 2,
+              "chunk_id": 5476,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2025__recid_2861302__2412.14235__Fermion-portal_dark_matter_at_a_high-energy_muon_collider.md",
+              "score": 0.01639344262295082
+            },
+            {
+              "rank": 3,
+              "chunk_id": 4910,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2025__recid_2822440__2408.15471__Phenomenological_study_of_heavy_neutral_gauge_bosons_in_the_left-right_symmetric_model_at_.md",
+              "score": 0.016129032258064516
+            },
+            {
+              "rank": 4,
+              "chunk_id": 4290,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 0.016129032258064516
+            },
+            {
+              "rank": 5,
+              "chunk_id": 3195,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.015873015873015872
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.2,
+            "R@5": 0.25,
+            "MRR": 0.2,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.15101961822780524
+          },
+          "source_metrics": {
+            "P@1": 1.0,
+            "R@1": 0.3333333333333333,
+            "P@3": 0.3333333333333333,
+            "R@3": 0.3333333333333333,
+            "P@5": 0.4,
+            "R@5": 0.6666666666666666,
+            "MRR": 1.0,
+            "NDCG@3": 0.46927872602275644,
+            "NDCG@5": 0.6508205185601091
+          }
+        },
+        {
+          "query": "What machine-detector interface challenge is posed by beam-induced background in the forum report?",
+          "query_type": "precise_fact",
+          "system": "Hybrid",
+          "gold_chunk_ids_raw": [
+            3289,
+            3292
+          ],
+          "gold_chunk_ids_valid": [
+            3289,
+            3292
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 4337,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 0.03252247488101534
+            },
+            {
+              "rank": 2,
+              "chunk_id": 3732,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2719293__2311.03280__Experimentation_at_a_muon_collider.md",
+              "score": 0.01639344262295082
+            },
+            {
+              "rank": 3,
+              "chunk_id": 1460,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md",
+              "score": 0.016129032258064516
+            },
+            {
+              "rank": 4,
+              "chunk_id": 4364,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 0.015873015873015872
+            },
+            {
+              "rank": 5,
+              "chunk_id": 1183,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2011__recid_928018__1204.6026__Muon_Collider_Machine-Detector_Interface.md",
+              "score": 0.015873015873015872
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          }
+        }
+      ]
+    }
+  },
+  "set2_paraphrase": {
+    "Dense": {
+      "chunk_level": {
+        "P@1": 0.2,
+        "R@1": 0.1,
+        "P@3": 0.1,
+        "R@3": 0.2,
+        "P@5": 0.08,
+        "R@5": 0.225,
+        "MRR": 0.275,
+        "NDCG@3": 0.18572241391023742,
+        "NDCG@5": 0.20253516753734918
+      },
+      "source_level": {
+        "P@1": 0.4,
+        "R@1": 0.21666666666666665,
+        "P@3": 0.19999999999999998,
+        "R@3": 0.36666666666666664,
+        "P@5": 0.16,
+        "R@5": 0.5000000000000001,
+        "MRR": 0.45,
+        "NDCG@3": 0.356948720561697,
+        "NDCG@5": 0.4202271110190911
+      }
+    },
+    "BM25": {
+      "chunk_level": {
+        "P@1": 0.3,
+        "R@1": 0.11666666666666665,
+        "P@3": 0.16666666666666666,
+        "R@3": 0.24166666666666664,
+        "P@5": 0.1,
+        "R@5": 0.24166666666666664,
+        "MRR": 0.3833333333333333,
+        "NDCG@3": 0.24916550225195389,
+        "NDCG@5": 0.23117569795452625
+      },
+      "source_level": {
+        "P@1": 0.4,
+        "R@1": 0.21666666666666665,
+        "P@3": 0.26666666666666666,
+        "R@3": 0.4333333333333333,
+        "P@5": 0.24000000000000005,
+        "R@5": 0.575,
+        "MRR": 0.4583333333333333,
+        "NDCG@3": 0.3969278726022757,
+        "NDCG@5": 0.4785123523904365
+      }
+    },
+    "Hybrid": {
+      "chunk_level": {
+        "P@1": 0.2,
+        "R@1": 0.1,
+        "P@3": 0.16666666666666666,
+        "R@3": 0.2666666666666667,
+        "P@5": 0.12,
+        "R@5": 0.2916666666666667,
+        "MRR": 0.3083333333333333,
+        "NDCG@3": 0.24092291037313238,
+        "NDCG@5": 0.24952609937711037
+      },
+      "source_level": {
+        "P@1": 0.4,
+        "R@1": 0.21666666666666665,
+        "P@3": 0.3333333333333333,
+        "R@3": 0.5833333333333333,
+        "P@5": 0.22000000000000003,
+        "R@5": 0.6166666666666666,
+        "MRR": 0.4333333333333333,
+        "NDCG@3": 0.49682246239314304,
+        "NDCG@5": 0.5170331970431977
+      }
+    },
+    "by_query_type": {
+      "Dense": {
+        "broad_synthesis": {
+          "chunk_level": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_level": {
+            "P@1": 0.3333333333333333,
+            "R@1": 0.1111111111111111,
+            "P@3": 0.1111111111111111,
+            "R@3": 0.1111111111111111,
+            "P@5": 0.06666666666666667,
+            "R@5": 0.1111111111111111,
+            "MRR": 0.3333333333333333,
+            "NDCG@3": 0.15642624200758548,
+            "NDCG@5": 0.15642624200758548
+          },
+          "n_queries": 3
+        },
+        "precise_fact": {
+          "chunk_level": {
+            "P@1": 0.2857142857142857,
+            "R@1": 0.14285714285714285,
+            "P@3": 0.14285714285714285,
+            "R@3": 0.2857142857142857,
+            "P@5": 0.1142857142857143,
+            "R@5": 0.32142857142857145,
+            "MRR": 0.39285714285714285,
+            "NDCG@3": 0.26531773415748205,
+            "NDCG@5": 0.28933595362478454
+          },
+          "source_level": {
+            "P@1": 0.42857142857142855,
+            "R@1": 0.2619047619047619,
+            "P@3": 0.23809523809523808,
+            "R@3": 0.4761904761904762,
+            "P@5": 0.19999999999999998,
+            "R@5": 0.6666666666666667,
+            "MRR": 0.5,
+            "NDCG@3": 0.4428869256563163,
+            "NDCG@5": 0.5332846263097364
+          },
+          "n_queries": 7
+        }
+      },
+      "BM25": {
+        "broad_synthesis": {
+          "chunk_level": {
+            "P@1": 0.3333333333333333,
+            "R@1": 0.05555555555555555,
+            "P@3": 0.1111111111111111,
+            "R@3": 0.05555555555555555,
+            "P@5": 0.06666666666666667,
+            "R@5": 0.05555555555555555,
+            "MRR": 0.3333333333333333,
+            "NDCG@3": 0.15642624200758548,
+            "NDCG@5": 0.11305340175787204
+          },
+          "source_level": {
+            "P@1": 0.3333333333333333,
+            "R@1": 0.1111111111111111,
+            "P@3": 0.1111111111111111,
+            "R@3": 0.1111111111111111,
+            "P@5": 0.20000000000000004,
+            "R@5": 0.3055555555555555,
+            "MRR": 0.4166666666666667,
+            "NDCG@3": 0.15642624200758548,
+            "NDCG@5": 0.27298268494374217
+          },
+          "n_queries": 3
+        },
+        "precise_fact": {
+          "chunk_level": {
+            "P@1": 0.2857142857142857,
+            "R@1": 0.14285714285714285,
+            "P@3": 0.19047619047619047,
+            "R@3": 0.32142857142857145,
+            "P@5": 0.1142857142857143,
+            "R@5": 0.32142857142857145,
+            "MRR": 0.4047619047619047,
+            "NDCG@3": 0.2889108994995403,
+            "NDCG@5": 0.28179953918166384
+          },
+          "source_level": {
+            "P@1": 0.42857142857142855,
+            "R@1": 0.2619047619047619,
+            "P@3": 0.3333333333333333,
+            "R@3": 0.5714285714285714,
+            "P@5": 0.2571428571428572,
+            "R@5": 0.6904761904761905,
+            "MRR": 0.47619047619047616,
+            "NDCG@3": 0.5,
+            "NDCG@5": 0.5665964955818769
+          },
+          "n_queries": 7
+        }
+      },
+      "Hybrid": {
+        "broad_synthesis": {
+          "chunk_level": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.1111111111111111,
+            "R@3": 0.05555555555555555,
+            "P@5": 0.06666666666666667,
+            "R@5": 0.05555555555555555,
+            "MRR": 0.16666666666666666,
+            "NDCG@3": 0.09869397032195508,
+            "NDCG@5": 0.07132875491150918
+          },
+          "source_level": {
+            "P@1": 0.3333333333333333,
+            "R@1": 0.1111111111111111,
+            "P@3": 0.2222222222222222,
+            "R@3": 0.2222222222222222,
+            "P@5": 0.13333333333333333,
+            "R@5": 0.2222222222222222,
+            "MRR": 0.3333333333333333,
+            "NDCG@3": 0.2551202123295406,
+            "NDCG@5": 0.2551202123295406
+          },
+          "n_queries": 3
+        },
+        "precise_fact": {
+          "chunk_level": {
+            "P@1": 0.2857142857142857,
+            "R@1": 0.14285714285714285,
+            "P@3": 0.19047619047619047,
+            "R@3": 0.35714285714285715,
+            "P@5": 0.14285714285714285,
+            "R@5": 0.39285714285714285,
+            "MRR": 0.369047619047619,
+            "NDCG@3": 0.3018781703950655,
+            "NDCG@5": 0.32589638986236796
+          },
+          "source_level": {
+            "P@1": 0.42857142857142855,
+            "R@1": 0.2619047619047619,
+            "P@3": 0.38095238095238093,
+            "R@3": 0.7380952380952381,
+            "P@5": 0.2571428571428572,
+            "R@5": 0.7857142857142857,
+            "MRR": 0.47619047619047616,
+            "NDCG@3": 0.6004091409918298,
+            "NDCG@5": 0.6292816190633366
+          },
+          "n_queries": 7
+        }
+      }
+    },
+    "debug_examples": {
+      "Dense": [
+        {
+          "query": "Why is a muon collider attractive for future collider physics?",
+          "query_type": "broad_synthesis",
+          "system": "Dense",
+          "gold_chunk_ids_raw": [
+            12,
+            13,
+            2620,
+            2622,
+            3194,
+            3195
+          ],
+          "gold_chunk_ids_valid": [
+            12,
+            13,
+            2620,
+            2622,
+            3194,
+            3195
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1995__recid_394368__hep-ph_9504330__s_channel_Higgs_boson_production_at_a_muon_muon_collider.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2617476__2212.11900__Going_all_the_way_in_the_search_for_WIMP_dark_matter_at_the_muon_collider_through_precisio.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 3198,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.7858092188835144
+            },
+            {
+              "rank": 2,
+              "chunk_id": 101,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1996__recid_418960__hep-ph_9605396__Physics_motivations_for_a_muon_collider.md",
+              "score": 0.7762660980224609
+            },
+            {
+              "rank": 3,
+              "chunk_id": 4910,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2025__recid_2822440__2408.15471__Phenomenological_study_of_heavy_neutral_gauge_bosons_in_the_left-right_symmetric_model_at_.md",
+              "score": 0.775468111038208
+            },
+            {
+              "rank": 4,
+              "chunk_id": 2499,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_1999801__2201.00787__Investigation_of_anomalous_triple_gauge_couplings_in__collision_at_multi-TeV_muon_collider.md",
+              "score": 0.7698503136634827
+            },
+            {
+              "rank": 5,
+              "chunk_id": 5596,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2025__recid_2911607__2504.10295__Essay_A_Path_for_the_Construction_of_a_Muon_Collider.md",
+              "score": 0.7617797255516052
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_metrics": {
+            "P@1": 1.0,
+            "R@1": 0.3333333333333333,
+            "P@3": 0.3333333333333333,
+            "R@3": 0.3333333333333333,
+            "P@5": 0.2,
+            "R@5": 0.3333333333333333,
+            "MRR": 1.0,
+            "NDCG@3": 0.46927872602275644,
+            "NDCG@5": 0.46927872602275644
+          }
+        },
+        {
+          "query": "Why do detector designs at a muon collider need strong mitigation of backgrounds?",
+          "query_type": "broad_synthesis",
+          "system": "Dense",
+          "gold_chunk_ids_raw": [
+            1183,
+            1460,
+            1461,
+            1686,
+            3288,
+            3289,
+            3292
+          ],
+          "gold_chunk_ids_valid": [
+            1183,
+            1460,
+            1461,
+            1686,
+            3288,
+            3289,
+            3292
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2011__recid_928018__1204.6026__Muon_Collider_Machine-Detector_Interface.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2021__recid_1864142__2105.09116__Advanced_assessment_of_beam-induced_background_at_a_muon_collider.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 2176,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2022__recid_2054121__2203.08825__Complementary_signals_of_lepton_flavor_violation_at_a_high-energy_muon_collider.md",
+              "score": 0.7584755420684814
+            },
+            {
+              "rank": 2,
+              "chunk_id": 4337,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 0.7372339367866516
+            },
+            {
+              "rank": 3,
+              "chunk_id": 2766,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2642414__2303.08533__Towards_a_muon_collider.md",
+              "score": 0.7186961770057678
+            },
+            {
+              "rank": 4,
+              "chunk_id": 3733,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2719293__2311.03280__Experimentation_at_a_muon_collider.md",
+              "score": 0.7155925035476685
+            },
+            {
+              "rank": 5,
+              "chunk_id": 3724,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2719293__2311.03280__Experimentation_at_a_muon_collider.md",
+              "score": 0.7150314450263977
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          }
+        },
+        {
+          "query": "What makes a muon collider interesting for Higgs studies?",
+          "query_type": "broad_synthesis",
+          "system": "Dense",
+          "gold_chunk_ids_raw": [
+            11,
+            12,
+            13,
+            15,
+            2623,
+            2629
+          ],
+          "gold_chunk_ids_valid": [
+            11,
+            12,
+            13,
+            15,
+            2623,
+            2629
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1995__recid_394368__hep-ph_9504330__s_channel_Higgs_boson_production_at_a_muon_muon_collider.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2617476__2212.11900__Going_all_the_way_in_the_search_for_WIMP_dark_matter_at_the_muon_collider_through_precisio.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 5596,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2025__recid_2911607__2504.10295__Essay_A_Path_for_the_Construction_of_a_Muon_Collider.md",
+              "score": 0.7910560369491577
+            },
+            {
+              "rank": 2,
+              "chunk_id": 2590,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2122450__2207.11585__Probe_of_the_anomalous_neutral_triple_gauge_couplings_in_photon-induced_collision_at_futur.md",
+              "score": 0.7609494924545288
+            },
+            {
+              "rank": 3,
+              "chunk_id": 5798,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2026__recid_3097869__2601.01674__Tau_Lepton_Reconstruction_at_the_Muon_Collider_Cross_Section_Measurement_of_the_H___Proces.md",
+              "score": 0.7586886286735535
+            },
+            {
+              "rank": 4,
+              "chunk_id": 4910,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2025__recid_2822440__2408.15471__Phenomenological_study_of_heavy_neutral_gauge_bosons_in_the_left-right_symmetric_model_at_.md",
+              "score": 0.7463932037353516
+            },
+            {
+              "rank": 5,
+              "chunk_id": 3628,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2697665__2309.07583__Search_for_a_leptoquark_and_vector-like_lepton_in_a_muon_collider.md",
+              "score": 0.7423813343048096
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          }
+        },
+        {
+          "query": "Why is the muon collider considered energy efficient compared with other future machines?",
+          "query_type": "precise_fact",
+          "system": "Dense",
+          "gold_chunk_ids_raw": [
+            3194,
+            3195
+          ],
+          "gold_chunk_ids_valid": [
+            3194,
+            3195
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 3195,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.7927639484405518
+            },
+            {
+              "rank": 2,
+              "chunk_id": 54,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1996__recid_417505__acc-phys_9604001__Muon_collider_design.md",
+              "score": 0.7610361576080322
+            },
+            {
+              "rank": 3,
+              "chunk_id": 100,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1996__recid_418960__hep-ph_9605396__Physics_motivations_for_a_muon_collider.md",
+              "score": 0.7562932968139648
+            },
+            {
+              "rank": 4,
+              "chunk_id": 3198,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.7498279809951782
+            },
+            {
+              "rank": 5,
+              "chunk_id": 101,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1996__recid_418960__hep-ph_9605396__Physics_motivations_for_a_muon_collider.md",
+              "score": 0.73434978723526
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 1.0,
+            "R@1": 0.5,
+            "P@3": 0.3333333333333333,
+            "R@3": 0.5,
+            "P@5": 0.2,
+            "R@5": 0.5,
+            "MRR": 1.0,
+            "NDCG@3": 0.6131471927654584,
+            "NDCG@5": 0.6131471927654584
+          },
+          "source_metrics": {
+            "P@1": 1.0,
+            "R@1": 1.0,
+            "P@3": 0.3333333333333333,
+            "R@3": 1.0,
+            "P@5": 0.4,
+            "R@5": 2.0,
+            "MRR": 1.0,
+            "NDCG@3": 1.0,
+            "NDCG@5": 1.4306765580733931
+          }
+        },
+        {
+          "query": "How are machine-detector interface designs used to control BIB at a muon collider?",
+          "query_type": "precise_fact",
+          "system": "Dense",
+          "gold_chunk_ids_raw": [
+            1411,
+            3289,
+            3292
+          ],
+          "gold_chunk_ids_valid": [
+            1411,
+            3289,
+            3292
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2018__recid_1680523__1807.00074__A_Study_of_Muon_Collider_Background_Rejection_Criteria_in_Silicon_Vertex_and_Tracker_Detec.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 4558,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2837057__2410.01873__Barr-Zee_diagrams_at_a_high-energy_muon_collider.md",
+              "score": 0.7025647163391113
+            },
+            {
+              "rank": 2,
+              "chunk_id": 3733,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2719293__2311.03280__Experimentation_at_a_muon_collider.md",
+              "score": 0.6863943338394165
+            },
+            {
+              "rank": 3,
+              "chunk_id": 4337,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 0.6661345958709717
+            },
+            {
+              "rank": 4,
+              "chunk_id": 2775,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2642414__2303.08533__Towards_a_muon_collider.md",
+              "score": 0.6599733829498291
+            },
+            {
+              "rank": 5,
+              "chunk_id": 2683,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2642414__2303.08533__Towards_a_muon_collider.md",
+              "score": 0.6451987624168396
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          }
+        },
+        {
+          "query": "Why are timing capabilities important for muon collider detectors?",
+          "query_type": "precise_fact",
+          "system": "Dense",
+          "gold_chunk_ids_raw": [
+            559,
+            565,
+            1461
+          ],
+          "gold_chunk_ids_valid": [
+            559,
+            565,
+            1461
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1999__recid_496004__physics_9901022__Status_of_muon_collider_research_and_development_and_future_plans.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 101,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1996__recid_418960__hep-ph_9605396__Physics_motivations_for_a_muon_collider.md",
+              "score": 0.7028822898864746
+            },
+            {
+              "rank": 2,
+              "chunk_id": 3310,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.6911455988883972
+            },
+            {
+              "rank": 3,
+              "chunk_id": 4493,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 0.6861007213592529
+            },
+            {
+              "rank": 4,
+              "chunk_id": 5251,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2025__recid_2844972__2411.00096__Building_the_case_for_forward_muon_detection_at_a_muon_collider.md",
+              "score": 0.6824485659599304
+            },
+            {
+              "rank": 5,
+              "chunk_id": 4299,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 0.6808651685714722
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          }
+        },
+        {
+          "query": "Why does asynchronous background arrival matter in muon collider detector design?",
+          "query_type": "precise_fact",
+          "system": "Dense",
+          "gold_chunk_ids_raw": [
+            1461
+          ],
+          "gold_chunk_ids_valid": [
+            1461
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 4350,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 0.6950185298919678
+            },
+            {
+              "rank": 2,
+              "chunk_id": 1461,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md",
+              "score": 0.6785678267478943
+            },
+            {
+              "rank": 3,
+              "chunk_id": 2019,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2022__recid_1976969__2111.13220__Monochromatic_single_photon_events_at_the_muon_collider.md",
+              "score": 0.6717731356620789
+            },
+            {
+              "rank": 4,
+              "chunk_id": 2176,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2022__recid_2054121__2203.08825__Complementary_signals_of_lepton_flavor_violation_at_a_high-energy_muon_collider.md",
+              "score": 0.6617962718009949
+            },
+            {
+              "rank": 5,
+              "chunk_id": 5251,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2025__recid_2844972__2411.00096__Building_the_case_for_forward_muon_detection_at_a_muon_collider.md",
+              "score": 0.6614812016487122
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.3333333333333333,
+            "R@3": 1.0,
+            "P@5": 0.2,
+            "R@5": 1.0,
+            "MRR": 0.5,
+            "NDCG@3": 0.6309297535714575,
+            "NDCG@5": 0.6309297535714575
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.3333333333333333,
+            "R@3": 1.0,
+            "P@5": 0.2,
+            "R@5": 1.0,
+            "MRR": 0.5,
+            "NDCG@3": 0.6309297535714575,
+            "NDCG@5": 0.6309297535714575
+          }
+        },
+        {
+          "query": "Why are the highest energies and shortest distances described as central motivations for a muon collider program?",
+          "query_type": "precise_fact",
+          "system": "Dense",
+          "gold_chunk_ids_raw": [
+            2620,
+            3198
+          ],
+          "gold_chunk_ids_valid": [
+            2620,
+            3198
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2617476__2212.11900__Going_all_the_way_in_the_search_for_WIMP_dark_matter_at_the_muon_collider_through_precisio.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 3198,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.8158345818519592
+            },
+            {
+              "rank": 2,
+              "chunk_id": 3195,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.7018014192581177
+            },
+            {
+              "rank": 3,
+              "chunk_id": 4308,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 0.6962991952896118
+            },
+            {
+              "rank": 4,
+              "chunk_id": 2298,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2022__recid_2078094__2205.02912__Model-independent_study_on_the_anomalous_ZZgamma__and_Zgamma_gamma__couplings_at_the_futur.md",
+              "score": 0.6940644979476929
+            },
+            {
+              "rank": 5,
+              "chunk_id": 2690,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2642414__2303.08533__Towards_a_muon_collider.md",
+              "score": 0.6799773573875427
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 1.0,
+            "R@1": 0.5,
+            "P@3": 0.3333333333333333,
+            "R@3": 0.5,
+            "P@5": 0.2,
+            "R@5": 0.5,
+            "MRR": 1.0,
+            "NDCG@3": 0.6131471927654584,
+            "NDCG@5": 0.6131471927654584
+          },
+          "source_metrics": {
+            "P@1": 1.0,
+            "R@1": 0.5,
+            "P@3": 0.6666666666666666,
+            "R@3": 1.0,
+            "P@5": 0.4,
+            "R@5": 1.0,
+            "MRR": 1.0,
+            "NDCG@3": 1.0,
+            "NDCG@5": 1.0
+          }
+        },
+        {
+          "query": "Why is a muon collider often described as compact or sustainable?",
+          "query_type": "precise_fact",
+          "system": "Dense",
+          "gold_chunk_ids_raw": [
+            2612,
+            2715,
+            3194,
+            3195
+          ],
+          "gold_chunk_ids_valid": [
+            2612,
+            2715,
+            3194,
+            3195
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2617476__2212.11900__Going_all_the_way_in_the_search_for_WIMP_dark_matter_at_the_muon_collider_through_precisio.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2642414__2303.08533__Towards_a_muon_collider.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 3198,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.764390766620636
+            },
+            {
+              "rank": 2,
+              "chunk_id": 4910,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2025__recid_2822440__2408.15471__Phenomenological_study_of_heavy_neutral_gauge_bosons_in_the_left-right_symmetric_model_at_.md",
+              "score": 0.7050051689147949
+            },
+            {
+              "rank": 3,
+              "chunk_id": 4864,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2025__recid_2802571__2406.18698__Unveiling_the_math_displayinlinemrowmiCmimiPmimrowmath-odd_Higgs_boson_in_a_generalized_2H.md",
+              "score": 0.683599054813385
+            },
+            {
+              "rank": 4,
+              "chunk_id": 3195,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.6830860376358032
+            },
+            {
+              "rank": 5,
+              "chunk_id": 2298,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2022__recid_2078094__2205.02912__Model-independent_study_on_the_anomalous_ZZgamma__and_Zgamma_gamma__couplings_at_the_futur.md",
+              "score": 0.6781046390533447
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.2,
+            "R@5": 0.25,
+            "MRR": 0.25,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.16812753627111746
+          },
+          "source_metrics": {
+            "P@1": 1.0,
+            "R@1": 0.3333333333333333,
+            "P@3": 0.3333333333333333,
+            "R@3": 0.3333333333333333,
+            "P@5": 0.4,
+            "R@5": 0.6666666666666666,
+            "MRR": 1.0,
+            "NDCG@3": 0.46927872602275644,
+            "NDCG@5": 0.6713860725233041
+          }
+        },
+        {
+          "query": "Why does beam-induced background force dedicated shielding around the interaction region?",
+          "query_type": "precise_fact",
+          "system": "Dense",
+          "gold_chunk_ids_raw": [
+            3289,
+            3292
+          ],
+          "gold_chunk_ids_valid": [
+            3289,
+            3292
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 2766,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2642414__2303.08533__Towards_a_muon_collider.md",
+              "score": 0.5013914108276367
+            },
+            {
+              "rank": 2,
+              "chunk_id": 2032,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2022__recid_1976969__2111.13220__Monochromatic_single_photon_events_at_the_muon_collider.md",
+              "score": 0.5013704299926758
+            },
+            {
+              "rank": 3,
+              "chunk_id": 1461,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md",
+              "score": 0.49499261379241943
+            },
+            {
+              "rank": 4,
+              "chunk_id": 3730,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2719293__2311.03280__Experimentation_at_a_muon_collider.md",
+              "score": 0.4800359606742859
+            },
+            {
+              "rank": 5,
+              "chunk_id": 4339,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 0.47262081503868103
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          }
+        }
+      ],
+      "BM25": [
+        {
+          "query": "Why is a muon collider attractive for future collider physics?",
+          "query_type": "broad_synthesis",
+          "system": "BM25",
+          "gold_chunk_ids_raw": [
+            12,
+            13,
+            2620,
+            2622,
+            3194,
+            3195
+          ],
+          "gold_chunk_ids_valid": [
+            12,
+            13,
+            2620,
+            2622,
+            3194,
+            3195
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1995__recid_394368__hep-ph_9504330__s_channel_Higgs_boson_production_at_a_muon_muon_collider.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2617476__2212.11900__Going_all_the_way_in_the_search_for_WIMP_dark_matter_at_the_muon_collider_through_precisio.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 3194,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 38.387528566610044
+            },
+            {
+              "rank": 2,
+              "chunk_id": 2679,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2642414__2303.08533__Towards_a_muon_collider.md",
+              "score": 31.374969027635558
+            },
+            {
+              "rank": 3,
+              "chunk_id": 648,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2000__recid_523117__physics_0001037__Muon_collider__neutrino_factory_Status_and_prospects.md",
+              "score": 31.15152050180742
+            },
+            {
+              "rank": 4,
+              "chunk_id": 4241,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2773777__2404.02613__Searches_for_multi-Z_boson_productions_and_anomalous_gauge_boson_couplings_at_a_muon_colli.md",
+              "score": 30.83823107820432
+            },
+            {
+              "rank": 5,
+              "chunk_id": 3190,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 30.747054756456365
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 1.0,
+            "R@1": 0.16666666666666666,
+            "P@3": 0.3333333333333333,
+            "R@3": 0.16666666666666666,
+            "P@5": 0.2,
+            "R@5": 0.16666666666666666,
+            "MRR": 1.0,
+            "NDCG@3": 0.46927872602275644,
+            "NDCG@5": 0.3391602052736161
+          },
+          "source_metrics": {
+            "P@1": 1.0,
+            "R@1": 0.3333333333333333,
+            "P@3": 0.3333333333333333,
+            "R@3": 0.3333333333333333,
+            "P@5": 0.4,
+            "R@5": 0.6666666666666666,
+            "MRR": 1.0,
+            "NDCG@3": 0.46927872602275644,
+            "NDCG@5": 0.6508205185601091
+          }
+        },
+        {
+          "query": "Why do detector designs at a muon collider need strong mitigation of backgrounds?",
+          "query_type": "broad_synthesis",
+          "system": "BM25",
+          "gold_chunk_ids_raw": [
+            1183,
+            1460,
+            1461,
+            1686,
+            3288,
+            3289,
+            3292
+          ],
+          "gold_chunk_ids_valid": [
+            1183,
+            1460,
+            1461,
+            1686,
+            3288,
+            3289,
+            3292
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2011__recid_928018__1204.6026__Muon_Collider_Machine-Detector_Interface.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2021__recid_1864142__2105.09116__Advanced_assessment_of_beam-induced_background_at_a_muon_collider.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 2682,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2642414__2303.08533__Towards_a_muon_collider.md",
+              "score": 33.773060726084786
+            },
+            {
+              "rank": 2,
+              "chunk_id": 4330,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 33.363590438615695
+            },
+            {
+              "rank": 3,
+              "chunk_id": 5798,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2026__recid_3097869__2601.01674__Tau_Lepton_Reconstruction_at_the_Muon_Collider_Cross_Section_Measurement_of_the_H___Proces.md",
+              "score": 31.639977844469865
+            },
+            {
+              "rank": 4,
+              "chunk_id": 3307,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 31.56918372049618
+            },
+            {
+              "rank": 5,
+              "chunk_id": 568,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1999__recid_496004__physics_9901022__Status_of_muon_collider_research_and_development_and_future_plans.md",
+              "score": 30.691380278552202
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.2,
+            "R@5": 0.25,
+            "MRR": 0.25,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.16812753627111746
+          }
+        },
+        {
+          "query": "What makes a muon collider interesting for Higgs studies?",
+          "query_type": "broad_synthesis",
+          "system": "BM25",
+          "gold_chunk_ids_raw": [
+            11,
+            12,
+            13,
+            15,
+            2623,
+            2629
+          ],
+          "gold_chunk_ids_valid": [
+            11,
+            12,
+            13,
+            15,
+            2623,
+            2629
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1995__recid_394368__hep-ph_9504330__s_channel_Higgs_boson_production_at_a_muon_muon_collider.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2617476__2212.11900__Going_all_the_way_in_the_search_for_WIMP_dark_matter_at_the_muon_collider_through_precisio.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 3205,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 28.06242960033125
+            },
+            {
+              "rank": 2,
+              "chunk_id": 1650,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2021__recid_1858037__2104.05770__Higgs_and_BSM_Physics_at_the_Future_Muon_Collider.md",
+              "score": 25.501088845456604
+            },
+            {
+              "rank": 3,
+              "chunk_id": 238,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1998__recid_454125__hep-ph_9803427__Sparticle_Masses_from_Kinematic_Fitting_at_a_Muon_Collider.md",
+              "score": 24.704504496791504
+            },
+            {
+              "rank": 4,
+              "chunk_id": 5664,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2025__recid_2938321__2506.19301__Fixed-target_opportunities_at_the_muon_collider.md",
+              "score": 24.623586689626357
+            },
+            {
+              "rank": 5,
+              "chunk_id": 1152,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2011__recid_888916__1102.1591__From_Neutrino_Factory_to_Muon_Collider.md",
+              "score": 24.252192270948882
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          }
+        },
+        {
+          "query": "Why is the muon collider considered energy efficient compared with other future machines?",
+          "query_type": "precise_fact",
+          "system": "BM25",
+          "gold_chunk_ids_raw": [
+            3194,
+            3195
+          ],
+          "gold_chunk_ids_valid": [
+            3194,
+            3195
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 3194,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 38.41530913228154
+            },
+            {
+              "rank": 2,
+              "chunk_id": 3728,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2719293__2311.03280__Experimentation_at_a_muon_collider.md",
+              "score": 31.617873632773087
+            },
+            {
+              "rank": 3,
+              "chunk_id": 1473,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md",
+              "score": 30.70285033408815
+            },
+            {
+              "rank": 4,
+              "chunk_id": 2679,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2642414__2303.08533__Towards_a_muon_collider.md",
+              "score": 30.4721125558043
+            },
+            {
+              "rank": 5,
+              "chunk_id": 2517,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2052616__2203.08135__Anomalous_production_of_massive_gauge_boson_pairs_at_muon_colliders.md",
+              "score": 30.209439887028196
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 1.0,
+            "R@1": 0.5,
+            "P@3": 0.3333333333333333,
+            "R@3": 0.5,
+            "P@5": 0.2,
+            "R@5": 0.5,
+            "MRR": 1.0,
+            "NDCG@3": 0.6131471927654584,
+            "NDCG@5": 0.6131471927654584
+          },
+          "source_metrics": {
+            "P@1": 1.0,
+            "R@1": 1.0,
+            "P@3": 0.3333333333333333,
+            "R@3": 1.0,
+            "P@5": 0.2,
+            "R@5": 1.0,
+            "MRR": 1.0,
+            "NDCG@3": 1.0,
+            "NDCG@5": 1.0
+          }
+        },
+        {
+          "query": "How are machine-detector interface designs used to control BIB at a muon collider?",
+          "query_type": "precise_fact",
+          "system": "BM25",
+          "gold_chunk_ids_raw": [
+            1411,
+            3289,
+            3292
+          ],
+          "gold_chunk_ids_valid": [
+            1411,
+            3289,
+            3292
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2018__recid_1680523__1807.00074__A_Study_of_Muon_Collider_Background_Rejection_Criteria_in_Silicon_Vertex_and_Tracker_Detec.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 1161,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2011__recid_896989__1202.3979__Muon_Collider_Interaction_Region_and_Machine-Detector_Interface_Design.md",
+              "score": 47.976195251207905
+            },
+            {
+              "rank": 2,
+              "chunk_id": 1115,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2010__recid_857316__1202.0198__Muon_Collider_Interaction_Region_Design.md",
+              "score": 36.97959943213479
+            },
+            {
+              "rank": 3,
+              "chunk_id": 1162,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2011__recid_896989__1202.3979__Muon_Collider_Interaction_Region_and_Machine-Detector_Interface_Design.md",
+              "score": 36.563728708571155
+            },
+            {
+              "rank": 4,
+              "chunk_id": 4337,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 35.391442628838604
+            },
+            {
+              "rank": 5,
+              "chunk_id": 4279,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 35.29045950969845
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          }
+        },
+        {
+          "query": "Why are timing capabilities important for muon collider detectors?",
+          "query_type": "precise_fact",
+          "system": "BM25",
+          "gold_chunk_ids_raw": [
+            559,
+            565,
+            1461
+          ],
+          "gold_chunk_ids_valid": [
+            559,
+            565,
+            1461
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1999__recid_496004__physics_9901022__Status_of_muon_collider_research_and_development_and_future_plans.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 2796,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2642414__2303.08533__Towards_a_muon_collider.md",
+              "score": 28.54720552726654
+            },
+            {
+              "rank": 2,
+              "chunk_id": 4493,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 26.94589621360138
+            },
+            {
+              "rank": 3,
+              "chunk_id": 3298,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 26.000018112320998
+            },
+            {
+              "rank": 4,
+              "chunk_id": 3309,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 25.687935092069658
+            },
+            {
+              "rank": 5,
+              "chunk_id": 3292,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 24.882034126670284
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          }
+        },
+        {
+          "query": "Why does asynchronous background arrival matter in muon collider detector design?",
+          "query_type": "precise_fact",
+          "system": "BM25",
+          "gold_chunk_ids_raw": [
+            1461
+          ],
+          "gold_chunk_ids_valid": [
+            1461
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 2019,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2022__recid_1976969__2111.13220__Monochromatic_single_photon_events_at_the_muon_collider.md",
+              "score": 29.88039152288411
+            },
+            {
+              "rank": 2,
+              "chunk_id": 4350,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 29.393390953969593
+            },
+            {
+              "rank": 3,
+              "chunk_id": 1461,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md",
+              "score": 26.949513863351665
+            },
+            {
+              "rank": 4,
+              "chunk_id": 3708,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2711830__2310.11018__Aiming_for_tops_of_ALPs_with_a_muon_collider.md",
+              "score": 24.94452011080504
+            },
+            {
+              "rank": 5,
+              "chunk_id": 2387,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2022__recid_2094812__2206.05838__Crilin_A_CRystal_calorImeter_with_Longitudinal_InformatioN_for_a_future_Muon_Collider.md",
+              "score": 24.5344941433899
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.3333333333333333,
+            "R@3": 1.0,
+            "P@5": 0.2,
+            "R@5": 1.0,
+            "MRR": 0.3333333333333333,
+            "NDCG@3": 0.5,
+            "NDCG@5": 0.5
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.3333333333333333,
+            "R@3": 1.0,
+            "P@5": 0.2,
+            "R@5": 1.0,
+            "MRR": 0.3333333333333333,
+            "NDCG@3": 0.5,
+            "NDCG@5": 0.5
+          }
+        },
+        {
+          "query": "Why are the highest energies and shortest distances described as central motivations for a muon collider program?",
+          "query_type": "precise_fact",
+          "system": "BM25",
+          "gold_chunk_ids_raw": [
+            2620,
+            3198
+          ],
+          "gold_chunk_ids_valid": [
+            2620,
+            3198
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2617476__2212.11900__Going_all_the_way_in_the_search_for_WIMP_dark_matter_at_the_muon_collider_through_precisio.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 3198,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 48.52451333370149
+            },
+            {
+              "rank": 2,
+              "chunk_id": 3197,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 45.02534849729931
+            },
+            {
+              "rank": 3,
+              "chunk_id": 1658,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2021__recid_1858037__2104.05770__Higgs_and_BSM_Physics_at_the_Future_Muon_Collider.md",
+              "score": 43.23657100946172
+            },
+            {
+              "rank": 4,
+              "chunk_id": 3203,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 41.598105996053434
+            },
+            {
+              "rank": 5,
+              "chunk_id": 5664,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2025__recid_2938321__2506.19301__Fixed-target_opportunities_at_the_muon_collider.md",
+              "score": 39.957860208887645
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 1.0,
+            "R@1": 0.5,
+            "P@3": 0.3333333333333333,
+            "R@3": 0.5,
+            "P@5": 0.2,
+            "R@5": 0.5,
+            "MRR": 1.0,
+            "NDCG@3": 0.6131471927654584,
+            "NDCG@5": 0.6131471927654584
+          },
+          "source_metrics": {
+            "P@1": 1.0,
+            "R@1": 0.5,
+            "P@3": 0.6666666666666666,
+            "R@3": 1.0,
+            "P@5": 0.6,
+            "R@5": 1.5,
+            "MRR": 1.0,
+            "NDCG@3": 1.0,
+            "NDCG@5": 1.264068122572591
+          }
+        },
+        {
+          "query": "Why is a muon collider often described as compact or sustainable?",
+          "query_type": "precise_fact",
+          "system": "BM25",
+          "gold_chunk_ids_raw": [
+            2612,
+            2715,
+            3194,
+            3195
+          ],
+          "gold_chunk_ids_valid": [
+            2612,
+            2715,
+            3194,
+            3195
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2617476__2212.11900__Going_all_the_way_in_the_search_for_WIMP_dark_matter_at_the_muon_collider_through_precisio.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2642414__2303.08533__Towards_a_muon_collider.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 3200,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 36.12991800587339
+            },
+            {
+              "rank": 2,
+              "chunk_id": 3194,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 33.98281197501642
+            },
+            {
+              "rank": 3,
+              "chunk_id": 2689,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2642414__2303.08533__Towards_a_muon_collider.md",
+              "score": 30.386884622461704
+            },
+            {
+              "rank": 4,
+              "chunk_id": 3198,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 28.916499449908862
+            },
+            {
+              "rank": 5,
+              "chunk_id": 3728,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2719293__2311.03280__Experimentation_at_a_muon_collider.md",
+              "score": 28.749856078520256
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.3333333333333333,
+            "R@3": 0.25,
+            "P@5": 0.2,
+            "R@5": 0.25,
+            "MRR": 0.5,
+            "NDCG@3": 0.2960819109658652,
+            "NDCG@5": 0.24630238874073
+          },
+          "source_metrics": {
+            "P@1": 1.0,
+            "R@1": 0.3333333333333333,
+            "P@3": 1.0,
+            "R@3": 1.0,
+            "P@5": 0.8,
+            "R@5": 1.3333333333333333,
+            "MRR": 1.0,
+            "NDCG@3": 1.0,
+            "NDCG@5": 1.2021073465005474
+          }
+        },
+        {
+          "query": "Why does beam-induced background force dedicated shielding around the interaction region?",
+          "query_type": "precise_fact",
+          "system": "BM25",
+          "gold_chunk_ids_raw": [
+            3289,
+            3292
+          ],
+          "gold_chunk_ids_valid": [
+            3289,
+            3292
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 4337,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 27.833032450788277
+            },
+            {
+              "rank": 2,
+              "chunk_id": 4364,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 25.68281135322462
+            },
+            {
+              "rank": 3,
+              "chunk_id": 3733,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2719293__2311.03280__Experimentation_at_a_muon_collider.md",
+              "score": 24.945247029056535
+            },
+            {
+              "rank": 4,
+              "chunk_id": 1460,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md",
+              "score": 24.109893148369306
+            },
+            {
+              "rank": 5,
+              "chunk_id": 4343,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 23.06893010490409
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          }
+        }
+      ],
+      "Hybrid": [
+        {
+          "query": "Why is a muon collider attractive for future collider physics?",
+          "query_type": "broad_synthesis",
+          "system": "Hybrid",
+          "gold_chunk_ids_raw": [
+            12,
+            13,
+            2620,
+            2622,
+            3194,
+            3195
+          ],
+          "gold_chunk_ids_valid": [
+            12,
+            13,
+            2620,
+            2622,
+            3194,
+            3195
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1995__recid_394368__hep-ph_9504330__s_channel_Higgs_boson_production_at_a_muon_muon_collider.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2617476__2212.11900__Going_all_the_way_in_the_search_for_WIMP_dark_matter_at_the_muon_collider_through_precisio.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 3198,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.01639344262295082
+            },
+            {
+              "rank": 2,
+              "chunk_id": 3194,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.01639344262295082
+            },
+            {
+              "rank": 3,
+              "chunk_id": 101,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1996__recid_418960__hep-ph_9605396__Physics_motivations_for_a_muon_collider.md",
+              "score": 0.016129032258064516
+            },
+            {
+              "rank": 4,
+              "chunk_id": 2679,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2642414__2303.08533__Towards_a_muon_collider.md",
+              "score": 0.016129032258064516
+            },
+            {
+              "rank": 5,
+              "chunk_id": 4910,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2025__recid_2822440__2408.15471__Phenomenological_study_of_heavy_neutral_gauge_bosons_in_the_left-right_symmetric_model_at_.md",
+              "score": 0.015873015873015872
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.3333333333333333,
+            "R@3": 0.16666666666666666,
+            "P@5": 0.2,
+            "R@5": 0.16666666666666666,
+            "MRR": 0.5,
+            "NDCG@3": 0.2960819109658652,
+            "NDCG@5": 0.21398626473452756
+          },
+          "source_metrics": {
+            "P@1": 1.0,
+            "R@1": 0.3333333333333333,
+            "P@3": 0.6666666666666666,
+            "R@3": 0.6666666666666666,
+            "P@5": 0.4,
+            "R@5": 0.6666666666666666,
+            "MRR": 1.0,
+            "NDCG@3": 0.7653606369886217,
+            "NDCG@5": 0.7653606369886217
+          }
+        },
+        {
+          "query": "Why do detector designs at a muon collider need strong mitigation of backgrounds?",
+          "query_type": "broad_synthesis",
+          "system": "Hybrid",
+          "gold_chunk_ids_raw": [
+            1183,
+            1460,
+            1461,
+            1686,
+            3288,
+            3289,
+            3292
+          ],
+          "gold_chunk_ids_valid": [
+            1183,
+            1460,
+            1461,
+            1686,
+            3288,
+            3289,
+            3292
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2011__recid_928018__1204.6026__Muon_Collider_Machine-Detector_Interface.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2021__recid_1864142__2105.09116__Advanced_assessment_of_beam-induced_background_at_a_muon_collider.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 2176,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2022__recid_2054121__2203.08825__Complementary_signals_of_lepton_flavor_violation_at_a_high-energy_muon_collider.md",
+              "score": 0.01639344262295082
+            },
+            {
+              "rank": 2,
+              "chunk_id": 2682,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2642414__2303.08533__Towards_a_muon_collider.md",
+              "score": 0.01639344262295082
+            },
+            {
+              "rank": 3,
+              "chunk_id": 4337,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 0.016129032258064516
+            },
+            {
+              "rank": 4,
+              "chunk_id": 4330,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 0.016129032258064516
+            },
+            {
+              "rank": 5,
+              "chunk_id": 2766,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2642414__2303.08533__Towards_a_muon_collider.md",
+              "score": 0.015873015873015872
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          }
+        },
+        {
+          "query": "What makes a muon collider interesting for Higgs studies?",
+          "query_type": "broad_synthesis",
+          "system": "Hybrid",
+          "gold_chunk_ids_raw": [
+            11,
+            12,
+            13,
+            15,
+            2623,
+            2629
+          ],
+          "gold_chunk_ids_valid": [
+            11,
+            12,
+            13,
+            15,
+            2623,
+            2629
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1995__recid_394368__hep-ph_9504330__s_channel_Higgs_boson_production_at_a_muon_muon_collider.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2617476__2212.11900__Going_all_the_way_in_the_search_for_WIMP_dark_matter_at_the_muon_collider_through_precisio.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 5596,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2025__recid_2911607__2504.10295__Essay_A_Path_for_the_Construction_of_a_Muon_Collider.md",
+              "score": 0.01639344262295082
+            },
+            {
+              "rank": 2,
+              "chunk_id": 3205,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.01639344262295082
+            },
+            {
+              "rank": 3,
+              "chunk_id": 2590,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2122450__2207.11585__Probe_of_the_anomalous_neutral_triple_gauge_couplings_in_photon-induced_collision_at_futur.md",
+              "score": 0.016129032258064516
+            },
+            {
+              "rank": 4,
+              "chunk_id": 1650,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2021__recid_1858037__2104.05770__Higgs_and_BSM_Physics_at_the_Future_Muon_Collider.md",
+              "score": 0.016129032258064516
+            },
+            {
+              "rank": 5,
+              "chunk_id": 5798,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2026__recid_3097869__2601.01674__Tau_Lepton_Reconstruction_at_the_Muon_Collider_Cross_Section_Measurement_of_the_H___Proces.md",
+              "score": 0.015873015873015872
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          }
+        },
+        {
+          "query": "Why is the muon collider considered energy efficient compared with other future machines?",
+          "query_type": "precise_fact",
+          "system": "Hybrid",
+          "gold_chunk_ids_raw": [
+            3194,
+            3195
+          ],
+          "gold_chunk_ids_valid": [
+            3194,
+            3195
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 3195,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.01639344262295082
+            },
+            {
+              "rank": 2,
+              "chunk_id": 3194,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.01639344262295082
+            },
+            {
+              "rank": 3,
+              "chunk_id": 54,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1996__recid_417505__acc-phys_9604001__Muon_collider_design.md",
+              "score": 0.016129032258064516
+            },
+            {
+              "rank": 4,
+              "chunk_id": 3728,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2719293__2311.03280__Experimentation_at_a_muon_collider.md",
+              "score": 0.016129032258064516
+            },
+            {
+              "rank": 5,
+              "chunk_id": 100,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1996__recid_418960__hep-ph_9605396__Physics_motivations_for_a_muon_collider.md",
+              "score": 0.015873015873015872
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 1.0,
+            "R@1": 0.5,
+            "P@3": 0.6666666666666666,
+            "R@3": 1.0,
+            "P@5": 0.4,
+            "R@5": 1.0,
+            "MRR": 1.0,
+            "NDCG@3": 1.0,
+            "NDCG@5": 1.0
+          },
+          "source_metrics": {
+            "P@1": 1.0,
+            "R@1": 1.0,
+            "P@3": 0.6666666666666666,
+            "R@3": 2.0,
+            "P@5": 0.4,
+            "R@5": 2.0,
+            "MRR": 1.0,
+            "NDCG@3": 1.6309297535714575,
+            "NDCG@5": 1.6309297535714575
+          }
+        },
+        {
+          "query": "How are machine-detector interface designs used to control BIB at a muon collider?",
+          "query_type": "precise_fact",
+          "system": "Hybrid",
+          "gold_chunk_ids_raw": [
+            1411,
+            3289,
+            3292
+          ],
+          "gold_chunk_ids_valid": [
+            1411,
+            3289,
+            3292
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2018__recid_1680523__1807.00074__A_Study_of_Muon_Collider_Background_Rejection_Criteria_in_Silicon_Vertex_and_Tracker_Detec.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 4337,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 0.03149801587301587
+            },
+            {
+              "rank": 2,
+              "chunk_id": 4558,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2837057__2410.01873__Barr-Zee_diagrams_at_a_high-energy_muon_collider.md",
+              "score": 0.01639344262295082
+            },
+            {
+              "rank": 3,
+              "chunk_id": 1161,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2011__recid_896989__1202.3979__Muon_Collider_Interaction_Region_and_Machine-Detector_Interface_Design.md",
+              "score": 0.01639344262295082
+            },
+            {
+              "rank": 4,
+              "chunk_id": 3733,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2719293__2311.03280__Experimentation_at_a_muon_collider.md",
+              "score": 0.016129032258064516
+            },
+            {
+              "rank": 5,
+              "chunk_id": 1115,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2010__recid_857316__1202.0198__Muon_Collider_Interaction_Region_Design.md",
+              "score": 0.016129032258064516
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          }
+        },
+        {
+          "query": "Why are timing capabilities important for muon collider detectors?",
+          "query_type": "precise_fact",
+          "system": "Hybrid",
+          "gold_chunk_ids_raw": [
+            559,
+            565,
+            1461
+          ],
+          "gold_chunk_ids_valid": [
+            559,
+            565,
+            1461
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1999__recid_496004__physics_9901022__Status_of_muon_collider_research_and_development_and_future_plans.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 4493,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 0.03200204813108039
+            },
+            {
+              "rank": 2,
+              "chunk_id": 101,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/1996__recid_418960__hep-ph_9605396__Physics_motivations_for_a_muon_collider.md",
+              "score": 0.01639344262295082
+            },
+            {
+              "rank": 3,
+              "chunk_id": 2796,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2642414__2303.08533__Towards_a_muon_collider.md",
+              "score": 0.01639344262295082
+            },
+            {
+              "rank": 4,
+              "chunk_id": 3310,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.016129032258064516
+            },
+            {
+              "rank": 5,
+              "chunk_id": 3298,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.015873015873015872
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          }
+        },
+        {
+          "query": "Why does asynchronous background arrival matter in muon collider detector design?",
+          "query_type": "precise_fact",
+          "system": "Hybrid",
+          "gold_chunk_ids_raw": [
+            1461
+          ],
+          "gold_chunk_ids_valid": [
+            1461
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 4350,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 0.03252247488101534
+            },
+            {
+              "rank": 2,
+              "chunk_id": 2019,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2022__recid_1976969__2111.13220__Monochromatic_single_photon_events_at_the_muon_collider.md",
+              "score": 0.032266458495966696
+            },
+            {
+              "rank": 3,
+              "chunk_id": 1461,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md",
+              "score": 0.03200204813108039
+            },
+            {
+              "rank": 4,
+              "chunk_id": 2176,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2022__recid_2054121__2203.08825__Complementary_signals_of_lepton_flavor_violation_at_a_high-energy_muon_collider.md",
+              "score": 0.015625
+            },
+            {
+              "rank": 5,
+              "chunk_id": 3708,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2711830__2310.11018__Aiming_for_tops_of_ALPs_with_a_muon_collider.md",
+              "score": 0.015625
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.3333333333333333,
+            "R@3": 1.0,
+            "P@5": 0.2,
+            "R@5": 1.0,
+            "MRR": 0.3333333333333333,
+            "NDCG@3": 0.5,
+            "NDCG@5": 0.5
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.3333333333333333,
+            "R@3": 1.0,
+            "P@5": 0.2,
+            "R@5": 1.0,
+            "MRR": 0.3333333333333333,
+            "NDCG@3": 0.5,
+            "NDCG@5": 0.5
+          }
+        },
+        {
+          "query": "Why are the highest energies and shortest distances described as central motivations for a muon collider program?",
+          "query_type": "precise_fact",
+          "system": "Hybrid",
+          "gold_chunk_ids_raw": [
+            2620,
+            3198
+          ],
+          "gold_chunk_ids_valid": [
+            2620,
+            3198
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2617476__2212.11900__Going_all_the_way_in_the_search_for_WIMP_dark_matter_at_the_muon_collider_through_precisio.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 3198,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.03278688524590164
+            },
+            {
+              "rank": 2,
+              "chunk_id": 3195,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.016129032258064516
+            },
+            {
+              "rank": 3,
+              "chunk_id": 3197,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.016129032258064516
+            },
+            {
+              "rank": 4,
+              "chunk_id": 4308,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 0.015873015873015872
+            },
+            {
+              "rank": 5,
+              "chunk_id": 1658,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2021__recid_1858037__2104.05770__Higgs_and_BSM_Physics_at_the_Future_Muon_Collider.md",
+              "score": 0.015873015873015872
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 1.0,
+            "R@1": 0.5,
+            "P@3": 0.3333333333333333,
+            "R@3": 0.5,
+            "P@5": 0.2,
+            "R@5": 0.5,
+            "MRR": 1.0,
+            "NDCG@3": 0.6131471927654584,
+            "NDCG@5": 0.6131471927654584
+          },
+          "source_metrics": {
+            "P@1": 1.0,
+            "R@1": 0.5,
+            "P@3": 1.0,
+            "R@3": 1.5,
+            "P@5": 0.6,
+            "R@5": 1.5,
+            "MRR": 1.0,
+            "NDCG@3": 1.3065735963827294,
+            "NDCG@5": 1.3065735963827294
+          }
+        },
+        {
+          "query": "Why is a muon collider often described as compact or sustainable?",
+          "query_type": "precise_fact",
+          "system": "Hybrid",
+          "gold_chunk_ids_raw": [
+            2612,
+            2715,
+            3194,
+            3195
+          ],
+          "gold_chunk_ids_valid": [
+            2612,
+            2715,
+            3194,
+            3195
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2617476__2212.11900__Going_all_the_way_in_the_search_for_WIMP_dark_matter_at_the_muon_collider_through_precisio.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2642414__2303.08533__Towards_a_muon_collider.md",
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 3198,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.032018442622950824
+            },
+            {
+              "rank": 2,
+              "chunk_id": 3200,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.01639344262295082
+            },
+            {
+              "rank": 3,
+              "chunk_id": 4910,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2025__recid_2822440__2408.15471__Phenomenological_study_of_heavy_neutral_gauge_bosons_in_the_left-right_symmetric_model_at_.md",
+              "score": 0.016129032258064516
+            },
+            {
+              "rank": 4,
+              "chunk_id": 3194,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md",
+              "score": 0.016129032258064516
+            },
+            {
+              "rank": 5,
+              "chunk_id": 4864,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2025__recid_2802571__2406.18698__Unveiling_the_math_displayinlinemrowmiCmimiPmimrowmath-odd_Higgs_boson_in_a_generalized_2H.md",
+              "score": 0.015873015873015872
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.2,
+            "R@5": 0.25,
+            "MRR": 0.25,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.16812753627111746
+          },
+          "source_metrics": {
+            "P@1": 1.0,
+            "R@1": 0.3333333333333333,
+            "P@3": 0.6666666666666666,
+            "R@3": 0.6666666666666666,
+            "P@5": 0.6,
+            "R@5": 1.0,
+            "MRR": 1.0,
+            "NDCG@3": 0.7653606369886217,
+            "NDCG@5": 0.9674679834891693
+          }
+        },
+        {
+          "query": "Why does beam-induced background force dedicated shielding around the interaction region?",
+          "query_type": "precise_fact",
+          "system": "Hybrid",
+          "gold_chunk_ids_raw": [
+            3289,
+            3292
+          ],
+          "gold_chunk_ids_valid": [
+            3289,
+            3292
+          ],
+          "gold_sources": [
+            "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2147075__2209.01318__Muon_Collider_Forum_report.md"
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "chunk_id": 2766,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2023__recid_2642414__2303.08533__Towards_a_muon_collider.md",
+              "score": 0.01639344262295082
+            },
+            {
+              "rank": 2,
+              "chunk_id": 4337,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 0.01639344262295082
+            },
+            {
+              "rank": 3,
+              "chunk_id": 2032,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2022__recid_1976969__2111.13220__Monochromatic_single_photon_events_at_the_muon_collider.md",
+              "score": 0.016129032258064516
+            },
+            {
+              "rank": 4,
+              "chunk_id": 4364,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2024__recid_2808571__2407.12450__Interim_report_for_the_International_Muon_Collider_Collaboration_IMCC.md",
+              "score": 0.016129032258064516
+            },
+            {
+              "rank": 5,
+              "chunk_id": 1461,
+              "source": "/eos/home-r/rjiang/RAG_muon_collider/main_markdown/2020__recid_1775259__2001.04431__Detector_and_Physics_Performance_at_a_Muon_Collider.md",
+              "score": 0.015873015873015872
+            }
+          ],
+          "chunk_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          },
+          "source_metrics": {
+            "P@1": 0.0,
+            "R@1": 0.0,
+            "P@3": 0.0,
+            "R@3": 0.0,
+            "P@5": 0.0,
+            "R@5": 0.0,
+            "MRR": 0.0,
+            "NDCG@3": 0.0,
+            "NDCG@5": 0.0
+          }
+        }
+      ]
+    }
+  }
+}

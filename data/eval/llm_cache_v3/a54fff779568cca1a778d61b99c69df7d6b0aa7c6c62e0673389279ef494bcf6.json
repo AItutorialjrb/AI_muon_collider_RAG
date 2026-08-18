@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Good\",\n  \"key_point_coverage\": 1.0,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [],\n  \"abstained_correctly\": false,\n  \"justification\": \"The generated answer accurately addresses all required key points: timing cuts (10–100 ps), asynchronous background relative to beam crossing, background rejection via in-time/out-of-time discrimination, and the role of detector timing resolution. Numerical values are explicitly sourced from referenced studies (e.g., tracking system 30–60 ps, calorimeters ≈100 ps), avoiding unsupported claims. Contextual references (e.g., MARS15 simulations, detector design requirements) corroborate the assertions without introducing contradictions.\"\n}"
+}

@@ -1,0 +1,3 @@
+{
+  "content": "The studies show that, in order to suppress the beam‑induced background to a negligible level, the detector must achieve timing precisions at the level of a few × 10 ps.  Specifically, the tracking system needs a time resolution of **30 ps – 60 ps** (with the lower end of this range being the most effective), while the calorimeters require a resolution of about **100 ps**.  Achieving a timing resolution of roughly **30 ps** in the tracker (and comparable performance in the calorimeters) is therefore the benchmark needed to essentially eliminate the beam‑induced background."
+}

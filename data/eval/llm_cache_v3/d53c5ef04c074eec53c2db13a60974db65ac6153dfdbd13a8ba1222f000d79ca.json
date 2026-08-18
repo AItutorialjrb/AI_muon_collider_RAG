@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor\",\n  \"key_point_coverage\": 0.0,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"retrieval finds relevant chunks or sources\",\n    \"P@k/Hit@k/MRR/gNDCG\",\n    \"answer correctness\",\n    \"grounding\",\n    \"key-point coverage\",\n    \"hallucination or abstention\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The generated answer claims the question is unanswerable, but the required information is present in the ground truth. It fails to provide any of the key points, resulting in zero coverage and an incorrect abstention.\"\n}"
+}

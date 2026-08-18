@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor\",\n  \"key_point_coverage\": 0.8,\n  \"hallucination\": true,\n  \"unsupported_claims\": [\n    \"the resulting secondary particle flux reaching the detector is of order 10¹⁰ particles per bunch crossing\"\n  ],\n  \"missing_key_points\": [],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer mentions muon decay origin, secondary showers, large hit rates and asynchronous timing, covering most key points, but it adds an unsupported quantitative estimate and does not explicitly mention the interaction region, leading to a low overall grade.\"\n}"
+}

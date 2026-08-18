@@ -1,0 +1,23 @@
+{
+  "query_file": "data/eval/queries_eval_v4_template.json",
+  "n_queries_total": 58,
+  "n_answerable": 45,
+  "n_unanswerable": 13,
+  "n_chunks": 5813,
+  "faiss_vectors": 5813,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "invalid_gold_chunk_ids_total": 0,
+  "outputs": {
+    "chunk_id_audit_summary": "data/eval/chunk_truth_audit/chunk_id_audit_summary.csv",
+    "gold_chunk_preview": "data/eval/chunk_truth_audit/gold_chunk_preview.csv",
+    "retrieval_candidate_review": "data/eval/chunk_truth_audit/retrieval_candidate_review.csv"
+  },
+  "manual_annotation_instruction": {
+    "file_to_edit": "data/eval/chunk_truth_audit/retrieval_candidate_review.csv",
+    "column": "ASSIGN_RELEVANCE_0_1_2_3",
+    "grade_3": "directly answers the query",
+    "grade_2": "strongly supports the answer",
+    "grade_1": "relevant background or same-document context",
+    "grade_0": "not relevant"
+  }
+}

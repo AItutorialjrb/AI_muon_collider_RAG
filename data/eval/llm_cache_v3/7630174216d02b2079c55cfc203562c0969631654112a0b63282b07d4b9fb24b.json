@@ -1,0 +1,3 @@
+{
+  "content": "{\n    \"grade\": \"Good\",\n    \"key_point_coverage\": 1.0,\n    \"hallucination\": false,\n    \"unsupported_claims\": [],\n    \"missing_key_points\": [],\n    \"abstained_correctly\": false,\n    \"justification\": \"The answer covers all 5 required key points, all claims are fully supported by the provided context, no forbidden content (invented luminosity/energy values or claims of construction approval) is present, and there are no unsupported claims.\"\n}"
+}

@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Good\",\n  \"key_point_coverage\": 5,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [],\n  \"abstained_correctly\": false,\n  \"justification\": \"The generated answer covers all required key points: it describes how shielding nozzles block/absorb secondary particles, reduce detector background flux, operate near the beam line/interaction region, shape detector acceptance, and involve a trade-off with physics acceptance. No unsupported facts or numerical results are introduced beyond what is stated in the source material.\"\n}"
+}

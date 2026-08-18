@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor\",\n  \"key_point_coverage\": 0.4,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"dimension-8 EFT operators\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer covers several required points (multi‑Z final states, triple/quartic interactions, aTGC/aQGC, high‑energy sensitivity, rate/kinematic deviations) but incorrectly references dimension‑six operators instead of the required dimension‑8 operators, thus missing a key point. No hallucinated facts are present, but the omission lowers the overall quality.\"\n}"
+}

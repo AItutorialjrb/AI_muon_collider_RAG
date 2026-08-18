@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Below Average\",\n  \"key_point_coverage\": 0.6,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\n    \"long integration increases occupancy\",\n    \"can be exploited for rejection (explicit)\"\n  ],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer correctly describes asynchronous BIB arrival, low momenta, and the need for precise timing resolution (30–60 ps), all supported by the retrieved context. However, it omits the ground-truth emphasis that (1) the asynchronous timing structure can be actively exploited for rejection, and (2) overly long integration windows increase occupancy and degrade reconstruction. These are central conceptual points in the ground truth.\"\n}"
+}

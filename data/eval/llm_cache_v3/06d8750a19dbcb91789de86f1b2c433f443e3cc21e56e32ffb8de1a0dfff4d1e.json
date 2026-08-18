@@ -1,0 +1,3 @@
+{
+  "content": "Timing is crucial because a muon‑collider detector is flooded with **beam‑induced background (BIB)** particles that arrive at times uncorrelated with the bunch crossing and are typically low‑energy. By measuring the hit time with very good resolution (≈ 30–60 ps for the tracker and ≈ 100 ps for the calorimeters, as cited for HL‑LHC‑compatible technologies), the detector can **reject out‑of‑time BIB hits** while retaining the prompt signal particles. Thus precise timing, together with energy thresholds, is a primary handle for suppressing the asynchronous background and preserving high signal efficiency."
+}

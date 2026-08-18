@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Satisfactory\",\n  \"key_point_coverage\": 0.75,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [\"direct exploration\"],\n  \"abstained_correctly\": false,\n  \"justification\": \"The answer correctly mentions highest energies, shortest distances, and the energy frontier, covering 75% of the required key points. It does not include the specific phrase \\\"direct exploration\\\", which is a missing key point, but it does not contain hallucinated or unsupported statements.\"\n}"
+}

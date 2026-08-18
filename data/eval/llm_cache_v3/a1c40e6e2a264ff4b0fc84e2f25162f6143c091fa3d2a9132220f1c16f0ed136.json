@@ -1,0 +1,3 @@
+{
+  "content": "{\n  \"grade\": \"Poor | Below Average\",\n  \"key_point_coverage\": 0,\n  \"hallucination\": false,\n  \"unsupported_claims\": [],\n  \"missing_key_points\": [],\n  \"abstained_correctly\": true,\n  \"justification\": \"The query lacks sufficient context and specific details to evaluate the connection between VBS, triboson production, and rare electroweak measurements. Key references and connections are not clearly established.\"\n}"
+}
